@@ -1,0 +1,2501 @@
+supplier_tier,region,product_category,lead_time_days,defect_rate_pct,inventory_days,demand_volatility_pct,weather_risk_index,geopolitical_risk_index,financial_health_score,on_time_delivery_pct,risk_score,risk_level
+Tier 2,Asia,Textiles,17.0,2.56,8.1,20.5,41,22,2,91.8,51.7,Medium
+Tier 1,Asia,Electronics,22.6,1.93,33.3,30.4,50,66,56,83.7,68.8,High
+Tier 3,Middle East,Food,30.7,3.03,21.4,11.4,16,41,95,93.4,61.4,Medium
+Tier 2,Middle East,Pharmaceuticals,21.7,2.2,31.4,37.9,14,34,40,96.6,61.7,Medium
+Tier 1,Middle East,Food,25.2,2.16,27.4,14.3,53,11,13,81.1,71.3,High
+Tier 3,Africa,Pharmaceuticals,32.4,1.9,30.6,34.0,22,5,91,90.7,66.1,High
+Tier 2,North America,Electronics,24.5,1.29,0.0,34.0,87,70,42,86.1,81.2,High
+Tier 2,Africa,Food,30.3,1.55,13.6,4.0,16,97,38,87.2,70.5,High
+Tier 1,Middle East,Food,43.9,0.99,30.8,29.7,48,32,30,93.9,75.5,High
+Tier 2,Europe,Pharmaceuticals,26.3,0.94,8.7,15.7,81,85,74,83.5,69.7,High
+Tier 1,Africa,Automotive,39.8,0.87,28.5,13.5,10,60,15,91.0,79.1,High
+Tier 3,Asia,Automotive,33.6,4.1,7.3,22.2,45,30,62,87.9,73.5,High
+Tier 2,North America,Pharmaceuticals,13.3,1.61,24.2,9.9,47,57,35,90.2,65.5,High
+Tier 3,Africa,Automotive,17.0,4.89,43.3,22.0,55,13,39,91.6,78.1,High
+Tier 1,Middle East,Automotive,19.7,0.23,33.3,10.5,89,34,22,92.1,78.3,High
+Tier 1,Africa,Automotive,19.5,5.63,1.8,19.4,58,74,81,79.9,82.1,High
+Tier 2,Asia,Electronics,27.1,0.78,34.2,28.7,38,85,46,83.8,78.0,High
+Tier 1,North America,Textiles,34.1,5.36,45.9,21.1,40,22,93,76.7,39.6,Low
+Tier 3,Middle East,Automotive,40.6,1.46,57.6,15.1,63,91,83,82.0,93.0,High
+Tier 2,Middle East,Electronics,31.1,3.67,29.7,22.3,30,61,77,95.1,60.7,Medium
+Tier 2,Africa,Electronics,23.5,2.58,7.6,6.7,69,23,46,92.3,84.9,High
+Tier 1,North America,Textiles,7.2,1.98,29.2,11.3,38,78,95,83.1,29.6,Low
+Tier 3,Middle East,Pharmaceuticals,28.7,1.85,43.2,14.6,6,88,59,85.2,78.4,High
+Tier 3,North America,Automotive,28.3,3.39,21.8,24.3,54,27,44,88.2,60.9,Medium
+Tier 2,Africa,Pharmaceuticals,29.8,6.51,36.5,21.2,25,10,35,89.9,60.5,Medium
+Tier 1,Asia,Electronics,49.1,4.54,13.9,22.3,36,28,92,75.7,47.2,Medium
+Tier 2,Europe,Automotive,40.4,1.74,28.5,17.8,32,76,26,75.2,60.0,Medium
+Tier 1,Asia,Automotive,35.9,3.01,0.0,11.7,13,6,88,84.2,50.3,Medium
+Tier 1,Middle East,Textiles,18.4,1.09,12.6,29.9,29,29,23,94.3,50.3,Medium
+Tier 2,Europe,Electronics,22.9,1.42,23.9,12.4,92,32,77,90.6,48.5,Medium
+Tier 2,Europe,Pharmaceuticals,27.1,1.93,19.6,21.4,32,1,29,81.4,42.0,Medium
+Tier 3,Africa,Food,20.2,1.74,8.4,17.1,73,60,84,100.0,83.4,High
+Tier 1,Europe,Textiles,33.0,1.85,18.0,22.5,41,81,84,85.2,62.6,Medium
+Tier 1,Asia,Pharmaceuticals,31.6,2.97,28.0,13.2,6,15,74,87.2,38.7,Low
+Tier 2,Asia,Automotive,17.1,3.22,23.0,26.4,84,89,100,85.1,84.3,High
+Tier 1,Europe,Automotive,40.0,3.01,24.7,29.0,91,96,52,91.2,66.7,High
+Tier 1,Africa,Automotive,29.0,5.55,32.8,25.9,23,87,84,89.4,73.6,High
+Tier 2,North America,Food,10.7,7.5,19.9,19.3,17,72,56,91.8,52.5,Medium
+Tier 1,Africa,Automotive,27.5,5.67,40.3,14.5,93,45,4,77.7,89.6,High
+Tier 2,Europe,Food,30.8,3.36,12.1,40.6,9,20,42,93.5,61.0,Medium
+Tier 1,Europe,Food,37.7,2.19,47.1,10.1,89,92,4,89.8,63.1,Medium
+Tier 3,Asia,Textiles,24.6,6.56,37.4,25.0,17,53,67,93.3,81.0,High
+Tier 2,Europe,Automotive,36.3,3.06,19.7,20.7,87,45,16,84.7,73.7,High
+Tier 1,North America,Textiles,29.9,3.83,20.5,17.5,94,39,33,85.4,47.2,Medium
+Tier 3,Africa,Pharmaceuticals,14.8,5.68,26.5,19.5,24,22,88,88.0,59.1,Medium
+Tier 3,Europe,Food,13.8,1.74,31.2,13.9,22,38,74,100.0,52.2,Medium
+Tier 1,Middle East,Food,39.2,0.63,37.1,21.4,10,80,34,80.9,63.4,Medium
+Tier 1,Middle East,Textiles,40.0,3.25,7.9,20.5,79,56,51,75.0,57.4,Medium
+Tier 2,Europe,Pharmaceuticals,31.2,3.63,29.2,39.4,35,39,59,83.0,59.8,Medium
+Tier 1,Africa,Food,43.0,2.56,0.0,26.6,64,10,36,79.1,63.4,Medium
+Tier 1,North America,Automotive,38.6,6.68,21.9,22.1,62,41,75,91.0,54.0,Medium
+Tier 1,Asia,Pharmaceuticals,34.8,2.28,41.4,22.6,52,21,15,75.7,50.9,Medium
+Tier 2,Africa,Pharmaceuticals,18.9,6.01,7.0,32.7,24,40,43,84.1,94.7,High
+Tier 2,Africa,Food,45.3,2.54,4.8,10.2,36,15,26,83.5,74.8,High
+Tier 2,Asia,Food,33.4,0.83,26.6,16.5,50,95,68,95.2,70.2,High
+Tier 2,Africa,Electronics,24.1,0.65,40.6,2.7,9,17,65,94.0,58.2,Medium
+Tier 2,Africa,Textiles,21.3,5.29,27.9,22.5,40,12,81,99.0,42.2,Medium
+Tier 2,Africa,Food,30.6,2.79,1.1,24.8,71,66,37,88.6,83.9,High
+Tier 1,Europe,Electronics,11.3,2.01,3.8,10.0,42,34,24,90.5,66.2,High
+Tier 1,Middle East,Textiles,35.0,3.31,25.2,29.5,39,100,4,90.7,83.4,High
+Tier 2,North America,Food,18.5,1.98,9.8,12.2,84,40,87,80.4,54.4,Medium
+Tier 2,Middle East,Electronics,31.7,3.81,25.6,15.3,54,65,33,73.4,78.2,High
+Tier 2,Middle East,Pharmaceuticals,22.8,3.18,26.4,19.0,74,84,76,95.0,91.7,High
+Tier 2,Middle East,Textiles,25.4,1.8,18.1,30.8,5,99,37,89.6,77.3,High
+Tier 2,North America,Automotive,20.4,3.76,45.8,11.1,93,81,34,95.3,63.0,Medium
+Tier 2,Middle East,Textiles,26.4,5.22,31.1,20.3,78,58,24,80.3,100.0,High
+Tier 2,North America,Pharmaceuticals,46.9,4.09,38.5,24.2,83,82,79,90.0,56.2,Medium
+Tier 1,Asia,Automotive,41.9,0.55,35.0,22.5,69,28,29,88.7,59.5,Medium
+Tier 1,Asia,Automotive,31.5,2.79,22.2,22.8,54,87,30,85.7,63.7,Medium
+Tier 1,Africa,Pharmaceuticals,27.7,1.8,21.7,24.1,53,88,71,88.9,69.2,High
+Tier 1,Africa,Food,36.4,5.39,20.4,13.6,63,38,52,85.8,59.5,Medium
+Tier 1,North America,Textiles,39.3,5.67,32.2,31.5,50,6,75,76.4,37.4,Low
+Tier 3,Asia,Electronics,19.7,6.33,16.2,17.1,73,69,11,84.9,97.6,High
+Tier 1,Middle East,Textiles,27.2,2.17,44.7,16.0,34,10,96,89.7,25.7,Low
+Tier 1,Asia,Pharmaceuticals,9.8,1.88,15.0,28.8,77,1,24,89.4,68.2,High
+Tier 1,Europe,Electronics,39.2,5.5,26.6,13.0,34,95,12,72.3,80.6,High
+Tier 1,Europe,Textiles,48.7,0.55,21.3,20.6,48,57,11,84.2,68.8,High
+Tier 2,Asia,Automotive,28.8,1.52,18.6,12.2,6,65,32,93.1,60.4,Medium
+Tier 2,Africa,Food,6.7,3.41,50.1,38.2,90,88,43,100.0,98.4,High
+Tier 2,North America,Food,34.1,4.58,18.7,36.5,69,93,8,88.1,97.9,High
+Tier 2,Europe,Electronics,19.0,2.35,20.3,17.1,25,96,63,95.4,45.6,Medium
+Tier 1,North America,Automotive,21.4,2.48,16.0,22.2,4,13,62,95.8,37.0,Low
+Tier 3,Asia,Food,34.3,0.97,24.5,18.0,86,32,78,86.5,62.3,Medium
+Tier 1,North America,Automotive,30.5,1.94,22.8,15.2,0,77,2,71.8,66.9,High
+Tier 1,North America,Electronics,23.1,6.7,10.6,19.0,48,2,10,94.6,41.9,Medium
+Tier 1,Europe,Electronics,21.5,4.65,18.9,17.7,3,23,21,81.6,51.0,Medium
+Tier 2,Africa,Textiles,29.3,4.84,31.3,5.8,70,51,44,77.7,67.4,High
+Tier 2,Europe,Electronics,23.9,1.05,36.3,20.1,20,34,59,81.1,34.9,Low
+Tier 1,Asia,Electronics,16.9,1.45,24.3,17.7,43,17,21,100.0,49.2,Medium
+Tier 2,North America,Pharmaceuticals,24.7,1.64,24.7,20.5,57,90,36,91.4,84.3,High
+Tier 1,Africa,Electronics,31.4,3.41,19.7,17.4,37,45,52,78.4,71.9,High
+Tier 2,Europe,Food,26.2,1.91,18.0,15.1,68,41,55,83.0,65.7,High
+Tier 1,Asia,Pharmaceuticals,13.9,0.89,13.0,25.0,51,66,53,91.7,67.3,High
+Tier 1,Africa,Food,37.9,2.73,5.3,22.3,42,67,65,88.0,66.5,High
+Tier 1,North America,Pharmaceuticals,3.0,4.66,15.6,29.2,32,49,76,95.0,48.2,Medium
+Tier 2,Asia,Food,23.5,1.05,34.8,22.0,41,89,84,82.4,59.9,Medium
+Tier 1,Middle East,Food,21.8,3.5,18.9,16.4,32,29,97,90.5,43.7,Medium
+Tier 1,Europe,Pharmaceuticals,29.5,2.79,19.8,22.9,58,87,40,82.2,65.9,High
+Tier 1,Africa,Electronics,33.6,6.13,19.6,2.2,77,87,33,91.2,78.5,High
+Tier 3,Europe,Automotive,39.3,0.95,38.9,34.8,60,0,28,85.0,67.1,High
+Tier 3,North America,Electronics,20.9,2.37,12.9,20.2,3,76,36,83.8,64.3,Medium
+Tier 2,North America,Electronics,33.9,7.08,27.3,35.5,85,15,54,88.1,55.0,Medium
+Tier 1,Europe,Automotive,30.0,2.85,23.2,11.0,79,49,61,89.0,53.8,Medium
+Tier 3,North America,Automotive,10.9,2.51,24.8,9.1,82,92,7,88.5,89.5,High
+Tier 2,Asia,Electronics,47.0,1.51,26.9,20.9,5,19,100,87.3,28.7,Low
+Tier 2,Middle East,Automotive,13.6,6.21,24.7,20.9,83,56,5,93.8,92.6,High
+Tier 1,Middle East,Pharmaceuticals,32.2,4.07,33.5,20.7,47,78,41,93.6,68.5,High
+Tier 1,Africa,Electronics,31.9,4.07,23.6,19.5,85,48,46,90.2,78.8,High
+Tier 1,Europe,Automotive,30.8,5.06,44.9,13.0,78,7,35,83.6,46.3,Medium
+Tier 3,Europe,Electronics,23.1,4.76,24.5,6.1,88,6,22,75.6,80.6,High
+Tier 2,North America,Electronics,36.3,6.28,3.6,20.3,12,52,54,84.3,61.2,Medium
+Tier 1,Middle East,Electronics,12.4,2.48,31.7,7.7,56,2,1,93.8,51.8,Medium
+Tier 1,Africa,Pharmaceuticals,27.3,7.06,28.7,7.0,73,1,75,85.5,61.1,Medium
+Tier 2,Asia,Food,22.4,0.69,24.4,15.0,60,96,68,68.3,87.6,High
+Tier 1,Europe,Food,21.2,3.86,20.9,21.4,81,53,78,93.1,45.8,Medium
+Tier 3,Europe,Food,32.3,1.13,0.0,33.9,73,47,82,80.1,62.9,Medium
+Tier 2,Europe,Food,38.8,2.98,0.6,25.8,3,10,89,88.6,42.7,Medium
+Tier 2,North America,Textiles,24.6,7.54,43.8,29.5,20,79,15,97.6,55.7,Medium
+Tier 1,Africa,Automotive,35.8,1.42,17.0,23.2,64,51,84,83.6,60.6,Medium
+Tier 2,Asia,Food,28.5,5.95,35.6,20.9,36,22,57,88.4,44.7,Medium
+Tier 2,Africa,Textiles,19.1,1.99,4.8,38.0,36,76,13,90.0,97.2,High
+Tier 2,Middle East,Pharmaceuticals,25.4,1.39,11.4,7.4,92,23,99,91.9,55.1,Medium
+Tier 1,Middle East,Textiles,25.0,2.54,32.1,14.7,9,50,82,88.6,47.2,Medium
+Tier 1,Middle East,Electronics,21.0,3.65,22.8,15.3,52,56,27,84.9,64.8,Medium
+Tier 1,Asia,Textiles,32.3,3.51,30.5,25.1,31,28,90,79.0,53.3,Medium
+Tier 2,Middle East,Pharmaceuticals,30.3,0.92,23.8,10.2,5,88,74,98.2,55.8,Medium
+Tier 1,Europe,Automotive,12.1,4.26,21.5,24.1,37,71,45,93.8,43.7,Medium
+Tier 1,North America,Electronics,11.5,1.92,15.8,22.6,40,29,17,97.7,36.5,Low
+Tier 1,Middle East,Food,32.2,2.86,9.7,24.5,45,15,74,88.5,59.3,Medium
+Tier 2,Middle East,Pharmaceuticals,19.8,4.87,40.8,24.4,16,33,94,95.1,59.9,Medium
+Tier 1,Europe,Automotive,31.0,5.57,42.8,30.3,73,47,20,78.5,79.5,High
+Tier 3,Europe,Automotive,35.8,3.16,11.5,17.6,35,55,1,85.1,65.8,High
+Tier 2,North America,Textiles,15.3,1.75,10.8,22.2,57,40,23,94.5,59.8,Medium
+Tier 1,Asia,Pharmaceuticals,13.9,6.78,19.8,12.1,55,4,30,98.1,69.5,High
+Tier 2,Middle East,Electronics,44.7,0.76,28.1,10.3,57,68,38,100.0,74.1,High
+Tier 1,Asia,Automotive,31.5,0.95,21.8,32.1,51,38,98,89.6,41.8,Medium
+Tier 3,North America,Electronics,23.8,0.64,30.0,11.5,30,33,97,84.4,47.5,Medium
+Tier 2,Middle East,Food,18.7,1.33,23.4,23.1,49,56,68,81.8,76.3,High
+Tier 2,Asia,Textiles,22.9,3.77,22.6,22.2,53,84,22,81.6,84.0,High
+Tier 1,Africa,Textiles,16.1,4.1,53.0,27.4,1,0,22,84.2,50.6,Medium
+Tier 2,Europe,Food,36.8,2.04,17.7,4.7,73,97,9,64.5,80.3,High
+Tier 2,Asia,Food,20.2,6.06,43.7,25.1,44,64,80,82.9,59.4,Medium
+Tier 3,Middle East,Pharmaceuticals,38.9,0.48,41.4,17.5,29,55,23,89.9,75.8,High
+Tier 2,North America,Food,24.0,3.19,30.0,13.2,2,5,90,88.4,18.1,Low
+Tier 2,Middle East,Electronics,17.6,1.26,0.9,16.0,30,71,61,88.7,86.0,High
+Tier 1,Middle East,Pharmaceuticals,23.7,2.81,24.4,26.3,40,72,49,76.7,68.6,High
+Tier 1,North America,Pharmaceuticals,3.0,3.06,17.8,23.8,84,56,93,100.0,45.8,Medium
+Tier 2,Africa,Electronics,26.8,2.7,24.2,17.0,65,80,16,90.9,89.4,High
+Tier 1,Europe,Pharmaceuticals,26.3,3.41,11.2,8.9,42,84,47,87.0,57.7,Medium
+Tier 1,North America,Food,36.2,1.24,33.1,9.5,12,84,26,69.9,61.8,Medium
+Tier 3,Asia,Automotive,9.1,2.67,35.8,24.0,27,33,19,88.8,65.2,High
+Tier 3,Middle East,Pharmaceuticals,39.6,1.45,38.0,7.8,92,68,95,87.3,92.3,High
+Tier 1,Europe,Automotive,36.2,1.07,19.4,17.1,12,5,61,85.2,39.0,Low
+Tier 2,Middle East,Automotive,40.5,3.2,11.3,39.4,63,56,17,84.6,87.2,High
+Tier 1,Africa,Electronics,27.5,2.4,28.2,21.7,52,14,11,92.0,63.3,Medium
+Tier 2,Africa,Automotive,38.1,0.47,45.1,23.9,21,31,32,86.2,81.2,High
+Tier 1,Africa,Textiles,13.3,0.77,24.8,9.5,88,68,84,96.5,68.4,High
+Tier 2,Asia,Textiles,35.1,0.68,29.4,8.2,39,42,15,80.0,54.4,Medium
+Tier 2,Asia,Food,20.3,5.97,21.2,24.4,66,87,75,79.1,82.5,High
+Tier 2,Africa,Food,11.5,0.75,18.0,15.7,9,8,11,95.8,56.8,Medium
+Tier 1,Europe,Food,16.8,3.19,31.9,27.4,97,98,34,94.6,85.3,High
+Tier 3,Asia,Pharmaceuticals,28.1,2.66,22.7,19.1,2,71,53,90.6,43.1,Medium
+Tier 1,Europe,Pharmaceuticals,19.8,4.28,28.8,46.5,31,43,13,89.5,57.9,Medium
+Tier 1,Africa,Food,31.8,0.51,30.1,14.2,92,2,40,84.6,78.7,High
+Tier 2,Europe,Food,9.9,4.53,28.2,21.1,64,4,27,92.7,56.5,Medium
+Tier 1,Asia,Pharmaceuticals,6.7,4.08,30.7,11.6,68,41,5,94.9,68.9,High
+Tier 3,Middle East,Pharmaceuticals,41.7,4.0,13.8,27.1,31,57,1,85.6,83.1,High
+Tier 3,Asia,Pharmaceuticals,37.0,3.62,13.0,22.3,78,51,15,100.0,86.6,High
+Tier 1,Europe,Automotive,17.5,4.16,23.5,11.1,94,30,75,82.8,51.8,Medium
+Tier 3,Asia,Automotive,28.0,1.03,23.8,16.3,62,65,4,100.0,85.8,High
+Tier 1,Middle East,Electronics,38.2,2.02,17.7,29.8,22,62,51,75.6,85.8,High
+Tier 2,North America,Pharmaceuticals,32.2,4.99,26.9,28.8,91,34,3,87.4,87.1,High
+Tier 1,Africa,Food,29.5,3.58,34.9,7.5,0,32,22,77.8,67.7,High
+Tier 3,Europe,Food,39.0,3.68,38.3,15.1,90,44,18,85.6,89.1,High
+Tier 1,Europe,Textiles,20.7,1.5,40.9,33.4,0,75,34,96.4,45.5,Medium
+Tier 1,Asia,Electronics,28.3,2.16,8.2,17.5,5,59,75,87.3,40.1,Medium
+Tier 1,Europe,Food,27.8,0.86,10.0,20.3,4,12,43,94.6,22.0,Low
+Tier 3,North America,Food,25.3,3.19,20.5,27.0,19,93,2,84.5,70.8,High
+Tier 3,Asia,Pharmaceuticals,24.1,1.17,25.0,8.1,73,20,15,74.4,67.9,High
+Tier 2,North America,Automotive,28.7,1.74,21.1,11.3,39,67,31,91.6,61.3,Medium
+Tier 3,Africa,Automotive,28.3,0.38,17.4,16.2,7,1,28,88.1,57.0,Medium
+Tier 3,Middle East,Food,17.5,1.12,20.3,28.4,34,25,57,87.2,71.3,High
+Tier 2,Middle East,Textiles,36.0,1.46,29.8,27.0,100,57,36,82.4,88.5,High
+Tier 1,Africa,Food,18.2,0.84,8.0,24.6,53,85,75,93.4,62.5,Medium
+Tier 2,Middle East,Pharmaceuticals,25.8,5.36,52.1,17.7,73,56,26,80.7,98.5,High
+Tier 2,Middle East,Food,25.0,0.46,24.3,27.8,26,5,68,91.4,42.7,Medium
+Tier 1,Africa,Electronics,31.6,1.57,36.6,17.6,52,96,11,94.8,96.8,High
+Tier 1,Asia,Food,6.8,1.0,17.0,23.4,80,27,99,100.0,24.7,Low
+Tier 2,Africa,Electronics,36.9,2.95,30.9,26.1,68,36,99,94.2,66.7,High
+Tier 1,Europe,Textiles,21.2,4.04,25.2,32.4,0,10,28,89.4,30.6,Low
+Tier 3,Middle East,Textiles,40.2,2.5,34.3,18.3,61,70,24,85.4,87.5,High
+Tier 1,Africa,Pharmaceuticals,23.2,4.03,21.6,15.9,79,45,1,84.9,100.0,High
+Tier 1,North America,Automotive,27.5,6.13,42.6,29.2,13,22,98,82.3,28.8,Low
+Tier 3,Asia,Food,47.1,0.41,6.1,29.8,39,64,4,88.7,74.6,High
+Tier 1,Europe,Food,25.2,2.16,35.4,14.5,65,19,1,85.8,62.8,Medium
+Tier 1,North America,Food,40.4,8.01,25.4,10.0,0,53,10,83.6,47.3,Medium
+Tier 2,Africa,Pharmaceuticals,28.4,0.89,11.8,28.6,71,67,30,80.9,93.1,High
+Tier 3,Africa,Automotive,32.2,1.82,47.4,5.7,85,81,98,95.8,76.6,High
+Tier 1,North America,Electronics,28.7,1.57,46.2,5.3,53,70,17,85.0,52.9,Medium
+Tier 1,Africa,Automotive,36.5,2.77,0.0,16.7,45,57,58,92.1,60.6,Medium
+Tier 2,North America,Pharmaceuticals,21.1,1.64,26.1,18.8,9,3,66,84.4,43.6,Medium
+Tier 3,North America,Pharmaceuticals,18.2,3.49,32.5,9.5,73,23,80,84.0,55.2,Medium
+Tier 2,Africa,Pharmaceuticals,21.6,2.97,29.3,19.8,95,58,70,97.9,72.1,High
+Tier 1,Middle East,Automotive,29.0,3.64,42.2,20.1,88,54,99,81.9,67.3,High
+Tier 1,North America,Textiles,25.8,2.98,39.7,14.2,55,53,67,76.5,51.5,Medium
+Tier 1,North America,Automotive,35.1,6.81,27.2,34.3,3,74,85,75.8,52.4,Medium
+Tier 1,Middle East,Textiles,41.0,1.21,51.3,21.4,28,91,32,90.0,70.4,High
+Tier 2,Middle East,Automotive,18.2,4.99,35.2,27.0,26,50,41,94.0,69.5,High
+Tier 1,North America,Pharmaceuticals,20.7,0.83,19.8,6.4,0,13,74,84.5,29.3,Low
+Tier 2,Asia,Food,13.6,1.06,17.4,6.3,12,44,88,87.3,34.3,Low
+Tier 2,Asia,Automotive,48.3,4.03,38.9,21.7,58,25,1,85.4,79.4,High
+Tier 2,Asia,Automotive,31.0,1.37,14.5,32.8,9,53,44,95.9,58.9,Medium
+Tier 1,North America,Automotive,32.8,3.17,19.1,9.9,3,59,81,84.9,27.0,Low
+Tier 3,Middle East,Textiles,14.6,1.71,21.1,19.1,95,55,12,95.0,86.3,High
+Tier 2,Africa,Electronics,28.0,0.84,28.3,8.1,61,58,36,93.9,78.7,High
+Tier 2,Europe,Pharmaceuticals,33.1,2.74,21.7,12.3,81,31,55,100.0,53.0,Medium
+Tier 1,Middle East,Food,25.5,0.88,8.2,19.5,25,17,9,80.4,69.0,High
+Tier 1,Middle East,Food,38.8,1.72,37.9,14.1,36,86,92,79.7,60.8,Medium
+Tier 3,Asia,Pharmaceuticals,51.1,1.97,19.1,7.6,61,40,37,77.3,77.1,High
+Tier 1,Europe,Electronics,18.5,4.18,48.2,7.4,69,20,79,94.7,33.1,Low
+Tier 1,Europe,Electronics,17.8,2.48,27.6,2.9,37,100,43,88.1,59.6,Medium
+Tier 2,Africa,Pharmaceuticals,19.2,5.99,39.2,21.8,92,3,41,90.1,88.2,High
+Tier 2,Africa,Textiles,44.1,2.07,31.6,22.8,71,34,97,83.6,68.6,High
+Tier 3,Africa,Electronics,38.4,6.19,39.8,22.7,22,74,86,82.5,75.2,High
+Tier 1,North America,Textiles,26.6,3.74,30.8,10.7,9,41,52,87.6,31.5,Low
+Tier 3,North America,Food,28.4,1.67,26.8,26.0,1,85,47,94.5,65.5,High
+Tier 1,Europe,Electronics,19.8,1.29,37.1,23.7,85,36,79,83.1,65.5,High
+Tier 2,Middle East,Automotive,36.9,2.47,53.8,18.1,83,64,69,83.5,67.3,High
+Tier 2,Asia,Automotive,24.2,3.88,20.8,16.7,48,43,98,79.0,52.6,Medium
+Tier 1,Europe,Textiles,25.4,1.37,33.5,12.8,72,47,34,89.9,43.0,Medium
+Tier 1,Asia,Pharmaceuticals,34.1,5.04,23.9,19.5,89,50,12,82.8,70.0,High
+Tier 1,North America,Automotive,26.1,0.8,30.1,30.9,16,98,20,95.8,65.0,High
+Tier 3,Europe,Automotive,25.7,0.66,24.5,27.1,99,76,53,88.5,70.8,High
+Tier 2,Asia,Pharmaceuticals,28.1,1.44,0.0,16.0,49,37,32,84.4,59.7,Medium
+Tier 3,Europe,Electronics,36.0,6.0,21.6,22.3,44,42,81,81.5,64.8,Medium
+Tier 3,Africa,Automotive,44.5,1.76,36.0,9.2,16,40,88,94.8,66.2,High
+Tier 2,North America,Electronics,33.9,2.54,14.8,23.8,67,74,19,74.4,80.5,High
+Tier 2,Africa,Food,36.0,6.16,35.1,11.4,60,59,99,78.8,63.0,Medium
+Tier 1,Africa,Food,26.0,2.49,26.2,23.5,3,53,64,87.9,61.5,Medium
+Tier 1,Africa,Pharmaceuticals,20.9,6.08,21.7,41.8,65,43,27,83.0,76.3,High
+Tier 3,Europe,Electronics,34.5,1.33,34.9,13.4,14,40,21,89.2,69.9,High
+Tier 2,Africa,Automotive,29.7,4.31,32.2,41.4,27,56,17,85.3,64.9,Medium
+Tier 1,Africa,Textiles,13.8,2.7,29.0,21.9,61,83,48,92.7,76.3,High
+Tier 2,Africa,Automotive,24.7,0.11,36.2,12.0,78,97,8,89.9,99.8,High
+Tier 2,Europe,Electronics,27.2,2.94,26.4,11.6,13,6,14,86.3,61.1,Medium
+Tier 3,Europe,Electronics,22.9,1.74,4.3,36.9,47,23,76,79.8,62.4,Medium
+Tier 2,North America,Textiles,42.8,2.16,19.5,21.9,28,69,49,84.3,62.3,Medium
+Tier 1,Africa,Electronics,32.8,1.34,2.3,13.5,71,15,53,73.9,69.8,High
+Tier 1,Africa,Pharmaceuticals,41.7,5.01,31.9,16.4,83,61,33,77.4,95.7,High
+Tier 1,North America,Textiles,30.6,7.33,34.8,21.4,64,42,56,87.6,49.4,Medium
+Tier 2,Asia,Food,28.8,1.27,35.3,17.9,80,19,35,95.7,51.0,Medium
+Tier 3,North America,Pharmaceuticals,18.6,4.86,29.9,20.8,45,50,5,100.0,58.4,Medium
+Tier 2,Middle East,Automotive,28.1,1.87,35.6,32.2,60,51,57,84.3,82.8,High
+Tier 1,North America,Electronics,28.1,1.73,5.1,9.0,29,72,9,81.3,61.5,Medium
+Tier 1,Europe,Electronics,14.3,3.33,22.7,23.2,99,83,69,94.2,64.1,Medium
+Tier 2,Europe,Textiles,22.6,2.75,7.0,17.4,20,96,92,100.0,48.7,Medium
+Tier 3,Asia,Electronics,24.8,2.26,19.7,14.0,93,44,67,98.8,73.7,High
+Tier 1,Europe,Electronics,32.1,4.98,43.4,26.6,75,69,58,77.5,67.4,High
+Tier 1,Middle East,Textiles,32.6,3.25,37.1,6.3,99,79,97,84.4,75.1,High
+Tier 2,Europe,Pharmaceuticals,22.2,4.54,31.9,1.0,64,99,22,93.7,65.3,High
+Tier 1,Africa,Automotive,32.7,3.07,21.8,19.8,35,65,78,91.9,48.3,Medium
+Tier 3,Asia,Food,26.2,1.87,12.1,16.9,28,24,21,92.0,57.4,Medium
+Tier 1,North America,Pharmaceuticals,3.0,3.19,26.2,7.2,18,34,1,90.6,35.0,Low
+Tier 1,North America,Textiles,23.2,2.73,37.3,4.3,97,21,25,92.4,42.4,Medium
+Tier 3,Africa,Pharmaceuticals,38.8,5.74,28.9,33.4,10,19,51,89.1,87.3,High
+Tier 1,Africa,Food,11.2,5.19,5.0,21.7,81,30,7,84.0,60.3,Medium
+Tier 1,North America,Textiles,29.1,7.47,25.3,18.2,70,50,28,93.8,63.8,Medium
+Tier 1,Middle East,Pharmaceuticals,43.9,6.05,1.0,35.6,12,79,5,87.9,86.7,High
+Tier 1,Middle East,Automotive,20.4,1.79,33.7,26.2,92,29,25,84.3,84.8,High
+Tier 1,North America,Textiles,28.0,1.12,15.7,32.2,16,18,72,94.1,37.0,Low
+Tier 1,Asia,Automotive,15.0,0.65,9.3,8.6,16,12,16,97.2,54.8,Medium
+Tier 1,North America,Electronics,44.3,1.36,33.8,8.3,54,19,27,88.9,63.9,Medium
+Tier 1,Europe,Pharmaceuticals,27.2,3.18,30.7,22.9,10,43,14,98.0,47.5,Medium
+Tier 2,North America,Textiles,28.5,2.85,26.8,21.3,10,41,39,86.7,55.5,Medium
+Tier 2,Middle East,Electronics,41.5,0.86,50.3,28.0,63,40,77,86.3,81.5,High
+Tier 1,Europe,Textiles,34.6,2.9,31.6,5.0,97,32,54,66.5,51.4,Medium
+Tier 1,Europe,Textiles,19.2,2.76,16.3,23.6,5,45,21,97.2,46.0,Medium
+Tier 2,Africa,Textiles,21.5,2.83,30.2,25.9,64,65,33,95.8,80.4,High
+Tier 3,Europe,Pharmaceuticals,32.9,1.53,20.6,25.5,60,4,68,95.6,60.6,Medium
+Tier 3,Asia,Automotive,21.8,5.96,39.2,14.7,6,89,48,80.7,55.7,Medium
+Tier 1,Middle East,Pharmaceuticals,6.8,1.84,27.4,22.1,15,30,46,100.0,65.1,High
+Tier 1,Middle East,Electronics,27.5,2.1,28.6,11.8,44,14,87,94.5,50.6,Medium
+Tier 1,Africa,Textiles,13.2,1.0,6.7,15.7,70,17,82,87.3,63.3,Medium
+Tier 1,Middle East,Food,44.2,6.93,24.7,9.7,22,55,25,87.9,44.3,Medium
+Tier 2,Africa,Pharmaceuticals,29.8,3.11,23.3,11.9,43,52,71,89.5,60.4,Medium
+Tier 1,North America,Pharmaceuticals,18.9,1.86,11.7,16.1,49,8,80,78.0,49.7,Medium
+Tier 1,Europe,Food,21.0,2.6,21.3,14.1,71,50,90,93.0,45.9,Medium
+Tier 1,Africa,Pharmaceuticals,9.1,3.68,29.2,11.9,24,22,27,86.4,45.0,Medium
+Tier 2,Europe,Textiles,17.0,2.59,23.9,7.6,69,92,73,78.3,70.1,High
+Tier 1,Europe,Textiles,38.2,4.47,7.1,33.7,84,31,19,85.9,72.7,High
+Tier 3,Africa,Textiles,50.3,1.56,20.7,14.0,58,100,45,80.8,100.0,High
+Tier 1,Africa,Food,35.3,1.75,18.4,20.6,72,58,8,95.2,82.1,High
+Tier 3,Europe,Food,27.1,3.18,26.3,3.9,16,97,61,88.3,77.3,High
+Tier 1,Middle East,Automotive,23.7,6.06,25.0,28.9,91,56,69,92.1,66.8,High
+Tier 3,Africa,Electronics,18.4,1.9,19.1,19.3,30,12,45,93.6,76.2,High
+Tier 3,Middle East,Pharmaceuticals,48.6,2.43,18.6,14.4,19,64,42,88.4,80.2,High
+Tier 3,Asia,Textiles,26.1,3.49,24.8,14.5,55,48,25,80.9,76.2,High
+Tier 3,Middle East,Electronics,49.2,1.69,35.6,25.0,38,82,78,82.9,79.5,High
+Tier 2,Asia,Pharmaceuticals,41.9,0.62,27.3,1.0,46,39,92,83.0,45.9,Medium
+Tier 2,Africa,Electronics,10.6,9.06,41.1,11.4,81,18,14,93.5,80.5,High
+Tier 2,Asia,Pharmaceuticals,21.3,1.15,37.6,17.0,54,11,28,91.3,55.6,Medium
+Tier 1,Africa,Electronics,21.3,3.3,42.0,17.0,37,75,61,84.3,77.1,High
+Tier 2,Asia,Food,27.2,1.39,40.4,38.0,80,23,37,85.4,65.5,High
+Tier 2,North America,Textiles,27.4,2.32,42.8,15.3,38,67,2,98.8,80.9,High
+Tier 3,Europe,Food,58.0,2.63,10.2,25.9,96,13,3,66.7,80.1,High
+Tier 2,Africa,Food,17.2,1.31,31.8,32.5,99,8,24,95.6,91.1,High
+Tier 1,Europe,Automotive,30.3,1.27,38.6,23.4,47,71,97,95.6,56.5,Medium
+Tier 2,Middle East,Pharmaceuticals,34.2,1.72,40.8,12.6,77,34,61,89.7,72.0,High
+Tier 1,Asia,Electronics,28.0,2.32,14.8,7.7,71,57,26,100.0,63.1,Medium
+Tier 1,North America,Automotive,29.1,5.03,31.9,24.0,86,2,6,92.2,50.7,Medium
+Tier 2,Africa,Pharmaceuticals,17.6,1.15,24.9,31.2,46,18,76,93.2,59.6,Medium
+Tier 1,Africa,Food,29.1,2.17,46.2,22.4,41,9,38,83.6,64.2,Medium
+Tier 1,Europe,Electronics,33.1,1.65,7.4,27.9,27,28,40,88.8,47.4,Medium
+Tier 1,Europe,Textiles,31.3,2.84,14.8,38.7,59,28,57,90.7,63.6,Medium
+Tier 1,North America,Pharmaceuticals,33.7,5.02,2.3,24.7,62,37,23,84.3,54.8,Medium
+Tier 1,North America,Textiles,42.1,3.69,25.7,9.2,45,24,73,77.4,37.0,Low
+Tier 1,North America,Pharmaceuticals,37.4,1.87,51.2,18.4,31,46,32,76.3,37.7,Low
+Tier 2,Asia,Pharmaceuticals,28.7,3.46,23.5,29.0,45,90,71,87.7,75.8,High
+Tier 1,Middle East,Food,16.3,0.84,25.2,16.0,50,8,52,80.7,60.3,Medium
+Tier 3,Europe,Textiles,22.0,1.88,30.6,30.0,12,90,15,85.7,88.4,High
+Tier 3,Europe,Electronics,25.8,3.89,22.6,17.5,66,41,63,70.0,79.4,High
+Tier 2,Africa,Pharmaceuticals,30.5,3.6,28.4,20.7,85,58,8,91.7,100.0,High
+Tier 1,Middle East,Electronics,23.2,2.16,28.7,15.2,32,67,72,96.6,66.3,High
+Tier 2,Europe,Pharmaceuticals,18.6,1.95,13.9,19.3,39,74,38,90.5,70.8,High
+Tier 3,Africa,Textiles,16.1,0.73,22.9,19.7,9,95,68,100.0,87.1,High
+Tier 2,Europe,Textiles,11.5,3.78,32.9,5.1,58,100,25,100.0,56.3,Medium
+Tier 3,North America,Automotive,25.7,0.87,35.1,14.5,43,9,41,91.8,45.5,Medium
+Tier 2,Europe,Automotive,13.3,1.22,39.6,8.1,86,41,31,90.9,54.3,Medium
+Tier 2,Asia,Pharmaceuticals,18.0,3.4,28.0,14.7,91,54,26,87.0,87.8,High
+Tier 1,North America,Automotive,24.1,6.95,28.3,11.6,78,52,35,90.1,52.1,Medium
+Tier 2,North America,Electronics,14.6,2.97,33.0,26.1,21,100,6,89.6,68.2,High
+Tier 1,Africa,Automotive,31.8,2.46,16.9,26.2,20,65,40,89.8,70.5,High
+Tier 2,Europe,Pharmaceuticals,35.4,0.59,16.4,22.5,49,40,13,90.2,54.6,Medium
+Tier 3,Africa,Pharmaceuticals,22.5,1.63,22.5,7.9,62,92,52,87.4,96.9,High
+Tier 1,Middle East,Textiles,23.6,7.76,8.7,17.2,3,73,10,93.6,49.5,Medium
+Tier 2,Asia,Pharmaceuticals,33.4,2.75,28.9,7.2,50,80,1,83.8,68.1,High
+Tier 1,Middle East,Automotive,20.9,5.2,36.6,16.8,8,63,44,88.0,62.8,Medium
+Tier 2,North America,Food,20.2,3.26,15.5,23.2,26,6,30,82.0,38.2,Low
+Tier 1,Europe,Food,40.0,2.83,29.2,25.9,36,98,88,81.6,69.1,High
+Tier 3,North America,Pharmaceuticals,36.8,5.41,16.5,21.8,4,72,27,98.4,67.0,High
+Tier 1,Europe,Pharmaceuticals,34.0,3.49,11.8,28.1,26,15,40,78.6,57.0,Medium
+Tier 3,Middle East,Automotive,37.3,0.23,48.7,20.1,63,25,24,88.5,86.0,High
+Tier 3,North America,Textiles,8.2,0.23,12.0,16.1,100,34,89,90.4,62.6,Medium
+Tier 2,North America,Textiles,41.5,1.65,8.6,25.0,78,25,79,68.1,49.0,Medium
+Tier 2,Europe,Electronics,31.9,6.06,26.6,25.3,30,62,18,88.3,76.2,High
+Tier 2,Europe,Automotive,38.1,3.11,27.2,13.8,95,55,26,80.0,80.3,High
+Tier 3,North America,Automotive,31.9,3.03,32.0,21.0,44,21,19,87.9,84.3,High
+Tier 1,North America,Textiles,28.5,2.11,48.0,15.6,35,70,16,94.0,65.5,High
+Tier 2,Europe,Electronics,25.2,0.98,14.7,1.9,85,28,25,90.1,59.4,Medium
+Tier 1,North America,Automotive,31.7,0.92,17.1,21.5,40,16,86,89.0,37.4,Low
+Tier 2,Europe,Automotive,24.9,6.36,43.3,7.6,74,96,46,80.1,79.9,High
+Tier 1,North America,Pharmaceuticals,36.7,2.44,35.3,20.6,16,31,39,89.6,53.5,Medium
+Tier 2,Asia,Automotive,12.1,1.44,33.6,5.7,33,23,20,90.6,67.5,High
+Tier 2,North America,Pharmaceuticals,22.6,2.47,16.9,12.2,99,72,19,74.6,78.8,High
+Tier 2,Middle East,Food,48.4,5.51,37.5,14.5,24,77,56,85.8,62.2,Medium
+Tier 2,Africa,Textiles,21.7,4.62,33.6,27.6,85,15,76,95.8,54.2,Medium
+Tier 2,Middle East,Electronics,25.6,6.81,26.3,13.7,47,5,56,96.1,48.1,Medium
+Tier 2,Middle East,Electronics,19.2,2.44,17.0,9.4,96,85,66,100.0,76.6,High
+Tier 2,Asia,Electronics,31.4,4.02,25.3,20.9,42,50,27,90.8,80.4,High
+Tier 2,Europe,Textiles,20.6,1.22,43.8,16.3,50,46,95,93.3,62.2,Medium
+Tier 3,Middle East,Food,26.1,3.49,10.9,24.3,39,42,83,94.8,78.6,High
+Tier 1,Africa,Pharmaceuticals,36.5,0.83,14.4,9.9,21,59,88,79.2,68.9,High
+Tier 1,North America,Food,21.0,4.1,16.5,19.7,85,68,67,76.6,55.1,Medium
+Tier 1,Africa,Pharmaceuticals,35.9,8.09,19.1,37.8,57,8,70,79.0,50.7,Medium
+Tier 2,Europe,Automotive,36.2,1.68,23.8,16.1,51,26,8,94.0,53.1,Medium
+Tier 1,Asia,Pharmaceuticals,38.5,0.9,35.5,19.5,37,96,17,80.2,54.5,Medium
+Tier 2,Asia,Food,29.4,8.26,29.5,4.7,78,16,14,87.3,56.5,Medium
+Tier 2,North America,Electronics,60.4,5.46,24.7,11.2,35,91,49,80.6,62.2,Medium
+Tier 1,Middle East,Food,38.5,2.4,27.3,21.7,24,40,59,85.8,59.2,Medium
+Tier 3,Europe,Pharmaceuticals,31.2,5.88,31.5,15.4,8,19,12,75.7,64.0,Medium
+Tier 2,Middle East,Electronics,19.2,4.49,3.8,22.9,88,60,76,91.0,71.3,High
+Tier 1,Middle East,Automotive,27.0,2.1,36.9,21.4,7,66,55,84.5,65.8,High
+Tier 1,Europe,Pharmaceuticals,42.3,1.27,14.1,7.5,85,35,60,95.5,45.6,Medium
+Tier 1,Europe,Automotive,45.1,4.61,18.7,26.1,38,80,92,89.3,52.2,Medium
+Tier 1,Middle East,Automotive,42.8,0.92,28.1,8.1,0,6,59,80.9,32.9,Low
+Tier 1,Middle East,Food,35.9,1.77,23.1,11.9,93,12,1,97.5,81.9,High
+Tier 3,Asia,Pharmaceuticals,15.4,7.58,29.8,19.8,74,62,77,90.7,73.9,High
+Tier 1,Europe,Pharmaceuticals,32.9,1.41,25.7,30.5,73,58,88,74.5,63.5,Medium
+Tier 1,North America,Food,15.6,3.15,20.5,10.0,55,70,9,89.7,51.6,Medium
+Tier 2,North America,Electronics,13.1,6.53,42.3,19.2,76,85,54,100.0,70.4,High
+Tier 2,Asia,Automotive,30.4,0.54,32.5,19.2,13,93,47,81.5,72.8,High
+Tier 3,Africa,Electronics,33.2,4.63,27.6,23.3,23,51,16,84.1,70.0,High
+Tier 2,Europe,Textiles,37.0,0.53,32.3,27.5,54,50,28,75.9,80.4,High
+Tier 2,Europe,Electronics,33.0,2.05,15.5,14.8,74,93,86,77.4,57.9,Medium
+Tier 1,Asia,Textiles,33.3,0.88,50.1,26.1,59,97,40,80.4,75.9,High
+Tier 3,Africa,Electronics,18.2,2.76,10.9,28.6,41,4,54,81.1,90.4,High
+Tier 2,Europe,Automotive,27.0,2.09,25.4,32.3,67,51,78,83.2,70.8,High
+Tier 3,Africa,Food,12.9,0.76,20.6,22.0,5,92,45,100.0,70.3,High
+Tier 1,North America,Textiles,8.0,3.76,20.1,19.3,51,5,90,91.8,30.5,Low
+Tier 3,Africa,Electronics,35.4,0.94,18.5,14.2,39,98,50,91.2,100.0,High
+Tier 2,Asia,Automotive,20.5,4.56,14.7,6.3,50,75,99,95.8,47.9,Medium
+Tier 1,Asia,Textiles,36.7,1.53,38.3,15.8,13,15,15,77.3,46.3,Medium
+Tier 2,Africa,Automotive,39.1,3.91,9.5,18.9,91,64,89,77.5,79.3,High
+Tier 2,Africa,Automotive,21.8,0.59,35.8,17.1,86,43,12,95.0,92.6,High
+Tier 1,North America,Food,33.9,2.37,31.8,22.8,95,33,82,81.0,38.7,Low
+Tier 2,Asia,Electronics,21.4,1.65,19.4,6.4,84,62,67,94.2,71.0,High
+Tier 3,Africa,Textiles,9.5,1.86,30.4,16.5,67,74,56,100.0,83.0,High
+Tier 1,Europe,Textiles,29.2,3.26,22.1,34.0,29,90,89,76.2,56.2,Medium
+Tier 2,Africa,Textiles,23.3,0.97,10.8,26.0,11,42,65,86.5,63.2,Medium
+Tier 1,Africa,Automotive,23.6,0.28,10.9,22.9,61,16,70,87.9,65.6,High
+Tier 1,Africa,Electronics,47.8,0.23,31.9,21.1,95,87,76,78.8,84.3,High
+Tier 3,Middle East,Pharmaceuticals,12.7,1.94,31.2,15.1,36,33,85,87.3,78.3,High
+Tier 2,Middle East,Automotive,31.8,4.52,26.9,4.0,100,76,24,81.6,100.0,High
+Tier 1,North America,Textiles,18.1,3.78,19.3,21.7,15,80,85,89.1,37.4,Low
+Tier 3,Asia,Food,37.1,5.75,21.7,1.0,28,5,59,84.2,64.9,Medium
+Tier 3,Europe,Textiles,31.0,2.17,20.1,15.4,65,41,4,93.0,79.9,High
+Tier 1,Middle East,Food,31.8,6.25,3.0,18.0,49,8,92,84.1,50.1,Medium
+Tier 3,Africa,Food,18.6,6.64,24.7,14.4,76,61,78,95.6,92.2,High
+Tier 1,North America,Electronics,20.3,6.47,30.3,35.4,34,80,90,83.3,42.6,Medium
+Tier 3,Middle East,Electronics,37.3,1.44,24.8,32.6,78,56,78,76.5,74.8,High
+Tier 2,Asia,Electronics,45.7,6.39,45.2,26.3,30,32,35,78.2,63.4,Medium
+Tier 2,North America,Pharmaceuticals,32.8,3.36,11.9,10.6,15,98,35,88.5,58.5,Medium
+Tier 1,North America,Automotive,19.0,1.99,16.1,33.4,57,8,28,95.8,67.6,High
+Tier 3,Africa,Textiles,31.4,5.67,25.6,23.0,51,14,41,94.9,71.7,High
+Tier 1,Europe,Electronics,52.3,0.99,26.9,10.5,57,36,4,82.9,61.2,Medium
+Tier 1,Europe,Textiles,29.0,0.93,1.2,18.3,2,95,75,92.7,49.8,Medium
+Tier 1,Europe,Food,42.6,4.04,31.2,25.7,41,90,76,91.8,68.5,High
+Tier 2,Asia,Electronics,20.6,1.02,27.0,13.2,9,56,99,84.3,36.8,Low
+Tier 1,North America,Electronics,27.6,2.34,0.0,19.1,81,96,56,85.7,53.0,Medium
+Tier 3,Middle East,Automotive,34.2,1.96,22.6,20.5,8,91,99,100.0,82.7,High
+Tier 2,Africa,Automotive,32.0,3.96,14.3,9.2,94,59,21,91.3,91.6,High
+Tier 1,Africa,Automotive,20.3,6.4,18.6,15.8,5,11,48,91.0,58.3,Medium
+Tier 1,Asia,Pharmaceuticals,19.9,3.91,7.9,9.8,61,90,79,94.9,66.4,High
+Tier 1,Europe,Electronics,37.9,2.12,29.0,24.9,33,64,79,75.1,60.8,Medium
+Tier 2,Europe,Electronics,39.9,2.1,45.1,10.7,11,14,78,79.4,35.6,Low
+Tier 3,Europe,Food,43.1,2.29,27.2,20.3,36,84,47,75.8,71.4,High
+Tier 1,Africa,Textiles,46.0,2.47,0.0,6.9,4,40,8,84.9,47.2,Medium
+Tier 3,Asia,Automotive,29.3,0.71,27.4,8.9,70,79,87,84.9,63.9,Medium
+Tier 1,Asia,Textiles,24.9,1.79,21.7,8.5,87,26,39,88.9,58.4,Medium
+Tier 3,Africa,Automotive,41.5,1.35,10.8,15.7,33,1,65,81.6,61.4,Medium
+Tier 3,Africa,Automotive,35.1,1.7,28.2,19.4,44,45,14,74.0,81.9,High
+Tier 2,Europe,Electronics,18.2,3.49,34.6,20.9,14,45,94,95.5,42.6,Medium
+Tier 2,Europe,Pharmaceuticals,17.7,3.34,16.0,3.8,48,87,26,77.2,83.8,High
+Tier 3,North America,Pharmaceuticals,32.9,6.02,4.3,16.7,95,11,100,79.0,58.0,Medium
+Tier 1,North America,Food,26.2,4.06,0.0,12.0,54,92,72,77.6,47.9,Medium
+Tier 1,Africa,Electronics,27.7,0.3,16.0,22.3,88,15,34,82.0,85.1,High
+Tier 1,North America,Electronics,38.7,3.42,22.1,15.9,78,94,37,85.0,63.4,Medium
+Tier 2,Asia,Pharmaceuticals,35.6,5.47,17.8,17.4,12,71,98,92.2,64.2,Medium
+Tier 2,North America,Electronics,41.3,4.04,15.8,12.0,5,36,60,71.7,44.2,Medium
+Tier 2,North America,Electronics,8.7,3.69,30.8,31.8,36,96,70,88.0,65.4,High
+Tier 3,North America,Food,30.5,4.33,29.6,7.7,94,36,62,73.3,84.3,High
+Tier 1,North America,Textiles,34.9,4.64,26.4,14.8,16,64,24,79.9,42.2,Medium
+Tier 2,Africa,Pharmaceuticals,12.7,3.18,33.8,18.9,4,1,14,91.5,52.6,Medium
+Tier 1,Africa,Electronics,21.5,3.28,16.1,16.0,96,10,1,93.9,74.5,High
+Tier 1,Europe,Textiles,19.6,5.16,10.9,11.9,19,35,41,73.4,45.6,Medium
+Tier 2,Europe,Pharmaceuticals,28.2,1.88,17.7,3.5,35,24,69,91.1,67.5,High
+Tier 3,Middle East,Food,44.3,1.6,16.9,12.5,78,22,31,76.1,76.8,High
+Tier 2,North America,Electronics,48.2,2.62,0.0,10.3,9,38,23,72.8,43.0,Medium
+Tier 1,North America,Pharmaceuticals,19.9,2.37,17.5,31.4,17,61,39,89.8,43.2,Medium
+Tier 2,Asia,Electronics,33.3,5.22,37.3,36.1,73,12,24,88.7,71.0,High
+Tier 1,Europe,Food,33.6,7.38,33.6,17.6,0,75,44,82.6,56.6,Medium
+Tier 3,Middle East,Automotive,31.9,1.31,30.3,6.8,71,85,56,78.8,84.2,High
+Tier 2,Africa,Textiles,32.0,0.33,25.6,23.9,54,84,28,86.2,90.9,High
+Tier 1,Middle East,Electronics,31.0,1.47,41.4,10.2,24,19,4,81.6,79.1,High
+Tier 1,Europe,Food,44.9,1.32,11.3,13.6,61,88,11,87.1,72.1,High
+Tier 1,Asia,Electronics,39.0,7.24,12.4,13.0,32,13,42,89.3,48.7,Medium
+Tier 3,Asia,Food,17.4,5.58,37.5,14.0,95,10,18,95.7,92.3,High
+Tier 2,Europe,Pharmaceuticals,36.0,1.18,24.3,15.2,41,73,80,85.3,51.5,Medium
+Tier 2,North America,Textiles,36.9,6.14,15.9,7.5,75,76,17,90.8,67.2,High
+Tier 2,Africa,Food,31.1,1.77,30.6,12.4,27,12,3,79.3,68.5,High
+Tier 2,Africa,Automotive,39.3,1.44,18.7,26.2,84,41,62,96.8,74.4,High
+Tier 1,Asia,Electronics,29.9,1.46,13.9,17.7,29,41,63,79.8,32.4,Low
+Tier 3,Middle East,Pharmaceuticals,30.0,4.67,13.6,19.0,51,72,68,71.3,86.9,High
+Tier 1,Europe,Pharmaceuticals,29.2,2.23,27.9,1.0,80,52,16,96.4,63.3,Medium
+Tier 2,Asia,Electronics,7.8,2.56,26.5,25.6,93,60,69,87.7,69.6,High
+Tier 2,North America,Pharmaceuticals,27.2,4.66,42.2,12.5,75,8,87,87.1,47.8,Medium
+Tier 2,Asia,Automotive,21.3,1.21,20.5,27.0,67,98,61,82.3,80.4,High
+Tier 3,Europe,Automotive,16.1,1.44,20.3,19.2,69,56,40,100.0,61.0,Medium
+Tier 1,North America,Electronics,42.3,0.7,41.3,13.5,41,67,49,96.6,54.0,Medium
+Tier 2,Europe,Automotive,33.0,1.44,35.8,4.6,69,48,82,96.9,57.8,Medium
+Tier 1,North America,Automotive,27.7,0.72,25.7,35.4,58,24,15,88.5,43.0,Medium
+Tier 2,North America,Electronics,22.4,2.63,5.3,24.4,52,67,73,95.4,71.0,High
+Tier 1,Middle East,Pharmaceuticals,31.0,2.75,14.3,24.9,31,29,27,85.7,52.3,Medium
+Tier 1,Asia,Automotive,37.9,1.2,11.4,32.6,35,22,88,92.7,31.6,Low
+Tier 1,Asia,Electronics,19.7,0.43,24.4,19.8,12,55,14,87.4,58.7,Medium
+Tier 1,North America,Pharmaceuticals,28.0,1.07,17.9,28.8,72,36,52,98.8,57.1,Medium
+Tier 1,Europe,Electronics,36.7,4.28,43.2,14.2,2,90,41,80.6,62.9,Medium
+Tier 2,Middle East,Textiles,8.6,2.63,5.1,23.9,11,66,49,90.0,73.5,High
+Tier 2,Asia,Pharmaceuticals,27.4,4.58,10.1,13.0,29,37,39,83.0,53.8,Medium
+Tier 1,North America,Textiles,23.7,2.44,26.9,14.0,14,3,4,89.6,42.1,Medium
+Tier 1,Africa,Textiles,26.7,3.12,30.3,18.8,75,34,86,84.4,61.4,Medium
+Tier 1,Asia,Textiles,23.0,1.42,0.0,7.9,12,11,54,92.3,37.1,Low
+Tier 2,Europe,Pharmaceuticals,29.4,3.33,3.2,20.6,46,22,61,82.9,53.2,Medium
+Tier 1,Africa,Pharmaceuticals,47.2,0.43,20.8,15.5,74,28,53,88.1,63.8,Medium
+Tier 1,North America,Food,24.8,6.1,40.3,2.1,59,65,53,96.9,48.2,Medium
+Tier 1,Asia,Electronics,30.9,3.45,46.7,14.3,59,10,61,86.3,29.8,Low
+Tier 2,Europe,Textiles,47.9,2.86,19.0,15.2,34,16,42,96.8,57.1,Medium
+Tier 1,Middle East,Automotive,22.5,1.17,22.0,24.8,45,3,14,97.1,62.8,Medium
+Tier 2,Africa,Electronics,46.1,3.35,14.0,20.3,77,92,3,96.6,79.9,High
+Tier 2,Europe,Automotive,28.1,2.31,31.6,29.6,48,99,54,86.7,80.3,High
+Tier 2,North America,Automotive,45.8,1.46,42.3,22.2,70,30,19,70.9,68.1,High
+Tier 2,Middle East,Electronics,35.5,3.15,39.1,13.6,83,46,46,79.7,71.3,High
+Tier 2,Asia,Food,31.1,0.97,23.7,17.5,24,30,61,82.6,42.8,Medium
+Tier 1,Europe,Electronics,27.3,1.93,13.9,15.2,12,53,60,80.8,38.8,Low
+Tier 2,Middle East,Textiles,21.8,0.42,24.1,21.9,46,55,17,74.3,73.6,High
+Tier 2,Asia,Pharmaceuticals,28.8,5.66,40.6,18.5,38,25,67,92.6,44.4,Medium
+Tier 1,Middle East,Food,37.0,2.69,19.2,13.0,15,65,95,71.4,70.4,High
+Tier 2,North America,Automotive,27.9,2.16,2.2,18.1,76,0,37,93.7,56.9,Medium
+Tier 1,Africa,Electronics,24.8,3.59,19.7,21.7,63,65,12,100.0,100.0,High
+Tier 2,Asia,Electronics,25.5,4.71,20.7,9.9,66,75,51,81.3,73.8,High
+Tier 2,Africa,Food,37.9,1.43,2.1,20.5,71,5,62,87.5,73.9,High
+Tier 3,Europe,Food,40.3,4.52,26.8,5.4,43,73,40,79.9,65.9,High
+Tier 3,Asia,Automotive,21.3,1.16,30.1,26.8,51,74,60,95.3,73.6,High
+Tier 2,Middle East,Automotive,21.3,3.92,46.3,22.2,22,98,77,79.9,73.9,High
+Tier 2,North America,Textiles,31.8,0.63,8.0,31.0,73,81,58,85.9,77.1,High
+Tier 2,Africa,Textiles,43.3,0.56,32.8,9.1,95,2,80,91.5,65.6,High
+Tier 1,Asia,Pharmaceuticals,39.5,0.79,35.6,27.1,88,8,15,84.2,67.3,High
+Tier 3,Asia,Automotive,15.5,1.77,30.2,25.5,41,13,30,79.5,70.3,High
+Tier 2,North America,Automotive,25.4,3.76,11.9,16.5,5,58,56,95.9,45.6,Medium
+Tier 1,Africa,Pharmaceuticals,18.7,2.79,11.2,15.0,88,71,26,80.4,83.2,High
+Tier 1,North America,Pharmaceuticals,25.3,3.45,25.2,9.3,58,66,100,87.9,38.7,Low
+Tier 3,Middle East,Electronics,44.0,1.44,25.1,7.2,78,33,68,87.1,86.5,High
+Tier 1,Africa,Electronics,13.8,1.5,17.3,12.0,30,20,42,92.3,54.4,Medium
+Tier 1,Africa,Pharmaceuticals,11.8,4.12,39.5,8.0,87,6,78,100.0,59.1,Medium
+Tier 1,North America,Food,19.7,0.73,19.2,30.8,84,37,99,95.3,44.7,Medium
+Tier 1,Middle East,Electronics,30.9,2.05,1.3,6.0,1,30,2,85.0,68.0,High
+Tier 1,North America,Pharmaceuticals,34.2,1.6,21.3,19.2,57,30,56,89.9,29.1,Low
+Tier 2,Middle East,Electronics,32.4,3.51,29.8,21.5,48,8,43,86.8,67.7,High
+Tier 1,North America,Automotive,39.8,6.08,28.1,20.9,66,29,76,82.4,36.0,Low
+Tier 3,North America,Food,10.4,4.81,28.0,21.6,26,84,31,92.6,76.2,High
+Tier 3,North America,Automotive,39.9,1.07,41.9,25.6,9,24,33,81.3,57.4,Medium
+Tier 1,Middle East,Automotive,24.9,0.83,10.6,14.4,27,88,77,90.1,49.1,Medium
+Tier 1,Middle East,Textiles,35.3,2.31,18.9,18.7,53,8,90,81.5,52.9,Medium
+Tier 2,Africa,Electronics,14.8,4.78,42.5,15.7,27,64,15,76.4,85.3,High
+Tier 1,Middle East,Electronics,28.0,2.53,0.4,28.4,46,10,62,95.0,51.9,Medium
+Tier 1,Asia,Textiles,30.4,1.53,23.4,34.8,39,38,78,82.8,49.4,Medium
+Tier 3,North America,Pharmaceuticals,39.6,2.5,38.7,8.4,70,96,17,84.8,87.9,High
+Tier 3,Europe,Electronics,12.1,2.79,38.6,1.8,41,77,67,86.0,76.0,High
+Tier 2,Asia,Pharmaceuticals,28.3,1.25,31.9,22.6,14,51,98,82.4,45.7,Medium
+Tier 1,Asia,Pharmaceuticals,17.1,5.86,32.2,26.6,64,63,85,81.3,67.4,High
+Tier 2,North America,Automotive,33.1,1.79,11.5,33.7,21,66,20,92.6,64.6,Medium
+Tier 2,Africa,Pharmaceuticals,35.8,1.12,40.5,23.9,30,79,100,93.8,81.0,High
+Tier 1,North America,Food,40.9,3.03,9.6,29.2,71,59,36,83.4,62.2,Medium
+Tier 2,North America,Automotive,22.6,1.7,10.3,31.3,27,51,48,85.2,51.4,Medium
+Tier 1,Asia,Textiles,37.3,5.12,28.7,29.7,6,7,30,71.4,38.2,Low
+Tier 1,Middle East,Pharmaceuticals,41.6,1.1,18.1,25.0,36,96,70,89.4,70.4,High
+Tier 2,Asia,Textiles,11.6,0.22,26.5,7.7,39,57,13,87.9,59.6,Medium
+Tier 1,Africa,Electronics,34.1,3.59,29.2,17.9,69,29,71,77.0,79.1,High
+Tier 1,Africa,Automotive,37.6,1.83,45.3,20.4,71,13,6,84.9,67.4,High
+Tier 3,Africa,Food,25.4,6.62,29.2,17.2,0,61,85,83.6,64.8,Medium
+Tier 3,Europe,Textiles,15.9,1.42,16.6,17.7,76,79,33,80.3,89.4,High
+Tier 2,Asia,Automotive,37.4,1.59,32.1,30.5,75,81,52,75.1,91.0,High
+Tier 3,Europe,Textiles,16.0,4.36,14.0,11.9,17,89,23,91.9,80.4,High
+Tier 3,Middle East,Electronics,26.2,2.26,35.0,24.4,34,90,11,83.1,100.0,High
+Tier 1,Europe,Pharmaceuticals,27.6,2.82,24.8,20.5,77,62,3,90.6,70.3,High
+Tier 1,Africa,Automotive,35.2,3.42,28.8,11.1,58,95,98,85.6,70.5,High
+Tier 1,Asia,Pharmaceuticals,21.7,1.55,2.6,9.4,34,7,14,96.6,64.6,Medium
+Tier 1,Asia,Textiles,21.2,4.8,0.0,4.4,76,39,6,82.1,81.1,High
+Tier 2,Europe,Food,29.0,1.48,6.0,21.9,63,48,52,88.8,69.1,High
+Tier 1,Middle East,Food,38.1,2.81,44.9,17.5,51,70,97,88.5,71.0,High
+Tier 2,Middle East,Automotive,50.9,4.19,10.2,11.4,0,30,9,75.5,75.7,High
+Tier 1,Europe,Textiles,12.9,2.58,32.8,3.0,65,29,26,99.1,39.5,Low
+Tier 1,Middle East,Pharmaceuticals,31.2,2.76,16.3,21.5,18,91,56,74.4,70.2,High
+Tier 3,Middle East,Food,17.1,3.85,21.1,16.6,92,65,50,83.6,100.0,High
+Tier 1,North America,Food,38.2,3.37,23.5,12.3,19,64,15,71.9,64.1,Medium
+Tier 1,North America,Food,18.6,1.98,43.7,10.3,3,18,96,84.7,23.2,Low
+Tier 1,Asia,Food,21.3,4.36,31.0,16.1,37,50,36,87.0,69.9,High
+Tier 2,Europe,Pharmaceuticals,22.1,2.83,28.6,21.8,35,42,68,94.4,54.7,Medium
+Tier 2,North America,Food,27.2,2.71,39.6,15.4,35,62,46,86.1,65.4,High
+Tier 2,Asia,Textiles,31.2,4.42,16.4,8.5,93,92,59,81.1,82.8,High
+Tier 1,North America,Automotive,32.8,5.23,36.8,17.5,27,28,91,73.6,41.5,Medium
+Tier 1,Asia,Pharmaceuticals,27.9,2.59,34.8,26.4,84,81,33,78.5,82.7,High
+Tier 3,Middle East,Electronics,14.7,1.55,34.7,18.3,16,63,82,93.4,80.1,High
+Tier 2,Asia,Automotive,35.3,2.24,22.1,18.5,62,50,30,91.3,82.4,High
+Tier 2,Asia,Food,27.5,4.59,18.8,15.4,13,95,32,83.3,66.4,High
+Tier 2,Middle East,Food,39.6,4.16,13.6,10.9,23,14,4,91.5,69.6,High
+Tier 2,Europe,Automotive,20.9,6.07,14.3,10.6,14,68,35,80.8,71.6,High
+Tier 1,Europe,Pharmaceuticals,12.0,6.72,13.0,4.7,33,40,59,86.9,41.9,Medium
+Tier 1,Europe,Textiles,27.7,3.43,28.4,27.4,46,68,64,84.6,44.9,Medium
+Tier 2,Europe,Electronics,41.0,3.18,21.3,21.7,86,14,44,93.8,52.7,Medium
+Tier 1,Middle East,Electronics,29.6,2.55,29.2,18.7,76,74,36,87.5,71.6,High
+Tier 3,Middle East,Automotive,26.0,7.07,29.9,20.4,70,6,23,72.9,79.4,High
+Tier 2,Europe,Food,19.3,10.98,11.3,20.7,49,35,91,92.3,42.6,Medium
+Tier 2,Middle East,Automotive,45.6,3.12,10.9,12.1,28,91,39,94.7,87.2,High
+Tier 3,Middle East,Textiles,17.7,1.9,21.3,15.4,29,63,31,88.4,79.2,High
+Tier 2,North America,Textiles,20.7,0.82,14.7,14.2,13,49,95,83.6,52.4,Medium
+Tier 3,North America,Pharmaceuticals,33.7,4.27,13.4,38.1,67,33,64,90.7,57.3,Medium
+Tier 2,Africa,Automotive,9.4,2.77,44.3,26.2,78,9,85,100.0,61.1,Medium
+Tier 3,North America,Electronics,40.7,5.14,5.6,19.3,55,11,39,88.2,62.7,Medium
+Tier 1,Europe,Textiles,34.2,2.39,48.3,28.9,58,72,44,74.0,73.6,High
+Tier 2,North America,Textiles,37.0,2.39,27.5,27.9,37,27,73,89.8,58.3,Medium
+Tier 2,Africa,Pharmaceuticals,33.6,4.56,35.8,7.0,97,7,98,87.4,59.7,Medium
+Tier 1,Middle East,Pharmaceuticals,26.4,4.44,34.4,16.2,89,44,79,79.9,76.2,High
+Tier 1,Asia,Food,17.4,3.22,31.4,17.9,41,40,47,98.7,35.4,Low
+Tier 3,North America,Food,26.6,6.22,43.9,22.9,76,96,60,88.8,89.4,High
+Tier 2,Middle East,Electronics,18.2,3.44,11.0,16.2,35,23,35,98.6,51.4,Medium
+Tier 1,Europe,Food,32.9,2.72,22.1,17.2,12,27,46,78.1,47.1,Medium
+Tier 1,Africa,Textiles,36.1,0.73,13.8,14.3,29,16,39,88.4,68.8,High
+Tier 1,Africa,Food,42.8,3.74,3.6,26.4,84,19,10,76.1,89.8,High
+Tier 1,Africa,Pharmaceuticals,31.7,2.48,16.1,6.5,48,53,88,87.7,44.9,Medium
+Tier 3,Asia,Pharmaceuticals,37.2,1.22,46.5,14.6,87,22,14,95.4,73.6,High
+Tier 1,North America,Automotive,25.0,5.39,21.9,3.3,32,72,27,76.6,63.0,Medium
+Tier 1,North America,Food,23.2,4.81,47.8,9.8,46,82,26,77.8,69.1,High
+Tier 2,Middle East,Automotive,32.7,7.23,49.0,20.5,7,49,23,90.3,72.5,High
+Tier 1,Africa,Automotive,24.1,6.4,59.9,20.7,78,24,50,86.3,50.5,Medium
+Tier 1,Europe,Automotive,30.7,0.19,46.9,15.5,31,82,97,95.5,56.1,Medium
+Tier 2,North America,Automotive,17.4,4.7,52.3,27.0,9,97,33,83.4,79.4,High
+Tier 2,Middle East,Automotive,19.2,2.68,27.9,28.8,22,92,74,89.8,74.7,High
+Tier 3,Middle East,Electronics,34.4,0.43,26.7,17.4,67,92,74,91.0,89.9,High
+Tier 2,Middle East,Food,36.9,1.49,27.5,20.0,82,81,77,86.5,85.9,High
+Tier 2,Europe,Pharmaceuticals,18.1,2.62,24.0,14.4,96,74,63,77.2,86.3,High
+Tier 2,Africa,Textiles,34.7,6.03,25.8,23.0,23,96,75,100.0,78.6,High
+Tier 3,Asia,Electronics,22.7,2.23,33.0,8.4,59,34,77,90.1,59.5,Medium
+Tier 2,North America,Food,28.2,1.19,18.4,32.4,46,93,69,78.2,71.7,High
+Tier 3,Middle East,Electronics,42.2,0.54,7.5,27.1,72,2,56,86.1,75.0,High
+Tier 2,Asia,Pharmaceuticals,36.1,0.77,28.4,8.4,67,84,10,88.5,80.4,High
+Tier 3,North America,Pharmaceuticals,36.0,2.56,15.7,11.7,7,33,51,91.7,36.0,Low
+Tier 1,North America,Pharmaceuticals,47.1,3.26,16.9,21.4,15,29,76,87.8,40.8,Medium
+Tier 2,Middle East,Food,21.0,0.77,22.3,15.3,59,68,35,88.3,90.5,High
+Tier 1,Asia,Textiles,18.1,2.57,19.5,22.4,53,17,25,77.7,65.9,High
+Tier 2,Europe,Automotive,20.8,4.54,37.3,15.1,89,100,60,91.4,84.9,High
+Tier 2,Europe,Textiles,25.5,0.79,22.0,30.2,85,73,14,77.0,83.6,High
+Tier 3,Middle East,Electronics,4.5,3.92,37.9,18.1,5,1,72,100.0,54.0,Medium
+Tier 3,Europe,Automotive,25.9,3.15,26.5,37.4,58,85,99,82.2,84.2,High
+Tier 1,North America,Automotive,22.6,2.26,22.9,22.8,41,10,49,93.1,48.2,Medium
+Tier 2,Middle East,Textiles,35.8,1.81,25.9,7.2,48,83,3,80.6,100.0,High
+Tier 2,Middle East,Electronics,31.5,1.81,8.5,34.7,6,82,28,82.9,73.8,High
+Tier 1,Asia,Automotive,22.0,4.59,28.1,26.8,84,65,4,82.2,72.7,High
+Tier 1,Africa,Pharmaceuticals,33.9,3.53,34.2,21.0,16,60,46,89.9,63.4,Medium
+Tier 1,Asia,Textiles,35.2,6.92,35.9,23.2,95,83,31,78.7,72.1,High
+Tier 2,Asia,Pharmaceuticals,20.3,3.37,7.8,8.5,94,85,78,94.2,59.3,Medium
+Tier 2,Asia,Textiles,23.1,0.73,5.8,3.6,82,71,85,85.0,68.6,High
+Tier 3,Europe,Food,5.7,5.79,17.6,17.7,11,17,44,90.2,56.8,Medium
+Tier 2,Africa,Food,17.1,3.16,40.6,29.0,41,67,98,90.0,72.7,High
+Tier 3,Europe,Food,20.6,6.78,26.7,21.2,2,20,45,88.3,57.0,Medium
+Tier 1,Middle East,Electronics,28.7,3.08,14.7,31.7,61,4,12,80.1,55.9,Medium
+Tier 2,North America,Pharmaceuticals,18.5,7.37,6.6,28.6,87,15,91,92.4,47.1,Medium
+Tier 1,Asia,Pharmaceuticals,22.9,1.6,15.8,18.2,53,46,40,87.0,55.2,Medium
+Tier 2,North America,Automotive,15.7,1.91,15.0,27.5,2,97,89,94.6,52.4,Medium
+Tier 3,Asia,Electronics,29.7,3.28,35.2,30.2,30,3,74,86.1,41.8,Medium
+Tier 3,North America,Electronics,32.3,1.83,36.2,17.4,17,7,94,90.2,32.2,Low
+Tier 3,North America,Food,32.0,4.94,11.4,16.3,43,9,65,81.9,49.9,Medium
+Tier 1,North America,Food,28.1,1.18,33.0,19.1,37,19,60,82.1,50.2,Medium
+Tier 1,Europe,Automotive,12.6,0.97,31.8,1.0,83,54,24,95.0,62.4,Medium
+Tier 1,Middle East,Food,21.8,1.98,9.8,20.2,22,82,28,85.5,81.2,High
+Tier 1,North America,Food,23.9,0.65,23.0,23.8,30,4,33,99.2,37.8,Low
+Tier 2,Europe,Textiles,24.0,3.07,28.1,19.2,23,81,31,88.4,66.0,High
+Tier 2,North America,Textiles,28.7,1.98,26.0,20.8,89,92,60,77.5,80.7,High
+Tier 2,Asia,Textiles,42.3,0.74,3.5,17.7,29,8,88,79.7,42.0,Medium
+Tier 3,Africa,Electronics,36.1,0.2,25.6,2.0,100,45,4,78.8,94.8,High
+Tier 2,Middle East,Food,18.1,1.93,31.6,31.3,67,82,62,97.6,67.9,High
+Tier 3,Europe,Automotive,34.8,0.06,43.0,15.1,30,70,76,91.6,56.9,Medium
+Tier 1,Middle East,Pharmaceuticals,34.4,1.37,16.0,13.1,60,18,45,85.3,68.0,High
+Tier 1,Middle East,Food,19.9,4.0,17.5,28.9,12,14,28,90.7,67.0,High
+Tier 2,Middle East,Food,36.5,3.91,21.5,25.8,91,45,44,83.4,76.8,High
+Tier 3,Asia,Pharmaceuticals,26.4,5.58,27.5,20.2,96,85,83,92.1,66.5,High
+Tier 1,Africa,Textiles,13.9,2.39,25.2,24.2,29,95,92,94.7,74.9,High
+Tier 2,Africa,Electronics,32.6,3.4,31.3,8.8,17,48,69,90.2,64.0,Medium
+Tier 2,Africa,Electronics,30.2,0.93,10.5,17.4,43,53,49,85.8,63.8,Medium
+Tier 1,Africa,Electronics,25.7,3.68,28.8,28.4,77,56,65,82.7,48.4,Medium
+Tier 1,Africa,Textiles,27.6,3.84,15.1,12.6,63,49,68,91.2,57.9,Medium
+Tier 3,Middle East,Pharmaceuticals,20.8,1.6,22.3,10.0,3,65,77,100.0,60.4,Medium
+Tier 2,Asia,Pharmaceuticals,34.1,4.88,44.5,18.6,0,27,15,92.0,44.7,Medium
+Tier 1,North America,Food,27.6,1.56,7.2,18.8,23,54,8,98.6,59.5,Medium
+Tier 3,Europe,Pharmaceuticals,29.7,3.25,20.6,23.2,76,61,35,87.4,73.2,High
+Tier 1,Europe,Pharmaceuticals,31.6,0.41,8.7,7.0,26,56,26,80.2,53.6,Medium
+Tier 3,Africa,Electronics,16.5,4.02,25.8,1.0,90,98,62,83.4,100.0,High
+Tier 1,Africa,Electronics,19.1,3.81,36.6,25.4,30,75,53,98.6,71.1,High
+Tier 2,North America,Textiles,5.9,2.16,26.0,9.3,90,74,92,80.3,60.8,Medium
+Tier 1,Middle East,Pharmaceuticals,33.6,5.69,22.6,13.1,92,81,78,94.6,72.9,High
+Tier 1,Asia,Electronics,15.9,1.36,39.9,1.0,73,53,15,85.4,70.6,High
+Tier 3,Europe,Automotive,29.3,4.34,28.0,26.2,17,30,85,99.3,55.2,Medium
+Tier 1,Africa,Automotive,31.7,1.33,33.8,20.8,7,54,78,86.0,47.9,Medium
+Tier 1,North America,Automotive,34.0,4.88,32.6,20.5,17,93,39,89.3,54.1,Medium
+Tier 1,North America,Automotive,16.0,1.58,0.0,20.4,63,88,6,100.0,63.1,Medium
+Tier 2,North America,Food,27.3,1.44,23.1,1.5,69,35,80,85.4,46.7,Medium
+Tier 3,Europe,Electronics,44.7,0.74,11.1,10.1,99,48,20,80.7,100.0,High
+Tier 3,Africa,Automotive,45.1,1.59,14.0,14.4,96,27,23,77.8,100.0,High
+Tier 1,Middle East,Pharmaceuticals,37.9,5.35,41.7,12.0,31,1,48,76.0,51.7,Medium
+Tier 1,Middle East,Pharmaceuticals,31.4,0.63,19.5,15.8,39,31,9,84.6,78.1,High
+Tier 1,Europe,Textiles,17.9,0.68,46.7,20.0,78,10,40,86.8,53.3,Medium
+Tier 2,Middle East,Textiles,35.2,4.22,7.1,26.1,78,36,25,75.5,69.6,High
+Tier 3,Africa,Automotive,26.4,5.96,11.0,6.2,31,5,6,84.5,92.5,High
+Tier 2,Middle East,Pharmaceuticals,33.6,2.14,33.1,17.9,3,32,91,88.8,49.2,Medium
+Tier 2,North America,Electronics,21.7,0.46,19.9,23.7,9,72,27,83.4,40.9,Medium
+Tier 1,Europe,Food,26.3,1.24,27.7,10.6,83,85,55,86.9,50.8,Medium
+Tier 3,North America,Electronics,29.6,1.72,22.7,16.5,35,89,82,96.8,74.0,High
+Tier 2,Europe,Electronics,30.5,2.25,22.3,21.7,73,56,49,76.5,55.2,Medium
+Tier 1,Middle East,Food,32.9,1.65,20.3,18.1,80,55,30,99.6,86.6,High
+Tier 1,Asia,Electronics,22.2,0.51,26.2,23.4,90,97,75,84.8,72.0,High
+Tier 1,Asia,Pharmaceuticals,14.6,4.8,31.7,18.8,49,56,70,91.2,59.3,Medium
+Tier 1,Middle East,Electronics,44.2,1.71,43.4,15.5,64,8,2,91.8,65.1,High
+Tier 1,Europe,Food,52.9,1.62,21.6,8.6,19,94,82,91.5,53.8,Medium
+Tier 2,North America,Food,32.5,1.65,19.3,20.0,95,62,12,89.4,80.8,High
+Tier 2,North America,Pharmaceuticals,14.8,0.66,17.7,18.8,89,67,74,86.7,64.4,Medium
+Tier 1,North America,Textiles,20.3,5.81,41.6,10.1,39,9,10,82.2,37.6,Low
+Tier 1,Middle East,Pharmaceuticals,33.1,0.87,32.3,22.7,37,47,7,82.3,75.9,High
+Tier 3,Europe,Electronics,41.4,2.34,1.2,28.1,73,46,13,96.6,64.3,Medium
+Tier 2,Middle East,Electronics,15.9,4.75,0.7,12.7,41,82,75,86.7,80.2,High
+Tier 2,Europe,Automotive,26.8,0.94,14.0,12.2,73,38,46,90.3,62.7,Medium
+Tier 1,Europe,Automotive,30.0,2.82,26.8,11.9,9,34,61,79.0,43.8,Medium
+Tier 3,North America,Automotive,36.6,3.41,23.6,4.6,27,68,29,76.1,46.2,Medium
+Tier 1,Africa,Automotive,24.6,2.6,30.2,34.0,78,1,12,88.1,64.5,Medium
+Tier 1,Europe,Pharmaceuticals,12.4,2.21,21.9,14.4,92,75,79,89.3,55.3,Medium
+Tier 3,North America,Electronics,34.2,1.21,40.8,11.1,2,0,84,84.1,43.7,Medium
+Tier 2,Asia,Food,39.2,2.03,33.3,9.0,78,24,84,73.8,48.6,Medium
+Tier 2,Asia,Automotive,27.2,2.32,24.9,14.9,6,50,7,86.8,85.5,High
+Tier 2,Middle East,Food,32.1,2.54,37.7,12.4,87,19,93,96.7,59.0,Medium
+Tier 2,Middle East,Pharmaceuticals,23.3,2.24,4.2,29.5,25,3,55,82.5,49.6,Medium
+Tier 1,Europe,Textiles,19.5,2.35,23.0,8.0,36,42,20,95.8,49.0,Medium
+Tier 1,Middle East,Pharmaceuticals,38.3,1.49,25.7,5.7,72,71,20,60.4,74.5,High
+Tier 1,Europe,Automotive,31.9,3.12,31.2,22.4,84,24,51,80.0,46.0,Medium
+Tier 1,Europe,Pharmaceuticals,32.9,2.01,3.4,17.1,41,27,61,72.5,55.8,Medium
+Tier 3,North America,Food,43.0,8.0,20.9,16.2,31,68,5,89.0,81.3,High
+Tier 1,Europe,Pharmaceuticals,17.5,0.95,28.8,22.5,98,95,50,96.8,76.6,High
+Tier 2,Africa,Pharmaceuticals,22.5,3.35,29.7,19.1,97,52,24,81.0,100.0,High
+Tier 2,North America,Pharmaceuticals,29.6,3.65,38.2,17.6,52,56,92,88.1,56.2,Medium
+Tier 2,Europe,Automotive,22.4,0.39,33.1,6.8,2,83,62,98.0,41.4,Medium
+Tier 1,North America,Automotive,35.8,2.63,23.3,4.7,97,6,38,94.3,55.7,Medium
+Tier 2,Middle East,Textiles,26.1,4.53,32.1,12.4,62,99,43,83.8,77.0,High
+Tier 3,Europe,Food,18.1,3.04,21.6,9.3,55,48,84,74.1,58.0,Medium
+Tier 2,Africa,Electronics,28.7,5.64,25.8,20.2,11,38,70,79.1,64.0,Medium
+Tier 3,North America,Textiles,29.7,4.56,33.5,3.6,100,62,39,91.0,76.7,High
+Tier 3,Middle East,Food,37.3,2.26,23.5,14.4,72,92,84,99.2,69.0,High
+Tier 2,Africa,Electronics,31.9,0.18,28.3,16.6,21,94,63,86.6,69.0,High
+Tier 1,North America,Food,32.6,4.27,35.5,17.7,36,78,6,80.7,65.3,High
+Tier 2,Asia,Pharmaceuticals,31.2,4.42,32.5,21.2,34,48,64,100.0,50.4,Medium
+Tier 1,Middle East,Textiles,26.1,8.5,38.8,15.4,87,15,94,87.7,66.4,High
+Tier 2,Asia,Pharmaceuticals,20.8,5.08,51.9,12.7,48,19,87,79.3,60.6,Medium
+Tier 3,North America,Pharmaceuticals,30.9,1.92,32.4,28.0,88,84,5,85.7,83.3,High
+Tier 2,Africa,Automotive,24.7,4.25,18.5,15.4,69,12,89,94.2,62.6,Medium
+Tier 1,North America,Automotive,44.9,3.9,30.1,29.4,37,48,99,81.2,57.4,Medium
+Tier 1,Middle East,Food,41.4,1.51,29.6,15.4,40,41,17,89.3,66.3,High
+Tier 3,North America,Textiles,34.3,2.29,31.4,17.9,81,71,64,74.1,73.6,High
+Tier 1,Europe,Textiles,31.8,4.31,41.9,16.9,50,34,76,75.1,54.7,Medium
+Tier 1,Europe,Food,27.1,1.82,3.8,19.8,68,70,5,82.4,69.3,High
+Tier 1,North America,Food,15.4,4.57,42.2,14.6,12,51,83,87.7,47.9,Medium
+Tier 1,Asia,Pharmaceuticals,25.8,2.33,46.2,18.8,43,89,40,90.1,60.2,Medium
+Tier 2,North America,Automotive,29.0,5.27,30.8,30.2,58,18,30,90.0,55.1,Medium
+Tier 2,North America,Food,30.3,2.23,31.1,26.4,34,76,26,100.0,72.7,High
+Tier 1,Africa,Automotive,32.7,0.74,21.1,26.4,85,72,51,81.3,85.0,High
+Tier 1,Asia,Automotive,37.2,2.68,24.1,7.3,21,83,80,82.2,52.2,Medium
+Tier 1,Africa,Textiles,21.1,4.73,32.4,8.6,85,49,83,83.0,51.2,Medium
+Tier 1,North America,Pharmaceuticals,21.2,2.11,31.6,19.7,6,32,23,96.7,39.0,Low
+Tier 1,Middle East,Automotive,42.5,3.85,32.6,24.2,43,52,83,90.3,67.4,High
+Tier 2,North America,Textiles,35.7,1.17,31.5,13.8,52,98,83,82.3,56.3,Medium
+Tier 1,Europe,Textiles,24.1,2.08,34.8,12.4,25,19,7,100.0,52.4,Medium
+Tier 1,Africa,Automotive,26.9,1.5,33.4,29.2,54,66,32,82.8,83.0,High
+Tier 1,Europe,Pharmaceuticals,27.0,3.2,11.7,23.5,90,22,2,94.2,62.8,Medium
+Tier 1,Asia,Pharmaceuticals,28.3,2.83,34.0,26.5,44,78,99,97.0,64.3,Medium
+Tier 1,Middle East,Food,32.7,7.85,46.3,14.5,54,42,48,73.8,64.5,Medium
+Tier 1,Middle East,Textiles,53.3,0.56,23.7,13.8,96,86,28,84.9,85.2,High
+Tier 3,Africa,Pharmaceuticals,29.9,7.13,42.0,25.6,93,16,90,65.3,81.8,High
+Tier 1,North America,Food,34.6,1.71,13.0,15.9,1,12,69,91.3,28.8,Low
+Tier 2,Asia,Pharmaceuticals,11.1,1.92,23.6,13.1,73,96,95,84.3,75.1,High
+Tier 2,Asia,Textiles,23.2,4.55,16.3,10.7,85,33,81,91.4,44.9,Medium
+Tier 1,North America,Pharmaceuticals,40.3,7.59,40.6,13.9,95,8,96,86.6,50.0,Medium
+Tier 1,Europe,Automotive,32.0,6.28,43.7,25.0,80,84,22,92.1,75.0,High
+Tier 2,Africa,Pharmaceuticals,3.0,7.92,22.8,5.9,8,41,21,97.8,72.0,High
+Tier 3,Asia,Textiles,34.7,0.51,38.1,23.0,76,93,8,86.4,100.0,High
+Tier 1,Africa,Food,47.2,4.05,43.8,12.3,85,44,35,78.3,74.9,High
+Tier 1,Europe,Electronics,8.0,3.34,23.6,16.3,53,76,56,91.7,45.9,Medium
+Tier 1,Asia,Electronics,43.2,3.87,25.6,16.8,2,58,57,74.4,52.0,Medium
+Tier 2,Europe,Pharmaceuticals,3.0,2.32,32.8,16.2,19,48,68,92.6,50.8,Medium
+Tier 2,Asia,Textiles,37.4,4.55,13.9,15.7,27,49,74,81.4,63.0,Medium
+Tier 1,North America,Pharmaceuticals,27.9,1.46,25.3,14.4,87,25,82,82.0,41.8,Medium
+Tier 1,Europe,Pharmaceuticals,4.5,3.5,49.7,13.4,12,74,52,81.0,42.7,Medium
+Tier 3,North America,Food,32.5,0.15,18.0,28.6,75,53,28,77.9,66.6,High
+Tier 1,North America,Pharmaceuticals,39.5,1.3,34.2,18.2,18,0,44,62.3,27.3,Low
+Tier 2,Asia,Textiles,31.6,1.21,30.3,17.0,84,40,88,84.5,56.8,Medium
+Tier 2,Asia,Food,33.8,3.98,22.0,12.8,1,41,82,87.3,43.5,Medium
+Tier 1,Asia,Food,23.9,0.5,26.7,14.7,23,89,92,70.3,72.0,High
+Tier 1,Asia,Food,9.4,1.01,45.0,12.9,10,43,55,94.6,27.1,Low
+Tier 1,Asia,Food,34.9,1.43,30.6,24.1,55,57,78,84.7,58.4,Medium
+Tier 3,Europe,Electronics,45.5,4.09,32.5,12.0,78,8,42,73.2,61.7,Medium
+Tier 1,North America,Pharmaceuticals,39.3,3.27,43.2,1.0,42,39,1,80.5,57.2,Medium
+Tier 1,Europe,Electronics,8.1,3.72,20.5,18.5,53,28,75,99.4,36.2,Low
+Tier 1,Europe,Pharmaceuticals,12.9,2.83,11.4,15.8,64,50,9,84.3,73.2,High
+Tier 1,North America,Electronics,19.5,8.19,45.2,13.3,45,90,64,87.4,65.6,High
+Tier 2,North America,Pharmaceuticals,12.1,2.26,25.6,25.3,76,94,100,94.0,62.4,Medium
+Tier 1,Europe,Automotive,28.4,5.63,34.7,1.0,28,28,3,79.8,64.5,Medium
+Tier 2,Europe,Electronics,31.9,1.6,14.9,30.6,17,61,74,93.4,60.1,Medium
+Tier 2,North America,Electronics,13.7,2.96,28.7,26.4,18,96,87,93.7,67.9,High
+Tier 3,Asia,Pharmaceuticals,35.8,2.1,10.8,13.0,17,23,63,83.3,55.5,Medium
+Tier 1,North America,Electronics,34.0,4.4,24.8,14.4,3,44,69,100.0,42.9,Medium
+Tier 3,Africa,Textiles,22.5,4.05,16.2,22.0,4,50,91,95.0,59.6,Medium
+Tier 2,Europe,Food,26.3,7.09,13.5,22.2,5,0,78,73.6,30.6,Low
+Tier 1,Asia,Food,8.5,1.35,20.4,12.9,15,47,4,90.3,74.8,High
+Tier 2,Middle East,Electronics,24.7,2.26,0.0,5.1,64,12,78,100.0,45.8,Medium
+Tier 3,Asia,Food,28.1,1.52,10.1,34.9,24,31,76,80.6,57.5,Medium
+Tier 1,Asia,Food,29.7,0.57,33.4,25.6,59,11,23,87.9,38.9,Low
+Tier 3,Asia,Automotive,31.8,0.89,28.2,19.3,7,74,66,95.3,56.3,Medium
+Tier 2,Africa,Electronics,30.4,3.01,11.1,19.4,80,84,85,90.7,74.2,High
+Tier 2,Africa,Pharmaceuticals,25.4,1.65,30.6,23.0,35,27,85,93.7,54.8,Medium
+Tier 3,North America,Food,30.9,3.63,13.5,23.9,44,4,88,90.9,50.7,Medium
+Tier 1,Middle East,Electronics,38.0,2.23,32.7,1.3,68,49,78,84.5,65.3,High
+Tier 3,Middle East,Electronics,27.0,1.36,22.6,15.2,100,11,13,82.3,79.8,High
+Tier 1,Middle East,Automotive,31.2,3.13,20.1,14.4,80,44,49,88.9,62.3,Medium
+Tier 2,North America,Pharmaceuticals,26.1,1.77,22.9,16.7,40,54,24,85.1,72.2,High
+Tier 2,Africa,Pharmaceuticals,21.5,1.34,54.7,24.2,34,47,8,86.0,97.4,High
+Tier 1,Middle East,Pharmaceuticals,33.2,0.74,14.9,3.7,34,52,27,96.7,73.7,High
+Tier 1,Asia,Automotive,22.4,1.66,26.7,7.2,8,57,91,86.3,24.0,Low
+Tier 1,Europe,Electronics,31.9,3.33,33.4,12.5,34,16,60,97.5,48.4,Medium
+Tier 1,Africa,Electronics,28.3,2.59,12.5,19.2,76,69,77,88.7,90.3,High
+Tier 1,North America,Electronics,25.0,2.98,4.9,24.7,27,67,51,86.5,36.8,Low
+Tier 1,Europe,Food,24.7,5.27,16.8,31.1,39,14,36,74.0,61.1,Medium
+Tier 1,Africa,Food,22.9,0.49,33.1,15.7,6,43,49,100.0,57.9,Medium
+Tier 1,Middle East,Pharmaceuticals,11.5,2.04,19.9,24.6,25,29,99,91.8,42.7,Medium
+Tier 2,North America,Electronics,31.8,1.26,21.2,23.7,6,40,29,70.6,56.7,Medium
+Tier 2,North America,Pharmaceuticals,30.3,1.4,34.9,22.3,47,78,32,93.8,71.6,High
+Tier 2,Asia,Textiles,36.5,0.34,14.3,17.8,29,60,85,85.3,65.3,High
+Tier 1,Europe,Automotive,22.7,1.41,22.9,14.8,97,91,38,82.5,84.4,High
+Tier 3,North America,Pharmaceuticals,47.0,2.77,5.8,9.5,59,57,91,88.1,47.0,Medium
+Tier 2,Africa,Pharmaceuticals,24.2,3.07,27.8,8.9,37,4,98,70.0,48.9,Medium
+Tier 1,Europe,Automotive,19.2,4.3,26.8,20.8,54,71,7,83.7,69.7,High
+Tier 1,Asia,Pharmaceuticals,18.1,1.62,33.5,17.6,96,7,67,88.1,65.7,High
+Tier 2,North America,Pharmaceuticals,10.7,4.71,10.3,14.7,18,34,10,96.8,29.0,Low
+Tier 1,Africa,Pharmaceuticals,43.3,6.88,21.7,23.3,25,94,88,96.5,62.4,Medium
+Tier 2,North America,Food,41.7,6.69,8.7,16.4,55,99,12,79.6,66.9,High
+Tier 3,Europe,Pharmaceuticals,34.0,5.96,21.0,10.7,10,14,89,87.0,31.3,Low
+Tier 1,Middle East,Electronics,19.0,2.67,41.8,15.9,52,99,77,100.0,77.4,High
+Tier 1,Middle East,Electronics,46.1,2.17,20.2,24.6,15,98,54,82.1,67.0,High
+Tier 3,Europe,Pharmaceuticals,24.5,0.91,7.6,9.8,87,88,21,92.0,66.3,High
+Tier 2,Africa,Textiles,25.3,3.69,15.8,19.7,78,83,27,78.6,94.8,High
+Tier 1,North America,Electronics,42.4,2.94,4.7,17.6,4,7,44,96.5,50.8,Medium
+Tier 3,Asia,Electronics,34.6,4.63,8.5,11.9,54,12,85,79.2,41.0,Medium
+Tier 3,North America,Food,50.0,1.63,32.1,15.7,21,61,90,83.1,61.0,Medium
+Tier 2,Africa,Pharmaceuticals,30.5,3.3,6.6,5.4,58,10,51,87.7,80.1,High
+Tier 2,Europe,Automotive,24.0,2.5,27.7,18.9,55,25,24,88.8,60.2,Medium
+Tier 1,North America,Automotive,21.9,1.96,24.3,7.1,97,98,57,85.9,85.3,High
+Tier 1,Middle East,Food,9.5,7.91,17.6,26.6,17,91,84,91.5,56.7,Medium
+Tier 2,Middle East,Pharmaceuticals,25.2,0.88,26.7,17.3,50,25,55,100.0,75.9,High
+Tier 1,Africa,Food,39.4,2.27,12.7,13.4,97,54,90,99.9,79.8,High
+Tier 2,Asia,Automotive,34.0,2.13,34.1,27.3,11,54,1,84.3,68.9,High
+Tier 3,North America,Pharmaceuticals,28.2,2.93,15.6,9.7,25,26,51,83.6,41.2,Medium
+Tier 1,North America,Textiles,18.1,0.9,19.4,12.0,72,23,5,84.9,48.0,Medium
+Tier 2,Asia,Automotive,30.3,4.68,17.9,3.4,10,44,62,100.0,25.5,Low
+Tier 1,Middle East,Automotive,38.1,2.26,32.3,28.5,20,60,62,85.2,67.8,High
+Tier 3,Asia,Electronics,32.3,4.74,30.5,33.0,96,81,32,92.6,98.6,High
+Tier 1,North America,Food,29.7,0.85,0.0,4.6,58,84,80,92.2,51.5,Medium
+Tier 2,Europe,Electronics,20.0,0.22,27.1,11.5,5,2,96,100.0,25.6,Low
+Tier 2,Asia,Automotive,36.7,2.37,3.1,18.6,86,66,46,82.9,88.6,High
+Tier 1,Africa,Food,3.0,3.39,19.9,13.9,52,62,44,85.9,74.8,High
+Tier 2,Europe,Electronics,31.8,1.0,22.7,17.7,48,4,20,99.7,48.1,Medium
+Tier 2,Europe,Textiles,53.7,4.06,19.8,17.1,100,84,3,85.5,90.5,High
+Tier 2,Africa,Pharmaceuticals,12.9,3.78,30.0,21.3,31,60,41,93.9,94.2,High
+Tier 2,Africa,Automotive,25.6,1.42,32.6,10.3,38,72,45,98.9,81.6,High
+Tier 3,Asia,Pharmaceuticals,27.9,1.62,14.7,19.5,58,66,77,91.1,67.3,High
+Tier 1,Europe,Food,23.4,0.94,14.3,9.1,24,33,87,100.0,31.8,Low
+Tier 2,Middle East,Pharmaceuticals,38.4,3.92,23.6,14.7,12,20,11,85.2,70.3,High
+Tier 1,Middle East,Textiles,32.7,0.66,5.5,4.1,13,38,16,92.9,54.1,Medium
+Tier 2,Africa,Textiles,29.5,0.53,18.3,14.8,31,76,57,91.2,71.0,High
+Tier 2,North America,Automotive,36.0,1.3,40.2,13.4,8,64,38,83.1,55.4,Medium
+Tier 1,Asia,Food,28.2,2.66,5.9,25.5,50,63,71,85.5,70.9,High
+Tier 1,Africa,Automotive,59.8,0.88,19.9,17.5,100,13,33,76.1,84.5,High
+Tier 3,Asia,Textiles,29.5,4.24,16.9,19.0,25,0,42,87.7,53.4,Medium
+Tier 1,Asia,Automotive,30.0,4.03,48.1,17.8,4,67,45,82.6,61.1,Medium
+Tier 2,Middle East,Automotive,10.9,6.04,17.5,1.0,3,96,61,93.3,66.5,High
+Tier 1,Middle East,Food,22.6,2.0,18.2,2.0,16,36,7,91.6,62.5,Medium
+Tier 3,Asia,Food,39.5,1.04,11.6,15.5,59,45,89,85.9,66.5,High
+Tier 1,Asia,Electronics,14.6,6.86,24.1,20.2,47,96,34,90.4,50.7,Medium
+Tier 1,North America,Pharmaceuticals,6.4,0.47,27.2,16.1,40,23,22,90.0,19.2,Low
+Tier 3,Europe,Automotive,28.3,1.08,13.4,11.1,76,52,65,85.6,71.7,High
+Tier 3,Middle East,Food,41.7,5.66,35.9,16.1,39,8,14,70.1,71.9,High
+Tier 1,North America,Pharmaceuticals,28.4,2.24,27.3,15.4,62,26,60,86.2,31.2,Low
+Tier 2,North America,Textiles,24.6,1.91,34.2,24.2,100,37,7,81.4,68.8,High
+Tier 2,North America,Textiles,9.4,1.07,20.1,23.8,17,69,27,93.6,68.2,High
+Tier 3,Europe,Food,32.5,1.36,26.9,13.6,11,31,73,81.3,55.0,Medium
+Tier 1,Europe,Food,34.6,1.26,21.4,17.6,21,46,38,71.4,58.9,Medium
+Tier 2,Middle East,Textiles,10.2,4.58,41.5,20.2,15,30,91,100.0,54.5,Medium
+Tier 2,North America,Electronics,39.3,2.11,25.4,21.4,83,14,36,82.4,53.4,Medium
+Tier 2,North America,Food,35.7,1.97,24.1,31.2,88,80,70,95.2,77.7,High
+Tier 2,North America,Food,39.3,3.61,18.5,17.8,56,67,3,79.7,80.2,High
+Tier 2,Europe,Electronics,33.8,1.33,17.8,27.3,13,65,98,97.8,46.0,Medium
+Tier 1,Africa,Textiles,34.5,2.07,26.9,8.7,85,58,62,77.3,76.4,High
+Tier 3,North America,Food,33.2,2.39,33.8,12.9,92,13,71,86.9,68.4,High
+Tier 3,Middle East,Automotive,36.7,3.3,15.8,1.0,41,52,33,76.6,74.5,High
+Tier 2,Africa,Pharmaceuticals,9.8,2.66,25.5,19.2,67,71,29,100.0,95.8,High
+Tier 1,Africa,Pharmaceuticals,13.0,3.18,26.2,23.2,61,49,44,89.2,77.9,High
+Tier 1,Middle East,Textiles,20.6,6.52,28.3,1.0,53,73,26,93.1,71.7,High
+Tier 2,Middle East,Textiles,26.7,0.08,3.5,19.5,35,33,3,91.6,87.8,High
+Tier 1,North America,Textiles,31.9,0.66,12.9,22.8,28,51,67,86.6,33.3,Low
+Tier 3,Middle East,Food,31.2,1.41,7.6,22.4,27,38,72,90.3,64.9,Medium
+Tier 1,Europe,Electronics,39.2,0.66,24.4,8.4,36,100,68,94.2,49.2,Medium
+Tier 2,Middle East,Textiles,39.5,1.27,13.2,24.2,76,18,56,89.0,73.7,High
+Tier 3,Asia,Electronics,19.3,0.36,18.0,18.1,83,28,53,91.6,81.5,High
+Tier 1,Africa,Electronics,30.4,1.52,9.7,22.7,11,68,99,90.4,47.5,Medium
+Tier 1,Europe,Electronics,19.5,5.24,19.2,17.0,5,5,53,100.0,60.8,Medium
+Tier 2,Middle East,Textiles,26.1,1.14,10.5,21.0,48,51,71,85.3,62.8,Medium
+Tier 2,Asia,Pharmaceuticals,31.2,3.11,33.1,26.9,77,2,42,72.9,67.4,High
+Tier 1,Asia,Automotive,3.0,4.31,29.8,16.4,56,53,4,85.5,66.7,High
+Tier 2,Africa,Electronics,52.1,2.94,25.8,20.3,83,32,35,72.9,86.6,High
+Tier 3,Africa,Pharmaceuticals,33.7,0.68,20.4,28.0,72,19,73,80.1,73.4,High
+Tier 2,Europe,Food,22.0,4.41,0.0,16.9,71,50,64,81.9,72.2,High
+Tier 1,Asia,Textiles,47.3,0.98,18.5,9.0,54,33,70,82.1,41.2,Medium
+Tier 1,Africa,Pharmaceuticals,24.5,1.82,14.9,23.4,5,7,75,90.1,30.0,Low
+Tier 1,Africa,Food,29.3,5.61,27.0,29.5,18,53,22,86.9,62.4,Medium
+Tier 1,Asia,Textiles,23.1,0.52,31.4,28.3,75,57,82,84.2,71.9,High
+Tier 1,Middle East,Textiles,44.5,4.96,27.9,23.7,31,66,72,88.3,74.4,High
+Tier 2,Europe,Automotive,27.0,2.66,39.2,1.0,73,90,31,91.0,55.5,Medium
+Tier 1,Middle East,Textiles,29.5,2.44,17.2,12.9,34,70,51,97.7,71.0,High
+Tier 3,North America,Pharmaceuticals,40.0,1.71,16.7,13.3,1,80,86,90.0,37.4,Low
+Tier 1,Asia,Textiles,33.9,6.24,36.5,18.4,68,65,17,81.3,71.9,High
+Tier 1,Europe,Electronics,27.5,2.83,26.0,31.5,90,67,31,96.2,59.7,Medium
+Tier 2,North America,Electronics,39.1,5.45,21.0,9.4,45,80,20,84.5,78.0,High
+Tier 3,Middle East,Textiles,53.4,0.73,46.2,35.9,13,66,31,86.3,90.5,High
+Tier 1,Asia,Food,31.2,0.12,30.9,14.9,41,50,21,92.3,67.4,High
+Tier 1,Africa,Electronics,29.2,4.79,21.7,11.9,97,73,81,84.8,74.8,High
+Tier 1,Middle East,Textiles,29.7,2.72,15.8,24.8,32,97,100,87.2,62.5,Medium
+Tier 2,Africa,Electronics,41.1,0.78,39.9,25.4,7,49,97,83.2,47.4,Medium
+Tier 2,Africa,Food,22.0,3.22,26.5,23.2,77,22,36,82.4,70.8,High
+Tier 1,Asia,Automotive,25.2,6.2,24.3,11.8,24,40,94,71.1,50.7,Medium
+Tier 1,Asia,Electronics,12.6,2.43,32.1,22.0,3,1,9,86.5,47.6,Medium
+Tier 2,Middle East,Textiles,16.2,4.53,34.6,9.7,69,30,12,90.8,77.5,High
+Tier 3,Asia,Textiles,22.8,4.78,30.6,11.6,34,89,33,95.1,89.3,High
+Tier 2,Asia,Electronics,27.4,1.7,34.6,17.2,13,10,29,93.1,37.9,Low
+Tier 2,North America,Electronics,45.7,5.28,29.4,11.4,5,89,92,78.9,57.8,Medium
+Tier 1,Africa,Food,33.4,2.39,30.7,26.4,18,56,76,80.8,51.8,Medium
+Tier 1,Middle East,Electronics,18.9,5.15,15.2,13.4,15,32,76,87.1,61.5,Medium
+Tier 1,North America,Food,20.7,7.84,45.7,16.2,1,47,81,79.9,41.2,Medium
+Tier 2,Asia,Textiles,41.7,1.24,9.2,11.0,37,88,73,69.0,75.8,High
+Tier 3,Europe,Food,39.3,2.26,27.7,26.3,83,12,51,73.2,64.6,Medium
+Tier 3,Middle East,Automotive,28.3,7.46,8.0,12.7,39,57,6,94.3,100.0,High
+Tier 3,Asia,Electronics,23.6,2.42,22.8,27.1,3,27,2,100.0,83.8,High
+Tier 3,North America,Food,39.2,3.14,17.1,26.5,89,54,98,88.9,71.6,High
+Tier 3,Asia,Electronics,18.1,2.83,25.6,14.4,63,79,51,89.3,89.5,High
+Tier 1,Europe,Pharmaceuticals,31.9,1.31,28.1,18.2,97,93,96,76.7,62.7,Medium
+Tier 1,Europe,Pharmaceuticals,50.7,5.91,12.5,14.2,58,25,4,78.0,49.5,Medium
+Tier 1,Middle East,Food,30.1,3.48,23.6,22.4,48,67,64,90.3,74.0,High
+Tier 2,Africa,Automotive,20.2,2.91,40.7,16.4,51,42,29,94.8,68.7,High
+Tier 1,Asia,Food,32.1,0.91,8.3,14.7,0,50,37,91.4,59.3,Medium
+Tier 3,Middle East,Food,23.3,1.39,13.8,18.4,37,16,66,97.3,74.1,High
+Tier 2,Middle East,Automotive,14.1,2.34,34.3,5.3,44,86,50,100.0,75.9,High
+Tier 2,Africa,Automotive,35.0,5.37,24.9,17.4,30,17,14,80.9,75.5,High
+Tier 1,Africa,Electronics,39.2,6.74,25.8,23.2,84,4,100,100.0,64.6,Medium
+Tier 1,Asia,Pharmaceuticals,24.9,1.98,36.3,19.1,96,76,72,74.0,72.1,High
+Tier 1,Middle East,Automotive,24.2,0.55,14.5,25.6,48,40,37,83.5,63.5,Medium
+Tier 3,North America,Electronics,18.4,3.85,17.8,15.0,79,6,63,90.5,44.4,Medium
+Tier 2,Asia,Pharmaceuticals,26.5,2.31,16.3,14.3,22,68,16,91.4,75.7,High
+Tier 2,Europe,Pharmaceuticals,22.4,4.42,19.8,9.1,93,28,43,86.5,66.9,High
+Tier 1,Africa,Electronics,17.9,5.44,40.1,14.8,71,98,43,85.1,100.0,High
+Tier 1,North America,Electronics,46.9,1.21,3.6,33.7,74,99,38,97.7,71.3,High
+Tier 1,Europe,Electronics,32.7,0.67,9.7,20.2,60,55,49,82.7,60.7,Medium
+Tier 2,Europe,Food,33.7,4.02,7.6,13.3,83,48,92,77.6,62.3,Medium
+Tier 2,Africa,Automotive,36.8,3.53,40.8,10.0,53,44,1,95.9,88.6,High
+Tier 1,Europe,Electronics,35.7,2.02,16.6,5.2,97,61,56,91.0,52.2,Medium
+Tier 3,Asia,Electronics,23.9,0.55,20.1,11.4,66,91,95,96.7,70.7,High
+Tier 1,North America,Textiles,30.7,1.92,4.6,24.1,45,64,89,87.9,54.6,Medium
+Tier 3,Africa,Automotive,25.3,1.62,20.9,14.6,21,10,90,78.6,59.0,Medium
+Tier 1,Asia,Food,32.4,1.37,34.4,10.3,91,19,42,86.9,64.6,Medium
+Tier 1,Europe,Pharmaceuticals,31.4,1.44,27.0,11.2,5,63,57,76.0,47.4,Medium
+Tier 3,North America,Electronics,24.2,3.32,22.7,23.2,4,37,60,89.4,56.6,Medium
+Tier 1,Asia,Automotive,14.7,0.56,5.2,17.3,3,48,84,96.2,47.4,Medium
+Tier 1,Middle East,Electronics,29.5,2.9,20.1,13.0,10,40,96,94.0,41.7,Medium
+Tier 1,Europe,Food,26.0,0.85,25.8,15.5,24,60,26,87.7,41.3,Medium
+Tier 1,Asia,Automotive,9.1,2.14,12.1,35.6,49,23,13,97.7,56.1,Medium
+Tier 2,Europe,Pharmaceuticals,33.1,4.47,31.9,27.8,27,7,27,78.4,47.4,Medium
+Tier 3,Africa,Electronics,37.7,2.0,34.6,29.7,45,23,27,91.3,64.9,Medium
+Tier 3,Africa,Textiles,53.3,1.9,17.7,4.0,45,67,31,84.9,88.6,High
+Tier 1,North America,Automotive,24.1,1.87,32.7,16.8,44,61,92,82.8,46.4,Medium
+Tier 2,North America,Pharmaceuticals,22.6,2.98,22.7,12.8,6,81,22,92.0,69.4,High
+Tier 1,Africa,Textiles,16.9,1.05,37.8,22.4,54,10,43,98.4,50.4,Medium
+Tier 1,Asia,Food,30.1,2.73,48.4,26.5,30,14,36,86.9,49.8,Medium
+Tier 1,Middle East,Food,30.0,1.48,10.9,20.6,54,13,28,81.2,73.9,High
+Tier 3,Middle East,Textiles,19.9,1.09,33.2,11.0,6,56,20,91.2,71.0,High
+Tier 3,Middle East,Electronics,26.3,0.59,39.7,12.7,87,57,100,92.2,81.8,High
+Tier 2,Europe,Textiles,8.2,2.04,12.4,23.0,72,16,63,87.0,69.0,High
+Tier 2,Middle East,Pharmaceuticals,37.3,0.73,17.1,23.8,34,45,11,78.2,62.2,Medium
+Tier 2,Middle East,Pharmaceuticals,20.3,1.29,17.0,19.1,36,5,66,93.4,57.1,Medium
+Tier 2,Africa,Automotive,27.7,0.51,22.4,19.0,31,61,62,93.8,81.9,High
+Tier 2,Asia,Food,13.7,3.17,19.7,18.4,100,57,36,100.0,72.0,High
+Tier 1,Middle East,Textiles,22.2,2.28,21.6,20.2,70,2,79,93.4,64.2,Medium
+Tier 1,Africa,Food,25.2,2.23,34.1,23.7,46,8,81,79.5,61.0,Medium
+Tier 1,Europe,Electronics,27.9,0.45,1.3,23.0,65,71,79,100.0,69.8,High
+Tier 3,Middle East,Pharmaceuticals,32.8,2.42,12.3,18.2,6,90,64,93.1,82.5,High
+Tier 2,Asia,Food,42.4,0.33,32.0,17.6,83,85,45,69.9,99.1,High
+Tier 3,Middle East,Automotive,35.3,1.04,30.6,17.3,60,57,21,78.4,94.1,High
+Tier 1,Middle East,Food,37.6,4.69,11.3,11.8,31,52,5,79.9,59.6,Medium
+Tier 2,Asia,Food,42.5,1.57,30.7,11.7,70,81,92,89.3,59.2,Medium
+Tier 1,Asia,Electronics,33.7,2.44,39.9,22.4,0,84,85,68.8,61.0,Medium
+Tier 1,Middle East,Pharmaceuticals,27.6,5.04,23.4,12.3,49,91,21,85.2,89.0,High
+Tier 1,Europe,Electronics,38.1,0.21,11.9,24.5,95,40,81,90.7,52.0,Medium
+Tier 1,North America,Pharmaceuticals,38.7,5.04,34.5,17.6,76,48,5,63.1,86.6,High
+Tier 3,Asia,Automotive,34.5,5.07,44.7,24.6,4,7,24,89.3,56.2,Medium
+Tier 1,Africa,Textiles,13.5,6.04,13.4,23.1,59,17,16,95.6,74.2,High
+Tier 2,North America,Textiles,19.6,1.48,24.5,24.7,68,38,35,83.9,67.7,High
+Tier 2,Africa,Pharmaceuticals,25.3,5.25,37.1,14.2,53,81,32,78.5,76.9,High
+Tier 1,Asia,Pharmaceuticals,35.8,0.67,25.4,21.3,32,45,52,79.6,52.4,Medium
+Tier 2,Europe,Food,27.8,3.59,3.0,23.9,68,59,46,67.9,93.3,High
+Tier 1,Middle East,Food,39.4,3.91,29.3,5.6,42,87,12,80.9,70.8,High
+Tier 3,Middle East,Food,41.2,0.08,12.3,31.6,95,48,15,86.0,100.0,High
+Tier 3,Middle East,Food,40.0,1.36,8.8,36.1,84,33,83,75.7,72.7,High
+Tier 2,Africa,Textiles,40.1,3.46,3.3,25.6,91,73,55,90.0,82.4,High
+Tier 2,Africa,Textiles,17.6,3.38,38.3,24.4,42,31,93,90.3,49.7,Medium
+Tier 1,Asia,Electronics,32.8,10.53,14.0,22.7,68,39,14,83.9,76.4,High
+Tier 3,Europe,Pharmaceuticals,21.9,5.96,28.0,15.4,14,89,31,84.4,66.4,High
+Tier 1,Africa,Pharmaceuticals,11.5,2.03,30.9,17.1,76,44,16,97.1,88.7,High
+Tier 1,North America,Pharmaceuticals,25.1,0.55,25.9,25.7,76,25,93,97.8,36.8,Low
+Tier 1,Africa,Pharmaceuticals,41.2,0.41,27.6,10.2,78,84,16,81.4,90.4,High
+Tier 2,North America,Food,32.6,3.14,28.6,9.5,2,64,81,90.8,47.4,Medium
+Tier 2,Asia,Pharmaceuticals,48.2,2.59,25.7,14.8,46,77,20,86.7,60.6,Medium
+Tier 2,North America,Automotive,29.8,2.1,14.9,23.3,27,32,73,89.6,47.7,Medium
+Tier 2,Africa,Pharmaceuticals,52.5,5.9,13.8,11.1,92,78,46,90.4,94.8,High
+Tier 1,Middle East,Textiles,29.8,4.37,22.7,16.2,54,96,97,80.6,78.9,High
+Tier 3,Asia,Automotive,28.2,0.29,22.5,17.1,61,16,7,85.0,65.6,High
+Tier 1,Europe,Electronics,15.2,2.91,29.2,9.9,44,19,33,85.0,39.3,Low
+Tier 2,Africa,Textiles,39.1,3.2,37.2,1.0,11,56,73,88.7,68.0,High
+Tier 1,Africa,Electronics,23.0,0.94,28.1,9.8,62,73,92,87.2,79.2,High
+Tier 3,Middle East,Food,21.5,0.18,14.3,20.1,61,0,54,85.0,65.2,High
+Tier 1,Asia,Textiles,40.8,5.48,0.0,21.9,38,55,10,93.8,52.8,Medium
+Tier 1,Middle East,Automotive,39.6,4.26,14.8,22.0,63,12,63,95.7,54.0,Medium
+Tier 2,Africa,Automotive,39.3,1.48,7.9,22.9,39,98,48,82.0,78.9,High
+Tier 1,Middle East,Automotive,24.4,0.9,15.2,13.0,66,73,78,79.2,71.8,High
+Tier 1,North America,Electronics,27.5,3.07,26.9,11.3,35,100,56,100.0,45.3,Medium
+Tier 2,North America,Electronics,27.4,2.34,25.0,21.0,78,22,90,90.6,58.4,Medium
+Tier 1,Europe,Electronics,35.8,2.64,46.3,16.3,89,80,13,87.7,77.4,High
+Tier 3,Europe,Pharmaceuticals,43.5,0.41,29.8,25.3,48,38,63,84.4,74.2,High
+Tier 1,Middle East,Pharmaceuticals,31.7,0.58,46.9,21.1,1,10,74,81.3,21.4,Low
+Tier 2,Asia,Electronics,47.7,1.56,32.6,28.3,68,48,41,79.0,57.0,Medium
+Tier 2,Asia,Textiles,37.0,2.5,37.0,14.3,94,47,48,89.3,82.8,High
+Tier 2,Europe,Food,25.7,5.82,19.7,26.5,71,50,70,83.1,57.2,Medium
+Tier 2,Middle East,Electronics,36.3,1.41,11.1,34.3,36,86,46,88.2,69.1,High
+Tier 2,Middle East,Textiles,45.1,0.45,18.6,18.4,56,28,40,83.3,70.0,High
+Tier 3,North America,Electronics,48.0,2.25,23.9,22.0,36,64,59,74.1,71.3,High
+Tier 1,North America,Pharmaceuticals,39.9,3.85,16.5,10.6,78,20,81,94.4,40.4,Medium
+Tier 1,Asia,Pharmaceuticals,28.3,1.53,12.0,25.2,73,88,14,91.5,81.9,High
+Tier 2,Europe,Pharmaceuticals,25.8,6.22,29.0,27.0,63,46,88,88.3,59.8,Medium
+Tier 3,Asia,Textiles,33.8,8.81,11.9,14.0,39,80,21,86.5,85.1,High
+Tier 1,Middle East,Textiles,44.7,5.98,5.6,22.7,17,27,10,68.2,79.5,High
+Tier 1,Middle East,Automotive,32.3,4.89,10.5,20.2,62,31,19,81.3,71.7,High
+Tier 3,Europe,Pharmaceuticals,32.5,3.94,21.2,21.1,34,99,8,74.4,88.0,High
+Tier 2,Europe,Textiles,28.5,4.21,12.1,24.5,91,19,96,87.0,61.3,Medium
+Tier 3,Europe,Food,24.7,1.12,21.3,22.2,6,56,30,90.9,69.9,High
+Tier 2,Africa,Textiles,26.4,1.9,31.2,16.9,85,32,78,88.7,64.9,Medium
+Tier 2,North America,Pharmaceuticals,29.4,3.29,30.9,24.7,78,39,19,94.5,67.2,High
+Tier 1,Middle East,Automotive,45.2,4.21,16.1,26.9,52,70,53,71.0,79.7,High
+Tier 3,North America,Pharmaceuticals,25.6,4.41,8.4,13.6,100,78,43,81.3,79.3,High
+Tier 1,Middle East,Textiles,28.5,4.01,17.1,18.0,72,48,66,89.1,61.3,Medium
+Tier 2,North America,Textiles,19.3,2.46,31.9,3.9,4,64,99,91.3,25.9,Low
+Tier 1,Europe,Food,35.2,1.77,34.7,22.7,39,4,65,76.1,15.0,Low
+Tier 2,Africa,Food,41.7,2.79,28.2,27.8,84,23,71,91.4,71.5,High
+Tier 2,Middle East,Pharmaceuticals,44.2,2.3,38.4,15.9,78,74,27,93.4,88.4,High
+Tier 2,Middle East,Automotive,30.0,1.51,44.8,19.1,16,67,13,89.9,66.8,High
+Tier 3,Africa,Pharmaceuticals,33.7,1.76,18.2,16.2,17,4,9,75.2,89.8,High
+Tier 1,Europe,Pharmaceuticals,26.5,1.13,41.8,14.9,93,90,31,89.2,64.3,Medium
+Tier 2,Asia,Textiles,33.3,2.17,20.9,19.9,4,41,56,88.1,59.6,Medium
+Tier 1,North America,Pharmaceuticals,31.1,3.89,36.2,11.7,95,30,7,83.6,67.9,High
+Tier 1,Europe,Food,28.6,1.64,32.5,16.1,54,46,27,96.7,75.3,High
+Tier 1,North America,Electronics,29.4,6.66,0.3,10.8,81,39,64,84.0,56.9,Medium
+Tier 1,Europe,Food,32.5,3.33,12.4,22.7,21,50,88,100.0,26.1,Low
+Tier 1,Europe,Pharmaceuticals,25.1,5.47,9.3,19.9,34,16,99,92.0,42.0,Medium
+Tier 2,Europe,Textiles,25.6,3.32,2.6,14.6,73,14,24,89.3,76.2,High
+Tier 2,Europe,Pharmaceuticals,45.1,1.04,34.6,18.3,16,99,11,89.3,57.0,Medium
+Tier 2,Middle East,Pharmaceuticals,55.1,2.37,48.8,16.2,10,75,58,90.2,74.6,High
+Tier 1,North America,Electronics,16.0,5.55,20.9,27.2,61,36,94,95.3,49.9,Medium
+Tier 1,North America,Textiles,15.4,1.33,34.2,14.5,0,85,43,90.6,46.8,Medium
+Tier 1,Asia,Food,18.4,0.81,41.8,23.1,94,80,91,85.9,42.8,Medium
+Tier 2,North America,Textiles,27.0,2.38,26.5,12.4,68,70,75,79.5,59.1,Medium
+Tier 3,Asia,Electronics,37.0,2.1,23.7,24.5,72,72,90,67.6,73.0,High
+Tier 1,Europe,Automotive,33.9,3.25,21.1,26.3,50,96,96,86.3,71.0,High
+Tier 2,North America,Textiles,29.7,2.35,30.5,26.7,63,84,11,83.9,78.4,High
+Tier 1,Asia,Electronics,33.3,5.99,34.5,29.8,96,26,42,81.6,62.5,Medium
+Tier 1,Europe,Pharmaceuticals,21.1,0.59,29.5,20.3,0,73,5,97.0,50.6,Medium
+Tier 1,Europe,Pharmaceuticals,25.6,5.74,29.1,27.9,24,16,5,85.5,55.3,Medium
+Tier 1,Africa,Textiles,27.8,1.36,23.4,31.0,70,50,48,100.0,74.7,High
+Tier 2,Africa,Textiles,12.2,2.49,4.9,9.0,12,6,67,87.5,45.5,Medium
+Tier 3,Asia,Textiles,16.4,2.12,34.8,13.2,24,17,89,83.7,52.2,Medium
+Tier 1,Middle East,Automotive,16.8,0.88,8.6,6.0,2,72,13,82.1,60.8,Medium
+Tier 2,Middle East,Pharmaceuticals,35.6,2.6,31.4,26.5,5,37,4,89.9,48.1,Medium
+Tier 2,Europe,Food,30.5,2.61,33.1,5.9,44,16,11,94.3,61.4,Medium
+Tier 3,North America,Textiles,34.1,3.34,10.3,3.8,66,98,93,80.8,75.7,High
+Tier 2,Middle East,Electronics,9.6,1.86,16.7,9.2,10,94,67,85.0,70.5,High
+Tier 1,Europe,Textiles,13.2,1.12,49.5,4.1,99,23,49,100.0,47.0,Medium
+Tier 2,Asia,Automotive,34.6,0.42,23.0,20.2,78,60,11,76.0,80.9,High
+Tier 1,Europe,Electronics,3.0,2.45,9.4,9.3,66,29,38,100.0,56.2,Medium
+Tier 3,Europe,Food,40.2,0.39,33.6,4.5,7,81,13,80.6,67.1,High
+Tier 1,Europe,Food,9.8,12.27,14.7,17.7,52,69,4,90.5,75.3,High
+Tier 2,Europe,Electronics,36.4,4.63,1.0,18.1,92,43,44,91.3,55.2,Medium
+Tier 1,Asia,Electronics,19.1,1.77,30.2,3.0,24,94,51,93.2,57.8,Medium
+Tier 1,Africa,Textiles,38.5,1.49,13.0,12.3,54,74,46,82.5,76.7,High
+Tier 3,Asia,Textiles,60.1,3.02,27.9,17.4,56,15,88,87.6,67.4,High
+Tier 2,Middle East,Electronics,5.3,0.95,14.2,15.1,70,44,92,96.1,54.9,Medium
+Tier 1,Middle East,Textiles,35.0,8.2,32.5,15.4,92,83,13,100.0,80.0,High
+Tier 3,Middle East,Textiles,9.9,2.21,26.2,27.4,13,54,28,80.3,68.3,High
+Tier 3,Africa,Textiles,32.3,3.26,0.0,35.2,6,10,51,73.4,67.7,High
+Tier 1,Asia,Automotive,25.9,2.17,28.6,15.5,9,78,41,94.7,56.7,Medium
+Tier 2,Europe,Pharmaceuticals,29.3,2.35,20.5,7.4,26,48,44,86.5,38.0,Low
+Tier 2,Asia,Textiles,18.9,2.47,41.0,16.1,35,24,71,95.1,44.0,Medium
+Tier 2,North America,Textiles,35.8,1.54,28.7,19.6,88,82,18,77.6,87.6,High
+Tier 1,Middle East,Food,13.5,3.28,33.1,17.6,52,89,83,91.1,66.0,High
+Tier 1,Africa,Electronics,40.4,8.13,15.5,22.9,75,59,27,84.2,84.9,High
+Tier 3,Europe,Electronics,23.9,2.72,14.5,35.7,58,72,35,84.3,68.8,High
+Tier 3,Europe,Automotive,14.0,5.6,23.7,4.3,96,24,23,91.2,72.3,High
+Tier 3,Africa,Electronics,43.9,0.68,19.7,13.9,33,75,64,73.9,86.2,High
+Tier 3,Middle East,Electronics,27.3,2.76,40.1,30.3,67,91,70,89.9,90.0,High
+Tier 2,Middle East,Electronics,47.1,3.06,22.2,13.8,27,24,63,91.6,59.9,Medium
+Tier 2,North America,Food,40.2,6.83,9.3,24.3,23,95,50,73.0,65.8,High
+Tier 2,North America,Pharmaceuticals,20.0,2.39,14.1,23.0,99,9,31,80.2,60.5,Medium
+Tier 2,Europe,Pharmaceuticals,27.2,1.77,35.6,27.9,2,45,69,95.9,37.0,Low
+Tier 2,Middle East,Textiles,29.2,2.21,22.0,33.3,27,7,12,77.6,79.4,High
+Tier 1,Europe,Pharmaceuticals,43.3,4.73,21.4,20.7,38,45,32,87.6,44.0,Medium
+Tier 2,Africa,Pharmaceuticals,32.4,3.96,36.7,4.0,13,65,69,85.5,67.8,High
+Tier 1,Asia,Automotive,29.8,4.52,13.0,12.4,77,87,70,82.7,82.7,High
+Tier 1,North America,Pharmaceuticals,26.0,0.96,0.0,35.5,36,15,27,98.6,56.6,Medium
+Tier 2,Europe,Electronics,27.5,1.25,13.8,6.7,46,89,35,94.2,72.2,High
+Tier 1,Middle East,Pharmaceuticals,41.0,0.71,26.9,22.0,30,100,32,86.2,80.1,High
+Tier 1,Middle East,Textiles,28.0,1.71,21.0,1.0,90,6,89,72.3,53.2,Medium
+Tier 3,Africa,Pharmaceuticals,24.1,0.62,5.3,7.2,42,97,58,94.0,79.9,High
+Tier 3,Middle East,Automotive,22.4,1.94,36.2,25.1,79,91,12,81.4,100.0,High
+Tier 1,Europe,Food,22.5,2.15,26.0,18.3,62,2,17,87.2,56.3,Medium
+Tier 1,Europe,Textiles,14.0,1.79,28.7,15.0,96,6,7,91.3,62.5,Medium
+Tier 1,Africa,Pharmaceuticals,20.5,0.5,29.0,11.5,60,73,25,100.0,84.4,High
+Tier 2,North America,Automotive,43.0,2.39,8.4,2.0,99,42,23,81.1,81.0,High
+Tier 3,Asia,Food,25.9,1.92,27.6,23.5,70,26,45,77.9,72.2,High
+Tier 1,Africa,Electronics,35.0,1.51,34.9,15.7,5,40,75,95.8,53.0,Medium
+Tier 2,Middle East,Textiles,3.2,2.31,37.7,5.8,15,34,88,99.1,31.1,Low
+Tier 1,Asia,Automotive,33.7,1.1,32.7,18.2,79,98,56,91.4,91.7,High
+Tier 1,Middle East,Automotive,26.4,3.68,30.2,22.6,4,24,78,97.4,40.2,Medium
+Tier 3,Middle East,Food,23.2,2.82,3.2,16.4,19,8,66,100.0,64.4,Medium
+Tier 1,Middle East,Electronics,29.8,9.96,23.8,18.9,79,83,32,76.9,82.1,High
+Tier 1,Africa,Automotive,23.0,5.64,12.5,18.3,35,84,62,77.3,70.1,High
+Tier 1,North America,Electronics,6.8,1.7,39.4,12.3,21,90,31,99.2,52.0,Medium
+Tier 2,North America,Automotive,37.2,1.0,37.6,18.4,19,98,31,83.3,56.8,Medium
+Tier 3,Middle East,Pharmaceuticals,30.4,6.96,12.6,23.9,31,4,99,83.2,36.8,Low
+Tier 3,Asia,Electronics,24.9,2.46,23.4,26.3,84,77,92,80.1,89.5,High
+Tier 1,Asia,Automotive,18.3,3.14,27.0,24.3,46,27,66,93.6,52.0,Medium
+Tier 1,Africa,Food,13.3,5.05,34.8,12.6,96,42,60,92.8,64.1,Medium
+Tier 2,Europe,Textiles,30.2,5.8,3.9,23.1,72,45,69,83.8,66.4,High
+Tier 1,North America,Electronics,44.1,2.43,0.0,21.7,27,99,76,72.8,64.5,Medium
+Tier 3,Europe,Food,30.0,1.44,24.5,12.3,16,52,6,95.4,61.9,Medium
+Tier 2,Europe,Electronics,14.2,4.6,0.0,14.3,95,22,36,91.7,67.6,High
+Tier 1,North America,Pharmaceuticals,30.3,0.48,25.9,23.4,91,8,11,95.1,66.4,High
+Tier 3,Africa,Textiles,27.5,3.1,31.1,29.0,12,59,53,72.2,70.6,High
+Tier 1,North America,Food,36.6,2.78,38.8,3.5,32,83,30,84.9,61.9,Medium
+Tier 1,Asia,Automotive,34.1,5.48,16.5,31.1,75,71,34,79.0,77.9,High
+Tier 2,Europe,Automotive,3.0,2.13,25.9,27.3,99,94,85,94.5,89.8,High
+Tier 2,Asia,Food,33.5,4.01,31.8,19.6,91,4,21,91.4,72.0,High
+Tier 2,Africa,Textiles,18.0,2.97,9.9,16.1,28,40,92,92.2,56.0,Medium
+Tier 2,Europe,Automotive,13.8,1.57,35.0,21.1,90,61,43,91.6,68.8,High
+Tier 3,Europe,Electronics,26.1,1.45,27.3,12.9,73,86,20,88.1,100.0,High
+Tier 3,Asia,Pharmaceuticals,32.1,4.05,16.7,16.6,46,31,15,74.3,72.5,High
+Tier 2,North America,Food,11.6,8.51,25.7,6.2,38,68,72,82.6,59.6,Medium
+Tier 1,Africa,Pharmaceuticals,35.0,2.12,22.3,4.1,82,21,91,93.1,55.0,Medium
+Tier 2,North America,Textiles,35.6,0.96,33.4,36.7,84,59,88,82.1,74.6,High
+Tier 3,Middle East,Textiles,28.5,3.34,19.7,18.5,92,78,18,94.5,100.0,High
+Tier 1,Asia,Food,19.3,1.35,26.7,19.6,46,82,88,95.8,53.4,Medium
+Tier 2,Asia,Electronics,18.2,3.21,16.5,17.8,26,45,23,95.6,57.4,Medium
+Tier 1,Middle East,Textiles,38.3,2.57,12.7,11.4,87,47,46,86.4,68.3,High
+Tier 1,Asia,Food,12.9,4.5,26.1,15.5,30,89,1,87.3,54.8,Medium
+Tier 2,North America,Automotive,38.6,1.26,13.2,18.7,76,55,26,83.6,71.6,High
+Tier 1,Europe,Pharmaceuticals,26.3,2.53,33.6,16.4,51,35,32,92.0,53.2,Medium
+Tier 2,Asia,Textiles,27.0,7.01,31.1,12.0,59,27,96,70.4,45.8,Medium
+Tier 3,North America,Textiles,10.9,6.97,14.8,21.8,21,71,28,98.5,52.2,Medium
+Tier 3,Africa,Pharmaceuticals,26.5,1.21,26.6,19.5,25,71,28,84.5,91.1,High
+Tier 1,Asia,Electronics,34.1,3.61,14.8,21.1,65,54,28,84.2,69.4,High
+Tier 1,Africa,Food,14.6,10.94,4.7,23.6,26,16,26,86.4,67.4,High
+Tier 2,North America,Food,33.0,6.45,16.8,16.6,67,16,54,83.6,45.6,Medium
+Tier 3,Middle East,Electronics,28.9,3.9,23.4,16.6,100,24,21,77.0,95.6,High
+Tier 2,Asia,Textiles,21.6,2.77,30.3,29.9,8,1,30,89.8,48.1,Medium
+Tier 3,Africa,Automotive,36.5,2.78,25.8,10.4,93,48,54,88.7,98.1,High
+Tier 1,Asia,Textiles,6.0,0.35,34.9,3.0,17,41,76,79.9,30.5,Low
+Tier 3,Africa,Pharmaceuticals,31.5,0.92,12.2,22.4,13,38,11,77.7,95.0,High
+Tier 1,Middle East,Automotive,44.2,4.05,19.5,13.0,84,94,35,88.1,98.7,High
+Tier 1,Europe,Electronics,42.4,1.97,43.7,9.4,20,24,58,88.2,39.4,Low
+Tier 2,Asia,Electronics,31.9,1.93,0.8,25.1,65,81,92,88.3,70.3,High
+Tier 1,Middle East,Food,25.0,1.28,18.6,16.8,10,19,95,83.6,48.4,Medium
+Tier 1,Asia,Automotive,21.6,0.83,11.1,7.9,8,61,88,94.6,29.6,Low
+Tier 1,Middle East,Textiles,25.0,0.78,21.7,33.5,20,86,51,80.2,67.4,High
+Tier 1,Middle East,Automotive,33.4,2.76,18.8,5.1,52,84,10,84.4,81.3,High
+Tier 2,Europe,Textiles,19.9,3.38,31.2,17.3,29,59,97,79.8,68.1,High
+Tier 1,Europe,Textiles,35.6,0.57,27.1,2.9,22,20,63,84.6,24.7,Low
+Tier 2,Europe,Electronics,49.3,2.04,8.3,20.2,84,38,91,74.1,74.8,High
+Tier 3,Europe,Food,27.4,2.58,16.9,12.9,17,42,93,92.5,47.6,Medium
+Tier 1,Asia,Textiles,14.6,1.46,24.0,24.6,9,85,80,94.3,49.4,Medium
+Tier 1,Europe,Automotive,14.6,2.9,32.9,17.9,11,38,43,86.6,54.8,Medium
+Tier 3,Middle East,Electronics,35.8,5.1,53.2,28.8,89,83,61,91.3,100.0,High
+Tier 3,Europe,Textiles,27.4,3.47,32.4,14.6,48,96,70,80.1,79.1,High
+Tier 2,Middle East,Pharmaceuticals,36.8,2.23,11.9,5.2,98,11,89,84.4,73.8,High
+Tier 3,Africa,Electronics,22.7,2.8,22.9,19.9,81,94,23,84.1,98.7,High
+Tier 1,Middle East,Textiles,36.3,6.11,26.2,16.0,28,57,56,88.3,57.0,Medium
+Tier 1,North America,Food,26.4,2.81,17.8,3.4,79,60,60,91.8,41.3,Medium
+Tier 2,Europe,Electronics,20.7,2.76,29.6,9.6,46,30,21,98.1,52.1,Medium
+Tier 1,Africa,Automotive,24.0,1.96,0.0,12.1,56,33,41,89.0,71.7,High
+Tier 2,Europe,Electronics,16.0,1.07,30.6,30.4,53,54,93,70.3,60.3,Medium
+Tier 2,North America,Textiles,47.9,0.22,18.3,23.7,76,20,2,79.5,85.0,High
+Tier 2,North America,Electronics,27.0,2.11,22.7,15.2,20,72,51,98.4,73.1,High
+Tier 2,Middle East,Food,34.4,2.06,41.6,21.8,6,67,61,83.2,65.9,High
+Tier 1,North America,Pharmaceuticals,22.6,2.38,8.9,1.7,73,0,91,75.2,28.5,Low
+Tier 1,Middle East,Pharmaceuticals,17.5,0.55,27.3,13.5,96,21,29,94.0,79.6,High
+Tier 1,Africa,Textiles,25.7,1.34,33.5,21.2,58,51,40,91.9,84.2,High
+Tier 2,Europe,Textiles,39.0,3.27,26.0,19.3,11,74,9,78.5,72.8,High
+Tier 1,Africa,Electronics,22.8,2.43,4.6,13.7,11,29,34,86.8,65.2,High
+Tier 1,Asia,Electronics,19.3,3.7,40.2,17.7,55,89,100,83.0,61.9,Medium
+Tier 1,Africa,Electronics,29.6,9.44,21.5,20.7,90,53,77,87.1,65.7,High
+Tier 1,Asia,Food,33.0,2.13,17.7,17.9,61,54,43,86.2,50.3,Medium
+Tier 3,Africa,Pharmaceuticals,44.4,1.87,20.3,24.9,30,11,64,74.6,72.6,High
+Tier 1,Europe,Electronics,31.5,2.68,19.4,20.5,62,63,97,85.9,48.6,Medium
+Tier 3,Africa,Automotive,34.4,2.66,9.7,22.1,15,82,44,80.0,91.0,High
+Tier 1,Asia,Pharmaceuticals,35.2,3.06,26.0,31.7,48,21,30,95.0,54.2,Medium
+Tier 2,North America,Food,16.5,2.1,16.8,24.6,99,54,88,96.7,45.4,Medium
+Tier 1,Africa,Automotive,18.4,5.84,32.1,31.9,63,0,86,87.4,37.5,Low
+Tier 1,Asia,Textiles,17.2,2.39,30.2,12.6,10,21,52,90.7,45.7,Medium
+Tier 3,Europe,Textiles,14.7,7.78,43.5,5.3,20,7,2,95.5,52.2,Medium
+Tier 3,Asia,Food,36.0,2.25,21.5,16.9,6,77,2,83.7,77.1,High
+Tier 3,Europe,Pharmaceuticals,30.9,1.36,14.4,16.2,40,100,12,92.0,79.2,High
+Tier 1,Europe,Textiles,28.8,1.21,6.4,29.7,23,3,70,97.7,25.5,Low
+Tier 1,Middle East,Food,3.0,3.18,50.3,9.0,98,70,18,90.3,74.0,High
+Tier 2,Europe,Pharmaceuticals,48.6,1.51,31.9,17.4,32,59,7,93.2,76.2,High
+Tier 1,Asia,Pharmaceuticals,19.1,3.55,15.7,21.2,3,70,69,98.5,44.1,Medium
+Tier 2,Asia,Textiles,48.5,1.1,44.3,18.8,43,50,49,83.7,69.5,High
+Tier 2,Africa,Pharmaceuticals,13.5,0.72,40.3,16.6,74,100,54,88.8,97.3,High
+Tier 2,Africa,Electronics,19.9,0.7,7.8,20.9,69,4,20,91.8,77.7,High
+Tier 3,Europe,Textiles,6.0,4.78,15.0,26.6,98,15,22,90.5,83.5,High
+Tier 2,Asia,Electronics,31.6,0.75,22.4,30.3,36,25,25,81.3,63.7,Medium
+Tier 1,Asia,Food,17.0,4.47,11.2,18.3,52,79,65,93.0,71.7,High
+Tier 1,Africa,Food,17.3,2.65,22.8,11.5,56,7,98,82.8,57.5,Medium
+Tier 2,Middle East,Pharmaceuticals,14.3,4.02,32.5,30.3,2,12,92,87.8,56.6,Medium
+Tier 2,Middle East,Electronics,35.8,5.66,7.5,9.4,0,73,12,81.2,67.0,High
+Tier 1,Europe,Pharmaceuticals,35.1,1.38,27.5,32.3,80,42,68,76.0,61.7,Medium
+Tier 1,Middle East,Textiles,46.1,3.12,38.0,28.8,38,71,76,86.3,49.6,Medium
+Tier 2,Asia,Automotive,21.1,3.17,28.8,29.9,69,37,5,87.1,88.3,High
+Tier 3,Middle East,Food,30.2,5.55,23.1,23.5,95,9,64,94.1,72.2,High
+Tier 2,North America,Textiles,15.1,0.32,16.0,1.1,24,60,45,89.9,47.0,Medium
+Tier 1,Europe,Textiles,24.6,1.14,34.0,9.7,78,11,20,85.8,41.8,Medium
+Tier 1,Middle East,Pharmaceuticals,22.8,1.34,9.9,20.5,21,48,79,82.7,54.0,Medium
+Tier 2,Middle East,Automotive,32.6,2.55,26.9,12.6,74,88,94,86.0,74.0,High
+Tier 1,North America,Food,38.2,6.71,24.3,15.5,16,18,60,82.6,53.1,Medium
+Tier 2,Asia,Pharmaceuticals,37.9,4.44,37.5,22.9,30,20,21,88.6,67.7,High
+Tier 2,Asia,Food,19.6,1.71,17.0,16.6,47,95,43,90.2,68.6,High
+Tier 1,Africa,Food,38.0,3.32,18.0,8.2,49,30,52,98.5,45.7,Medium
+Tier 1,Europe,Food,27.6,3.54,9.1,25.1,3,37,91,89.9,13.5,Low
+Tier 1,Europe,Automotive,24.8,2.73,29.2,22.1,85,69,80,80.9,51.5,Medium
+Tier 3,Middle East,Food,20.9,3.94,18.9,16.0,0,12,68,80.9,46.7,Medium
+Tier 2,Europe,Pharmaceuticals,22.4,2.1,13.7,23.7,88,6,77,92.5,55.6,Medium
+Tier 1,Europe,Textiles,45.4,5.22,14.8,18.8,20,85,70,73.8,54.0,Medium
+Tier 3,Middle East,Food,31.1,0.81,30.4,28.7,71,95,32,91.1,100.0,High
+Tier 2,North America,Textiles,29.7,2.28,10.8,19.2,71,99,14,92.9,71.9,High
+Tier 2,Middle East,Textiles,25.4,5.65,11.8,28.6,46,2,84,92.8,56.9,Medium
+Tier 3,Asia,Textiles,52.5,6.06,34.8,3.0,54,53,56,72.5,60.0,Medium
+Tier 1,North America,Food,41.1,3.8,22.0,21.7,7,85,97,89.2,42.0,Medium
+Tier 1,North America,Pharmaceuticals,20.8,4.2,35.5,14.8,90,85,69,90.5,69.8,High
+Tier 2,Middle East,Electronics,25.3,6.06,19.7,11.1,12,36,48,81.9,58.7,Medium
+Tier 1,Asia,Automotive,25.9,6.35,24.0,27.3,66,49,65,84.8,63.4,Medium
+Tier 2,Asia,Pharmaceuticals,29.5,2.63,25.9,25.1,0,15,66,89.9,25.6,Low
+Tier 1,Middle East,Food,21.0,1.51,40.6,1.9,75,14,99,84.7,30.3,Low
+Tier 1,Middle East,Pharmaceuticals,32.4,1.75,39.7,23.7,36,38,37,88.3,66.6,High
+Tier 1,Africa,Pharmaceuticals,42.5,5.16,37.8,22.8,48,23,39,91.9,75.8,High
+Tier 1,Europe,Electronics,14.9,0.87,16.5,12.2,2,98,36,98.2,51.4,Medium
+Tier 1,Africa,Food,16.7,4.24,12.2,11.3,22,8,11,90.0,79.1,High
+Tier 1,Europe,Pharmaceuticals,23.2,4.94,33.1,5.3,43,53,47,88.9,37.4,Low
+Tier 3,Middle East,Electronics,23.6,1.72,40.5,15.3,72,56,45,84.9,80.6,High
+Tier 1,Asia,Automotive,48.0,1.02,38.0,16.6,60,5,20,78.5,57.3,Medium
+Tier 1,Africa,Textiles,38.0,4.11,24.2,24.4,26,44,82,72.8,65.8,High
+Tier 1,Europe,Electronics,37.4,0.78,32.7,20.2,60,95,69,86.9,57.4,Medium
+Tier 1,Africa,Pharmaceuticals,25.4,3.06,32.9,9.5,22,11,25,92.3,47.5,Medium
+Tier 1,Europe,Pharmaceuticals,25.1,3.6,25.8,19.9,56,14,17,86.9,59.1,Medium
+Tier 2,Middle East,Electronics,13.5,2.65,26.3,16.0,54,16,62,84.9,63.6,Medium
+Tier 1,North America,Electronics,35.8,3.98,25.2,10.5,22,5,1,84.6,41.6,Medium
+Tier 3,Asia,Textiles,32.9,5.02,14.5,5.3,20,89,16,93.9,82.4,High
+Tier 3,Asia,Pharmaceuticals,40.9,1.29,15.8,23.0,52,4,44,90.3,62.2,Medium
+Tier 1,Middle East,Automotive,25.9,4.28,15.6,21.6,59,28,100,86.6,52.0,Medium
+Tier 1,Asia,Electronics,26.6,1.75,4.8,22.5,98,83,8,100.0,78.9,High
+Tier 1,Europe,Pharmaceuticals,29.7,3.51,25.7,12.2,50,100,53,100.0,53.6,Medium
+Tier 2,North America,Food,36.9,1.26,23.5,19.4,44,15,57,81.7,41.0,Medium
+Tier 1,Europe,Food,13.3,2.59,33.1,7.0,48,36,26,89.4,46.4,Medium
+Tier 3,Asia,Electronics,35.4,1.82,39.1,10.1,88,18,53,90.1,69.3,High
+Tier 2,Middle East,Food,27.8,3.52,39.9,18.3,31,19,64,80.2,43.4,Medium
+Tier 3,Middle East,Textiles,17.4,2.31,41.0,20.1,38,95,14,96.0,100.0,High
+Tier 2,Middle East,Automotive,7.2,2.65,14.9,5.0,37,34,96,93.5,52.2,Medium
+Tier 3,Africa,Electronics,26.6,3.68,6.8,9.5,62,61,25,89.5,82.6,High
+Tier 1,Asia,Textiles,42.5,5.7,35.2,15.1,70,15,37,77.5,71.9,High
+Tier 1,North America,Pharmaceuticals,44.7,3.98,40.6,25.7,48,28,3,76.2,60.4,Medium
+Tier 1,Europe,Food,31.6,2.71,42.7,11.5,26,36,60,72.0,32.9,Low
+Tier 3,Africa,Automotive,47.6,2.28,29.8,19.1,69,59,60,92.0,100.0,High
+Tier 2,North America,Automotive,27.6,0.59,0.0,20.0,27,90,12,94.6,81.6,High
+Tier 3,Asia,Automotive,37.5,1.72,28.4,16.0,90,24,30,89.4,68.7,High
+Tier 1,Middle East,Automotive,23.5,5.57,30.7,20.1,63,65,77,89.4,63.6,Medium
+Tier 3,Asia,Pharmaceuticals,22.9,5.25,39.0,7.2,44,49,72,71.1,62.3,Medium
+Tier 2,Europe,Electronics,21.2,3.83,41.2,12.8,23,80,31,83.1,48.3,Medium
+Tier 2,Middle East,Textiles,7.4,0.88,34.9,29.5,76,33,63,91.7,74.6,High
+Tier 3,North America,Pharmaceuticals,40.9,0.99,17.0,30.0,61,42,75,76.5,74.3,High
+Tier 1,Middle East,Textiles,21.6,1.48,11.7,24.7,89,62,38,77.4,87.1,High
+Tier 1,North America,Pharmaceuticals,20.0,9.57,30.4,26.8,71,44,18,79.3,65.2,High
+Tier 2,Africa,Automotive,16.2,0.66,14.5,3.4,79,76,3,91.5,100.0,High
+Tier 1,North America,Pharmaceuticals,26.0,4.55,41.7,10.4,9,1,96,87.0,11.2,Low
+Tier 1,Asia,Electronics,45.6,2.35,3.5,15.5,2,35,33,88.5,63.1,Medium
+Tier 1,Asia,Textiles,48.9,2.25,30.8,37.3,66,17,81,95.7,42.5,Medium
+Tier 1,Middle East,Food,11.4,3.35,27.8,15.5,0,14,33,96.1,41.9,Medium
+Tier 3,Asia,Electronics,24.5,0.86,21.5,24.0,89,5,72,87.5,60.2,Medium
+Tier 2,Europe,Pharmaceuticals,17.7,1.43,12.9,21.0,89,35,34,100.0,59.9,Medium
+Tier 1,Asia,Pharmaceuticals,37.9,3.12,0.0,20.8,59,21,61,72.9,51.4,Medium
+Tier 1,Europe,Automotive,30.9,2.51,17.6,17.8,73,76,96,71.7,55.6,Medium
+Tier 1,North America,Electronics,21.6,4.57,17.8,8.4,42,50,76,81.7,44.8,Medium
+Tier 2,Asia,Food,28.7,1.89,37.3,1.0,96,79,17,92.8,73.7,High
+Tier 3,North America,Automotive,23.2,7.79,14.6,28.3,3,89,53,87.2,69.9,High
+Tier 3,Africa,Pharmaceuticals,44.1,2.33,29.4,13.1,29,79,28,74.7,83.4,High
+Tier 1,Asia,Automotive,33.5,3.28,8.5,3.1,70,42,22,80.1,69.2,High
+Tier 1,Asia,Food,34.7,1.06,29.8,21.5,79,98,84,77.1,75.6,High
+Tier 2,Europe,Electronics,3.0,1.62,0.0,21.4,24,38,99,85.7,42.4,Medium
+Tier 2,Africa,Automotive,27.3,4.58,49.1,24.1,80,83,93,97.2,75.5,High
+Tier 2,North America,Pharmaceuticals,48.8,2.52,22.3,26.9,46,17,84,80.2,50.2,Medium
+Tier 2,Middle East,Pharmaceuticals,41.3,2.95,0.0,10.6,86,97,47,95.5,80.6,High
+Tier 2,Asia,Food,9.5,8.32,15.4,11.0,26,30,53,83.4,53.1,Medium
+Tier 1,Middle East,Electronics,24.9,2.68,13.5,15.5,69,63,55,91.3,68.5,High
+Tier 1,Asia,Pharmaceuticals,16.0,1.95,16.1,24.6,20,35,74,92.2,65.8,High
+Tier 1,Middle East,Food,45.1,6.17,19.6,1.2,13,23,6,86.8,47.4,Medium
+Tier 1,Asia,Automotive,30.4,3.22,16.0,19.0,71,33,83,87.8,26.5,Low
+Tier 1,Africa,Electronics,20.3,4.33,14.2,25.5,68,61,81,95.3,63.8,Medium
+Tier 2,Europe,Textiles,28.3,2.04,10.1,25.1,29,11,100,91.0,22.7,Low
+Tier 1,Asia,Food,3.0,1.93,33.9,23.7,61,19,60,86.7,43.1,Medium
+Tier 1,Europe,Food,17.2,0.82,38.4,26.5,95,92,46,95.9,60.8,Medium
+Tier 2,Asia,Food,28.4,1.75,20.9,1.0,33,8,48,86.5,38.9,Low
+Tier 2,Asia,Food,36.5,3.93,23.8,30.9,50,72,63,78.6,61.3,Medium
+Tier 1,North America,Food,8.6,6.17,10.5,20.6,21,30,31,95.7,52.3,Medium
+Tier 3,Europe,Pharmaceuticals,24.2,5.48,24.9,28.7,52,32,78,93.2,60.3,Medium
+Tier 3,Europe,Electronics,38.1,0.2,26.8,8.6,89,36,45,81.9,82.7,High
+Tier 2,Africa,Pharmaceuticals,13.5,0.73,21.4,4.0,64,38,29,89.4,76.6,High
+Tier 2,Asia,Automotive,30.3,0.57,28.8,32.3,14,71,74,77.5,69.3,High
+Tier 1,Europe,Food,28.7,3.95,27.7,10.6,74,81,34,73.6,67.0,High
+Tier 3,Asia,Pharmaceuticals,45.1,3.4,11.4,15.5,42,36,9,80.1,90.8,High
+Tier 1,North America,Textiles,25.7,2.47,38.3,22.2,1,17,53,93.2,37.4,Low
+Tier 3,Europe,Pharmaceuticals,26.3,1.61,21.5,24.2,62,0,51,83.9,53.9,Medium
+Tier 2,Asia,Pharmaceuticals,36.5,2.06,44.1,26.6,30,73,30,94.8,75.1,High
+Tier 1,Asia,Textiles,14.7,2.09,29.0,19.8,98,92,4,89.5,84.5,High
+Tier 1,Africa,Pharmaceuticals,25.8,0.97,47.7,9.6,100,3,48,86.9,65.1,High
+Tier 2,Asia,Automotive,23.4,8.38,38.1,23.7,67,59,78,83.7,66.9,High
+Tier 2,Middle East,Automotive,26.6,2.41,26.7,23.8,63,22,81,94.3,69.1,High
+Tier 1,Africa,Textiles,36.5,1.08,15.3,3.5,30,21,22,78.6,43.8,Medium
+Tier 2,North America,Food,33.5,2.0,15.6,29.3,7,83,44,84.8,58.6,Medium
+Tier 3,Europe,Electronics,20.5,3.64,30.4,1.0,6,25,91,84.8,48.4,Medium
+Tier 2,Middle East,Pharmaceuticals,29.4,3.95,25.7,26.3,46,30,35,82.1,75.3,High
+Tier 2,Africa,Automotive,42.9,1.2,16.9,12.9,32,12,48,83.7,54.3,Medium
+Tier 1,Asia,Food,19.7,2.11,34.0,23.6,97,91,68,88.7,50.9,Medium
+Tier 2,Africa,Electronics,29.5,6.22,24.5,22.1,29,91,46,92.3,98.5,High
+Tier 1,Africa,Food,26.1,2.75,34.1,17.7,21,92,85,87.4,64.5,Medium
+Tier 3,Asia,Food,27.4,3.54,12.3,21.6,82,23,37,90.6,88.2,High
+Tier 1,Asia,Automotive,11.7,1.8,36.0,17.3,84,18,50,93.1,61.0,Medium
+Tier 2,Middle East,Electronics,42.1,0.71,30.0,23.7,38,95,52,93.7,73.3,High
+Tier 1,Asia,Food,20.3,2.62,38.4,35.5,8,61,75,87.0,26.6,Low
+Tier 1,Middle East,Automotive,38.3,3.42,35.7,7.3,9,26,34,81.6,50.0,Medium
+Tier 2,Asia,Textiles,21.8,3.29,23.0,1.0,52,4,28,93.6,52.3,Medium
+Tier 2,Middle East,Food,21.7,1.96,22.0,14.7,87,80,36,86.8,92.6,High
+Tier 2,Europe,Textiles,40.1,0.3,45.4,14.1,39,81,24,88.1,59.7,Medium
+Tier 3,Asia,Pharmaceuticals,37.9,2.93,20.5,15.0,1,1,20,100.0,55.5,Medium
+Tier 3,Asia,Textiles,30.1,4.88,33.0,10.6,37,48,82,78.5,64.0,Medium
+Tier 3,Asia,Electronics,35.6,0.9,19.4,25.0,0,48,35,96.3,72.8,High
+Tier 1,North America,Automotive,25.1,2.58,1.7,6.9,42,46,28,84.4,48.5,Medium
+Tier 2,Asia,Electronics,27.9,7.0,9.3,21.6,47,37,82,94.4,57.7,Medium
+Tier 3,Africa,Food,21.4,6.56,28.9,23.1,73,33,79,91.9,82.6,High
+Tier 1,Middle East,Pharmaceuticals,37.0,7.33,32.4,20.5,6,33,25,86.5,67.5,High
+Tier 1,Europe,Automotive,21.1,2.96,28.9,21.9,48,92,31,87.7,59.7,Medium
+Tier 3,Africa,Automotive,42.9,3.42,37.8,25.6,17,100,83,80.7,58.8,Medium
+Tier 2,Middle East,Food,24.8,8.98,28.7,18.4,47,11,28,80.0,67.5,High
+Tier 2,Middle East,Electronics,28.2,6.16,14.7,15.2,99,72,87,85.4,78.2,High
+Tier 3,Asia,Pharmaceuticals,35.6,2.56,31.1,21.9,74,57,62,83.6,66.9,High
+Tier 2,Middle East,Food,28.2,1.72,26.0,22.8,85,25,67,88.7,57.4,Medium
+Tier 1,North America,Automotive,25.0,0.88,17.1,25.1,3,18,54,78.7,31.4,Low
+Tier 1,Africa,Automotive,27.7,3.88,29.7,4.3,77,75,4,86.7,86.1,High
+Tier 1,North America,Automotive,36.9,2.23,25.0,16.5,87,36,83,93.5,48.8,Medium
+Tier 1,Middle East,Pharmaceuticals,21.4,3.3,16.7,9.5,67,13,57,95.1,34.9,Low
+Tier 2,Europe,Automotive,26.7,5.7,21.9,22.5,78,97,18,86.1,69.2,High
+Tier 3,Asia,Automotive,28.1,1.4,41.0,23.8,4,93,84,100.0,74.3,High
+Tier 1,Asia,Pharmaceuticals,36.6,2.79,40.6,15.8,74,42,30,80.5,62.9,Medium
+Tier 1,Africa,Electronics,27.0,0.4,26.3,12.2,84,43,37,87.7,75.4,High
+Tier 3,Middle East,Pharmaceuticals,46.1,3.19,24.7,22.8,23,42,64,71.5,63.2,Medium
+Tier 1,Europe,Electronics,26.4,3.22,6.8,16.9,47,19,29,84.3,50.2,Medium
+Tier 2,Middle East,Electronics,25.6,2.69,44.6,29.4,42,10,1,100.0,68.2,High
+Tier 2,Asia,Automotive,26.3,6.81,36.4,32.2,9,27,33,83.0,52.3,Medium
+Tier 2,Asia,Automotive,14.8,1.53,33.0,26.0,12,39,69,80.5,38.6,Low
+Tier 1,North America,Electronics,17.6,4.65,0.0,19.9,30,15,43,95.1,31.9,Low
+Tier 2,Middle East,Textiles,22.7,1.52,24.5,32.6,11,3,72,91.7,69.2,High
+Tier 1,Africa,Automotive,39.4,3.46,22.5,19.9,50,93,8,89.2,85.3,High
+Tier 2,Middle East,Textiles,27.7,0.49,32.2,14.2,5,88,26,85.9,83.1,High
+Tier 1,Europe,Textiles,23.2,4.7,18.6,12.6,1,30,24,80.3,42.7,Medium
+Tier 2,Africa,Textiles,40.3,9.19,21.2,12.4,63,62,7,79.3,89.5,High
+Tier 2,North America,Textiles,43.5,1.66,31.4,17.9,25,14,65,87.0,37.0,Low
+Tier 1,Africa,Electronics,40.6,1.94,14.7,21.7,38,93,22,83.3,96.6,High
+Tier 1,Asia,Automotive,19.5,0.89,17.1,6.7,33,82,48,92.9,60.0,Medium
+Tier 1,Asia,Food,23.0,4.58,26.3,14.4,47,17,100,83.7,31.1,Low
+Tier 1,Asia,Pharmaceuticals,46.1,3.43,40.1,19.7,46,21,25,84.5,52.3,Medium
+Tier 1,Africa,Electronics,30.4,2.58,33.7,23.1,13,33,20,86.3,75.2,High
+Tier 3,Asia,Pharmaceuticals,25.3,4.67,36.9,17.8,0,9,94,81.9,18.8,Low
+Tier 1,Africa,Textiles,35.2,2.36,24.8,20.0,44,35,36,86.1,71.3,High
+Tier 3,Middle East,Textiles,38.1,5.29,41.9,8.1,57,67,30,80.2,94.6,High
+Tier 3,Asia,Automotive,22.3,2.49,3.1,10.7,77,73,72,93.0,68.1,High
+Tier 1,Africa,Automotive,30.2,7.72,48.3,17.5,19,0,13,90.2,60.9,Medium
+Tier 2,Asia,Automotive,37.3,0.9,49.8,22.1,8,35,38,88.7,59.3,Medium
+Tier 3,Asia,Automotive,16.4,2.58,29.5,19.9,60,84,20,78.8,77.6,High
+Tier 2,North America,Automotive,28.1,4.02,34.0,11.2,91,87,90,79.6,74.9,High
+Tier 1,Europe,Automotive,16.9,5.69,23.5,16.1,24,56,30,84.3,56.5,Medium
+Tier 1,Europe,Pharmaceuticals,18.2,1.83,21.5,30.1,8,74,57,84.5,50.4,Medium
+Tier 1,Asia,Electronics,22.4,3.54,16.7,22.4,40,24,53,84.3,50.2,Medium
+Tier 2,Middle East,Automotive,32.8,1.73,23.4,16.7,56,87,50,92.5,87.4,High
+Tier 3,Asia,Automotive,24.8,5.57,30.7,9.8,62,47,7,91.4,100.0,High
+Tier 3,Europe,Electronics,21.5,1.87,29.0,12.3,11,69,27,86.2,73.6,High
+Tier 1,North America,Textiles,28.5,3.56,47.8,18.1,66,26,86,90.6,48.8,Medium
+Tier 2,North America,Food,16.5,2.01,25.2,20.2,34,17,55,92.8,47.3,Medium
+Tier 1,Middle East,Textiles,32.3,1.95,6.1,22.5,3,53,88,85.8,67.6,High
+Tier 3,Europe,Pharmaceuticals,39.3,2.9,43.7,21.1,93,52,56,91.7,63.6,Medium
+Tier 1,Middle East,Electronics,27.2,6.78,9.3,15.0,54,57,32,80.7,57.0,Medium
+Tier 3,Middle East,Textiles,26.0,4.03,17.3,13.9,30,81,35,87.3,87.2,High
+Tier 3,Europe,Pharmaceuticals,31.7,3.13,27.3,34.4,82,77,78,78.4,86.9,High
+Tier 1,Europe,Food,7.7,2.74,29.0,13.5,80,30,24,85.6,35.3,Low
+Tier 1,North America,Automotive,33.4,1.19,6.7,7.7,20,47,60,76.6,42.4,Medium
+Tier 3,North America,Pharmaceuticals,59.0,0.72,15.0,4.9,97,8,94,72.3,56.7,Medium
+Tier 1,Asia,Pharmaceuticals,26.8,1.68,6.2,15.2,53,79,85,88.3,62.4,Medium
+Tier 2,North America,Automotive,26.8,5.22,31.5,25.5,26,13,39,84.0,53.8,Medium
+Tier 3,Asia,Pharmaceuticals,35.4,1.42,38.2,13.4,45,6,28,83.6,48.2,Medium
+Tier 2,North America,Food,44.5,2.52,9.3,29.8,18,52,63,80.3,44.8,Medium
+Tier 1,Africa,Electronics,37.7,3.48,35.9,17.9,85,93,62,96.3,75.6,High
+Tier 1,North America,Electronics,6.4,3.58,35.2,26.9,27,38,73,84.6,47.8,Medium
+Tier 1,Middle East,Textiles,33.6,4.03,16.1,11.9,44,18,8,76.1,69.8,High
+Tier 3,Europe,Pharmaceuticals,53.7,2.16,0.2,12.1,6,18,54,74.1,48.1,Medium
+Tier 1,Africa,Textiles,34.2,2.92,11.1,18.7,95,84,1,84.6,98.3,High
+Tier 1,Africa,Food,16.5,1.82,16.9,21.9,30,66,100,94.2,48.6,Medium
+Tier 1,Africa,Food,30.8,2.51,42.5,16.6,65,49,88,90.6,82.3,High
+Tier 3,Middle East,Textiles,15.2,1.68,22.6,20.3,35,93,74,97.6,85.6,High
+Tier 1,Middle East,Food,40.3,3.56,11.9,22.7,56,10,30,82.4,71.2,High
+Tier 3,North America,Automotive,18.4,3.9,25.8,6.6,56,62,75,86.3,75.3,High
+Tier 2,Africa,Pharmaceuticals,28.7,3.9,8.5,15.3,29,36,45,97.6,77.0,High
+Tier 3,Africa,Automotive,19.4,1.06,30.2,13.9,43,23,65,70.6,75.6,High
+Tier 3,North America,Automotive,22.5,2.61,12.3,14.2,60,92,24,89.0,80.3,High
+Tier 3,Asia,Food,42.9,1.58,14.0,21.3,21,96,48,86.3,89.6,High
+Tier 3,Asia,Electronics,29.0,1.53,28.5,14.0,13,84,88,100.0,61.2,Medium
+Tier 1,Europe,Food,22.4,1.24,45.0,2.0,17,14,19,77.5,35.8,Low
+Tier 2,Asia,Pharmaceuticals,16.5,3.85,50.4,16.1,42,72,39,86.7,86.2,High
+Tier 2,Europe,Automotive,9.3,4.58,11.5,9.5,21,36,30,81.8,45.6,Medium
+Tier 2,Asia,Electronics,15.5,1.47,16.8,22.0,28,38,18,78.4,48.8,Medium
+Tier 3,Africa,Food,29.1,1.65,30.2,24.4,69,19,40,85.7,93.6,High
+Tier 3,Asia,Textiles,37.8,6.15,38.0,1.0,67,59,61,88.5,65.2,High
+Tier 2,Middle East,Food,22.4,0.67,0.0,11.8,95,86,6,97.9,98.6,High
+Tier 2,Europe,Pharmaceuticals,43.7,1.55,25.0,20.8,77,23,21,79.3,84.4,High
+Tier 2,Asia,Food,20.8,2.68,18.2,6.7,42,54,82,93.6,40.1,Medium
+Tier 1,Middle East,Pharmaceuticals,25.6,2.66,0.9,24.3,93,65,27,86.3,83.2,High
+Tier 1,Africa,Automotive,17.2,8.71,8.0,26.4,93,63,34,91.2,99.3,High
+Tier 1,Middle East,Automotive,37.9,2.07,17.2,16.7,22,26,68,92.5,56.0,Medium
+Tier 1,Africa,Automotive,49.0,2.08,24.7,11.8,17,2,75,80.0,46.0,Medium
+Tier 1,North America,Textiles,10.4,3.8,36.1,1.0,89,83,96,98.9,72.7,High
+Tier 2,Middle East,Food,24.5,3.09,28.3,24.5,89,60,16,79.3,91.3,High
+Tier 1,Asia,Electronics,40.6,0.46,35.4,34.0,85,71,76,89.0,70.1,High
+Tier 3,Africa,Textiles,13.5,2.0,24.3,32.4,46,53,73,98.6,95.0,High
+Tier 2,Middle East,Electronics,33.7,2.95,15.5,16.4,87,38,13,91.7,92.5,High
+Tier 1,Europe,Pharmaceuticals,40.2,6.19,21.8,9.3,77,25,88,73.7,59.1,Medium
+Tier 1,Europe,Electronics,28.8,1.6,32.3,24.7,74,66,32,85.8,59.0,Medium
+Tier 1,Middle East,Automotive,33.5,1.95,36.4,17.0,60,83,43,87.9,87.3,High
+Tier 3,Asia,Food,45.6,4.43,22.2,21.8,27,32,80,84.3,60.7,Medium
+Tier 1,Africa,Textiles,47.5,0.93,12.9,20.4,75,2,53,83.1,58.0,Medium
+Tier 2,Europe,Textiles,27.4,3.01,28.0,18.7,88,15,28,97.0,64.8,Medium
+Tier 3,Asia,Textiles,22.7,1.14,29.7,26.2,89,58,33,80.1,88.8,High
+Tier 3,Europe,Automotive,18.8,4.14,38.8,26.5,60,23,75,87.2,77.8,High
+Tier 1,Africa,Electronics,37.8,1.04,15.9,13.8,3,82,19,73.1,78.8,High
+Tier 1,Europe,Textiles,14.3,3.23,16.0,10.6,74,27,48,94.9,42.8,Medium
+Tier 1,North America,Textiles,25.5,0.66,33.1,1.0,25,49,75,92.4,27.0,Low
+Tier 1,Africa,Automotive,29.0,0.72,19.1,15.2,20,22,89,100.0,45.6,Medium
+Tier 1,Asia,Electronics,23.0,5.69,18.6,9.3,7,45,83,94.2,25.1,Low
+Tier 2,Middle East,Food,30.8,1.16,39.0,21.4,15,68,36,89.2,66.2,High
+Tier 3,Europe,Electronics,53.6,2.67,7.5,15.3,49,80,20,81.6,80.5,High
+Tier 2,Middle East,Electronics,26.8,3.44,48.7,16.2,27,74,94,84.7,60.9,Medium
+Tier 2,Asia,Textiles,23.6,3.21,16.6,24.5,38,51,60,88.9,66.9,High
+Tier 1,Asia,Pharmaceuticals,38.2,2.16,34.4,21.2,51,46,41,86.3,52.2,Medium
+Tier 3,Middle East,Electronics,30.4,2.18,22.7,17.1,53,32,91,72.8,48.9,Medium
+Tier 2,Africa,Food,42.4,5.57,27.3,31.5,42,99,73,83.0,71.2,High
+Tier 3,Africa,Automotive,29.6,7.2,20.8,23.9,45,74,48,85.2,91.7,High
+Tier 3,Middle East,Pharmaceuticals,25.5,2.45,34.3,14.7,89,89,20,100.0,94.8,High
+Tier 1,North America,Textiles,10.2,1.47,19.8,15.0,28,74,9,91.6,47.2,Medium
+Tier 1,Asia,Automotive,11.8,3.0,17.1,24.3,1,8,54,86.0,54.8,Medium
+Tier 1,Europe,Food,9.6,0.84,45.8,19.6,80,26,12,94.8,66.9,High
+Tier 1,Middle East,Textiles,31.8,2.22,24.4,9.0,8,46,32,86.6,57.5,Medium
+Tier 3,Europe,Pharmaceuticals,14.4,5.28,15.9,25.2,78,31,69,88.7,69.2,High
+Tier 1,North America,Textiles,40.6,1.99,6.1,28.1,32,91,2,74.8,69.4,High
+Tier 2,Asia,Pharmaceuticals,28.3,7.45,46.4,27.5,84,49,99,83.6,52.5,Medium
+Tier 2,North America,Pharmaceuticals,25.6,3.39,17.4,30.3,16,22,44,83.3,59.1,Medium
+Tier 1,Europe,Textiles,19.6,5.14,48.7,34.6,16,60,88,86.7,52.8,Medium
+Tier 1,Asia,Food,34.2,3.4,28.8,31.8,41,38,18,90.0,43.5,Medium
+Tier 2,Asia,Textiles,20.0,3.19,25.7,20.7,42,12,47,84.2,56.6,Medium
+Tier 2,North America,Food,18.1,0.56,26.0,16.3,72,95,96,89.1,65.5,High
+Tier 1,Europe,Food,39.9,2.49,50.6,3.4,65,95,64,87.5,58.4,Medium
+Tier 1,Asia,Automotive,31.5,3.48,0.0,18.1,100,78,81,83.7,86.5,High
+Tier 2,North America,Automotive,25.7,6.63,26.6,22.2,68,31,69,100.0,71.0,High
+Tier 1,Asia,Textiles,34.4,1.63,20.8,18.3,20,84,74,87.4,50.2,Medium
+Tier 3,Asia,Food,28.1,3.11,21.4,2.9,8,29,37,78.0,57.3,Medium
+Tier 1,Asia,Automotive,31.8,5.2,25.8,15.7,26,88,46,78.9,59.7,Medium
+Tier 1,North America,Automotive,19.8,2.8,20.8,23.2,99,89,5,82.6,75.4,High
+Tier 2,Africa,Food,48.7,6.9,26.3,9.8,77,17,26,73.5,73.1,High
+Tier 2,Europe,Electronics,22.2,1.77,23.7,19.3,74,31,7,92.7,73.0,High
+Tier 2,Europe,Electronics,43.6,0.68,8.2,21.5,27,70,33,75.7,84.7,High
+Tier 1,Europe,Food,26.1,2.99,28.6,26.9,47,23,73,85.0,58.3,Medium
+Tier 3,Europe,Automotive,36.1,1.66,32.6,31.7,71,81,21,93.1,94.9,High
+Tier 2,Middle East,Food,35.3,1.37,17.5,15.0,95,68,48,81.9,64.8,Medium
+Tier 2,Europe,Pharmaceuticals,39.5,2.22,46.4,19.5,58,22,56,88.6,38.2,Low
+Tier 1,Middle East,Textiles,19.6,2.38,40.0,19.7,2,78,17,77.7,80.2,High
+Tier 1,Africa,Pharmaceuticals,38.8,5.28,34.1,23.2,86,4,82,80.2,77.6,High
+Tier 2,Africa,Textiles,46.5,1.33,34.0,22.3,94,38,78,76.2,85.4,High
+Tier 1,North America,Textiles,25.4,1.32,24.4,29.4,3,18,19,90.4,39.8,Low
+Tier 2,Middle East,Automotive,28.3,7.37,37.7,1.0,39,0,4,77.5,79.0,High
+Tier 1,Africa,Textiles,22.8,0.91,42.8,21.3,98,74,1,100.0,99.1,High
+Tier 3,Middle East,Food,24.5,3.86,33.7,21.9,96,15,30,75.9,98.8,High
+Tier 2,Europe,Electronics,45.1,0.89,17.2,16.1,97,70,13,90.9,64.6,Medium
+Tier 3,Asia,Electronics,18.0,3.88,23.5,1.0,98,7,2,95.4,78.4,High
+Tier 2,Asia,Automotive,18.6,1.95,30.9,17.5,2,90,47,92.1,78.1,High
+Tier 1,Africa,Electronics,44.1,2.06,34.1,12.3,15,98,53,83.1,77.8,High
+Tier 3,North America,Automotive,34.2,1.98,23.1,31.4,50,32,2,98.5,81.5,High
+Tier 2,Europe,Textiles,49.2,3.28,17.2,21.0,60,49,60,98.0,60.3,Medium
+Tier 2,Europe,Pharmaceuticals,23.5,0.79,43.0,11.6,40,62,41,87.6,62.0,Medium
+Tier 1,Europe,Electronics,29.3,1.63,11.1,1.6,27,59,21,88.2,65.5,High
+Tier 2,Africa,Pharmaceuticals,21.4,0.65,12.7,22.7,25,2,12,85.8,62.7,Medium
+Tier 3,Middle East,Automotive,29.4,1.1,8.1,23.6,60,98,76,79.1,83.9,High
+Tier 2,Africa,Textiles,10.3,1.35,12.7,16.3,98,94,11,95.8,96.8,High
+Tier 1,Europe,Electronics,34.8,2.08,39.0,22.8,83,49,21,87.1,67.1,High
+Tier 2,North America,Food,31.2,7.84,39.4,15.2,17,56,72,72.5,37.4,Low
+Tier 2,Asia,Pharmaceuticals,27.4,0.91,23.1,26.5,14,17,63,91.1,53.5,Medium
+Tier 3,Africa,Electronics,24.1,6.75,30.0,25.9,26,75,100,88.2,76.0,High
+Tier 1,North America,Food,19.1,3.56,23.9,4.9,74,51,5,84.8,70.5,High
+Tier 1,North America,Pharmaceuticals,35.3,4.88,9.7,6.8,0,28,20,79.3,23.0,Low
+Tier 3,North America,Food,16.3,2.73,50.6,34.3,71,31,67,93.2,72.6,High
+Tier 2,Europe,Food,33.1,5.81,40.5,25.5,58,8,23,95.4,70.8,High
+Tier 2,Africa,Food,48.7,4.74,28.3,7.9,66,79,39,83.0,92.3,High
+Tier 2,North America,Pharmaceuticals,42.9,1.95,13.7,5.4,86,6,30,88.6,57.4,Medium
+Tier 1,Middle East,Electronics,12.9,0.36,21.3,19.7,59,56,81,86.4,69.7,High
+Tier 2,Asia,Electronics,22.6,0.4,15.7,8.9,62,82,79,86.6,76.4,High
+Tier 1,Europe,Pharmaceuticals,32.2,2.48,25.2,15.5,48,5,81,90.1,40.3,Medium
+Tier 1,Africa,Automotive,27.3,2.03,27.7,17.6,65,15,51,77.9,71.1,High
+Tier 2,Asia,Food,14.0,3.06,19.9,17.3,38,77,49,92.2,80.8,High
+Tier 2,Asia,Pharmaceuticals,31.9,8.68,6.5,27.0,6,83,58,86.6,70.8,High
+Tier 3,Africa,Textiles,27.9,4.59,49.6,32.7,2,8,7,85.9,70.4,High
+Tier 1,Europe,Electronics,47.1,1.3,26.9,14.2,72,26,55,84.5,63.0,Medium
+Tier 1,Europe,Automotive,25.5,1.5,29.5,9.0,64,61,28,88.6,59.6,Medium
+Tier 3,North America,Food,39.7,2.87,18.9,21.1,41,54,94,79.2,59.8,Medium
+Tier 1,Asia,Electronics,15.3,6.0,5.3,31.1,75,52,19,80.8,73.1,High
+Tier 1,Asia,Automotive,17.7,2.82,23.0,14.8,47,26,4,89.1,66.8,High
+Tier 1,Asia,Food,35.2,6.47,20.1,24.8,25,54,97,92.4,60.3,Medium
+Tier 2,Asia,Pharmaceuticals,38.8,0.74,32.5,11.3,59,5,16,92.0,59.8,Medium
+Tier 3,Asia,Food,18.4,2.03,34.9,18.2,38,88,52,87.5,92.4,High
+Tier 2,Middle East,Pharmaceuticals,28.2,6.31,33.2,8.7,98,54,39,82.7,86.1,High
+Tier 2,Europe,Textiles,14.2,1.71,35.9,18.1,72,37,27,88.2,78.2,High
+Tier 1,Asia,Textiles,26.2,2.98,45.6,17.1,75,37,49,84.2,60.8,Medium
+Tier 1,Asia,Textiles,36.4,5.81,28.7,22.9,69,37,74,85.2,50.4,Medium
+Tier 2,North America,Electronics,23.7,1.37,37.2,32.2,69,43,12,96.1,86.7,High
+Tier 1,Africa,Pharmaceuticals,25.5,2.46,29.9,14.9,78,19,67,100.0,56.1,Medium
+Tier 1,Europe,Electronics,16.7,1.14,1.2,2.0,43,60,90,85.0,36.6,Low
+Tier 1,Asia,Automotive,21.5,2.93,22.1,16.4,82,18,30,93.2,46.5,Medium
+Tier 1,Europe,Automotive,45.6,1.79,13.6,20.4,3,31,68,86.2,48.9,Medium
+Tier 2,North America,Food,28.7,4.53,26.8,19.6,67,87,93,83.6,76.7,High
+Tier 2,Asia,Pharmaceuticals,18.0,3.07,14.5,16.7,54,56,94,82.4,60.4,Medium
+Tier 1,Africa,Textiles,24.9,1.96,31.3,29.9,0,91,65,90.1,58.9,Medium
+Tier 2,Middle East,Automotive,12.0,1.85,35.8,19.1,66,66,95,100.0,67.4,High
+Tier 2,Europe,Food,17.9,0.77,38.4,17.2,0,79,78,92.5,46.9,Medium
+Tier 2,Africa,Food,41.6,4.54,43.4,11.8,71,9,52,76.8,63.0,Medium
+Tier 3,Europe,Textiles,26.6,2.81,3.9,4.0,52,50,13,86.2,68.9,High
+Tier 1,Asia,Automotive,46.9,2.18,9.6,20.6,61,35,86,73.9,56.3,Medium
+Tier 3,Africa,Food,27.0,3.28,59.1,20.0,61,1,29,87.1,74.7,High
+Tier 1,Africa,Electronics,27.6,1.47,36.1,9.5,30,9,74,92.4,50.8,Medium
+Tier 1,Europe,Pharmaceuticals,34.4,2.46,26.7,17.6,62,19,65,80.4,31.1,Low
+Tier 1,North America,Pharmaceuticals,3.0,4.13,24.4,16.8,22,0,37,70.5,54.0,Medium
+Tier 2,Asia,Textiles,30.0,2.91,23.3,13.0,76,44,78,88.2,57.0,Medium
+Tier 1,Middle East,Food,27.5,1.81,0.8,11.7,9,5,66,84.0,50.6,Medium
+Tier 1,Middle East,Textiles,42.9,3.06,14.7,21.2,14,83,75,77.4,65.8,High
+Tier 2,Middle East,Textiles,37.6,4.15,22.7,16.2,70,59,96,78.3,74.9,High
+Tier 1,North America,Pharmaceuticals,16.7,1.52,15.4,13.3,5,97,28,93.4,44.6,Medium
+Tier 1,Middle East,Food,40.4,2.22,17.0,11.1,98,8,77,80.8,53.3,Medium
+Tier 1,North America,Electronics,25.4,2.76,54.7,17.0,3,8,4,94.2,33.4,Low
+Tier 1,Africa,Pharmaceuticals,19.0,0.41,21.0,25.4,53,87,71,97.2,73.7,High
+Tier 1,Asia,Electronics,30.0,1.91,27.3,19.7,99,39,16,84.8,83.3,High
+Tier 1,North America,Food,26.0,4.86,26.9,16.1,67,76,23,82.9,70.8,High
+Tier 1,North America,Textiles,43.4,0.42,31.1,20.5,63,19,20,84.6,46.2,Medium
+Tier 2,North America,Food,31.4,1.37,18.3,28.9,69,0,84,85.6,47.4,Medium
+Tier 3,Asia,Textiles,30.1,1.45,39.0,21.9,71,50,38,74.7,80.3,High
+Tier 2,Europe,Automotive,37.0,1.46,29.3,20.1,16,57,39,98.4,53.0,Medium
+Tier 2,Africa,Textiles,38.9,1.24,8.6,23.1,31,11,37,89.6,67.1,High
+Tier 3,Asia,Pharmaceuticals,35.8,1.98,22.7,16.7,19,1,63,81.8,59.2,Medium
+Tier 3,Middle East,Food,42.2,6.34,21.9,19.5,21,21,92,67.9,58.2,Medium
+Tier 2,Middle East,Food,34.1,0.72,21.4,14.1,21,11,68,84.9,50.5,Medium
+Tier 3,North America,Food,29.7,0.89,30.1,5.6,64,100,11,83.2,95.2,High
+Tier 3,Asia,Automotive,40.4,1.54,31.6,20.7,94,99,52,83.6,97.0,High
+Tier 2,Asia,Food,27.1,6.26,30.2,20.8,56,1,11,70.4,76.9,High
+Tier 2,Europe,Food,28.3,3.0,28.1,15.7,1,46,17,83.4,69.5,High
+Tier 1,Asia,Textiles,45.2,2.89,25.0,26.3,69,38,20,79.2,55.4,Medium
+Tier 1,Asia,Pharmaceuticals,44.2,4.93,0.0,12.2,54,2,70,80.1,45.9,Medium
+Tier 2,Asia,Pharmaceuticals,27.9,1.57,33.3,3.8,78,67,88,85.8,57.8,Medium
+Tier 2,Asia,Pharmaceuticals,23.5,2.05,29.9,12.4,38,85,25,88.9,61.5,Medium
+Tier 1,Africa,Electronics,42.6,0.46,12.2,5.7,43,61,95,94.5,50.8,Medium
+Tier 2,Middle East,Electronics,36.0,2.16,27.4,20.7,66,92,27,81.3,89.2,High
+Tier 2,Asia,Electronics,31.2,2.32,31.8,12.0,71,64,31,79.8,72.1,High
+Tier 3,Middle East,Food,24.8,5.84,38.1,25.9,22,55,13,74.3,82.4,High
+Tier 1,Asia,Pharmaceuticals,31.3,1.37,30.1,25.7,59,95,5,83.0,79.9,High
+Tier 1,North America,Textiles,27.8,6.93,27.9,10.6,97,71,62,75.3,86.6,High
+Tier 2,Asia,Food,21.4,8.55,35.4,11.5,6,77,41,92.9,45.4,Medium
+Tier 3,Asia,Electronics,29.3,2.16,20.3,22.3,33,78,12,86.2,93.5,High
+Tier 3,Asia,Electronics,30.7,0.52,28.9,25.8,53,3,57,93.7,60.0,Medium
+Tier 3,North America,Automotive,24.2,2.5,16.5,1.9,93,74,35,98.4,73.9,High
+Tier 3,North America,Textiles,37.0,3.65,37.3,20.3,97,75,40,77.9,68.2,High
+Tier 1,Europe,Electronics,40.9,7.02,4.7,1.0,59,49,89,79.0,53.2,Medium
+Tier 1,Middle East,Electronics,37.7,4.31,33.8,13.6,55,57,41,92.8,55.7,Medium
+Tier 1,Middle East,Electronics,25.2,6.16,24.2,26.7,41,84,46,87.5,82.1,High
+Tier 2,Middle East,Pharmaceuticals,35.6,1.14,35.6,42.1,44,14,69,89.2,79.9,High
+Tier 3,North America,Textiles,28.8,0.73,14.6,16.1,74,53,90,94.8,50.3,Medium
+Tier 1,North America,Food,15.6,1.27,25.1,8.0,54,77,74,97.3,59.4,Medium
+Tier 2,North America,Pharmaceuticals,34.7,4.46,24.7,13.9,55,26,50,87.1,53.9,Medium
+Tier 1,Europe,Electronics,29.5,5.43,29.2,18.5,85,26,31,95.1,39.1,Low
+Tier 1,North America,Automotive,53.9,5.8,11.4,12.6,13,0,18,77.8,30.3,Low
+Tier 1,Asia,Pharmaceuticals,42.6,4.5,31.6,10.6,96,31,13,85.7,69.9,High
+Tier 1,Africa,Automotive,35.1,3.61,1.8,14.6,71,36,76,83.3,69.3,High
+Tier 3,Europe,Food,30.5,5.55,16.0,21.2,59,96,74,92.1,62.3,Medium
+Tier 1,Middle East,Textiles,29.6,2.02,5.2,16.6,58,8,36,81.9,61.1,Medium
+Tier 3,Africa,Automotive,18.0,6.43,33.9,10.9,58,65,94,76.3,88.7,High
+Tier 2,North America,Automotive,10.6,2.4,28.8,12.6,57,6,97,96.5,45.7,Medium
+Tier 1,Africa,Electronics,19.3,4.56,29.5,14.7,35,80,63,81.4,67.3,High
+Tier 1,North America,Food,27.5,3.36,41.7,10.0,74,47,27,79.0,63.9,Medium
+Tier 3,Asia,Pharmaceuticals,6.9,2.38,20.2,12.3,25,43,51,100.0,69.8,High
+Tier 1,Asia,Automotive,22.6,1.79,31.3,23.1,66,95,83,95.6,70.3,High
+Tier 3,Asia,Automotive,25.5,2.9,24.8,16.2,53,75,51,85.2,85.5,High
+Tier 1,Africa,Electronics,25.8,3.27,23.0,4.0,36,10,50,66.0,59.2,Medium
+Tier 2,North America,Pharmaceuticals,21.4,2.63,39.7,26.2,81,26,54,92.6,58.0,Medium
+Tier 3,Europe,Food,24.6,1.4,49.0,21.3,32,27,85,93.1,54.3,Medium
+Tier 1,North America,Automotive,45.2,2.27,18.8,6.9,66,61,42,85.9,50.4,Medium
+Tier 1,Europe,Electronics,34.6,1.29,34.0,15.1,25,83,19,89.0,71.4,High
+Tier 3,Africa,Pharmaceuticals,22.4,0.46,27.8,11.7,20,64,52,88.3,65.3,High
+Tier 1,Africa,Food,27.3,3.02,28.0,23.4,58,40,64,84.1,63.2,Medium
+Tier 1,Asia,Automotive,27.7,14.83,27.0,15.0,98,75,94,73.8,66.5,High
+Tier 1,Middle East,Automotive,20.3,3.11,20.0,17.4,30,76,12,84.0,79.5,High
+Tier 1,Europe,Electronics,20.3,1.56,0.0,16.5,11,8,95,91.9,31.2,Low
+Tier 2,Asia,Food,38.1,1.57,42.4,6.2,12,54,81,87.0,61.7,Medium
+Tier 2,Africa,Textiles,23.8,6.34,15.7,29.2,49,71,72,92.0,79.4,High
+Tier 1,Asia,Food,17.1,2.57,21.1,23.3,79,60,24,80.2,65.2,High
+Tier 3,Europe,Pharmaceuticals,27.6,2.83,21.4,12.0,71,24,21,75.4,72.0,High
+Tier 1,Asia,Food,29.2,1.6,14.6,19.5,21,16,43,84.4,42.1,Medium
+Tier 1,North America,Automotive,8.3,0.9,26.9,25.8,84,29,19,86.1,65.1,High
+Tier 2,North America,Electronics,27.6,5.98,23.5,18.4,16,35,66,86.9,36.1,Low
+Tier 3,Europe,Automotive,36.7,1.51,15.4,30.5,56,93,76,75.9,77.8,High
+Tier 1,Asia,Food,32.5,0.92,25.8,41.3,85,62,48,94.7,84.9,High
+Tier 1,Asia,Food,50.3,2.2,23.6,17.0,81,84,70,75.2,71.0,High
+Tier 2,Africa,Textiles,40.5,3.05,35.1,13.3,70,2,78,94.4,52.7,Medium
+Tier 3,Africa,Textiles,42.5,3.15,7.9,10.1,33,79,92,86.4,75.4,High
+Tier 1,Africa,Automotive,56.0,3.29,14.3,1.0,77,19,69,71.5,44.3,Medium
+Tier 1,North America,Electronics,35.6,2.28,32.7,28.0,39,57,24,99.7,55.8,Medium
+Tier 2,North America,Automotive,29.6,3.45,16.3,15.2,35,39,14,88.0,74.4,High
+Tier 1,Middle East,Textiles,37.7,1.45,13.2,25.0,53,87,95,86.0,56.9,Medium
+Tier 1,Middle East,Textiles,22.4,4.97,16.9,26.6,62,68,78,87.0,55.4,Medium
+Tier 1,North America,Electronics,29.1,6.12,22.8,9.4,21,46,85,88.4,30.4,Low
+Tier 1,Europe,Electronics,21.5,2.76,22.8,10.6,94,51,43,92.4,69.4,High
+Tier 2,North America,Pharmaceuticals,32.0,4.71,21.5,32.0,87,71,16,78.9,98.0,High
+Tier 3,Asia,Food,21.5,3.0,11.7,17.4,28,72,60,87.1,73.8,High
+Tier 2,Asia,Textiles,21.1,2.99,33.3,12.7,24,57,64,89.6,43.7,Medium
+Tier 2,Middle East,Food,32.1,4.82,39.9,9.6,6,73,22,88.9,72.8,High
+Tier 3,Africa,Automotive,26.6,0.78,1.1,16.9,41,79,47,92.4,100.0,High
+Tier 1,Asia,Electronics,8.7,6.49,5.4,30.1,17,3,43,91.8,39.3,Low
+Tier 1,Asia,Food,13.4,3.31,36.0,23.5,93,37,26,86.9,68.9,High
+Tier 3,Asia,Pharmaceuticals,16.5,0.99,42.8,19.5,90,91,82,86.7,84.3,High
+Tier 1,Middle East,Textiles,19.2,1.17,0.0,30.7,83,32,49,81.8,57.3,Medium
+Tier 2,Europe,Pharmaceuticals,32.1,2.32,33.8,29.2,28,83,93,90.1,66.1,High
+Tier 2,Europe,Pharmaceuticals,30.2,2.09,43.7,20.7,69,55,1,82.3,84.4,High
+Tier 1,Asia,Automotive,38.7,4.84,13.7,40.2,49,27,94,81.6,31.0,Low
+Tier 2,Africa,Electronics,35.5,3.37,43.0,16.0,27,35,67,86.2,53.2,Medium
+Tier 1,North America,Textiles,38.7,2.79,21.9,26.8,53,48,71,83.9,41.7,Medium
+Tier 1,Middle East,Textiles,34.1,1.0,27.8,14.9,16,12,29,86.0,60.4,Medium
+Tier 2,Middle East,Electronics,30.1,0.77,15.4,25.2,96,31,8,80.9,81.4,High
+Tier 1,Asia,Food,39.0,1.59,36.0,16.0,16,68,24,86.2,62.7,Medium
+Tier 2,Africa,Automotive,37.2,1.48,34.0,21.7,30,91,45,82.7,83.1,High
+Tier 3,North America,Pharmaceuticals,31.8,1.33,44.7,37.1,22,95,34,85.9,79.4,High
+Tier 3,Middle East,Textiles,40.7,3.14,41.3,25.6,52,38,20,91.3,90.2,High
+Tier 1,Europe,Textiles,4.5,2.34,23.9,21.8,67,80,2,97.2,73.8,High
+Tier 1,Africa,Electronics,25.1,6.78,61.3,11.8,96,40,70,81.9,72.4,High
+Tier 1,Africa,Automotive,24.9,0.26,40.2,19.5,39,81,67,87.9,73.6,High
+Tier 1,North America,Textiles,39.5,0.33,30.5,9.9,20,92,17,96.0,60.4,Medium
+Tier 3,Asia,Textiles,43.7,0.96,12.0,25.1,2,45,79,81.2,56.1,Medium
+Tier 1,Africa,Electronics,13.5,1.19,5.6,24.9,60,60,98,92.0,60.0,Medium
+Tier 1,Africa,Textiles,42.1,6.69,6.7,16.6,98,87,100,85.9,95.8,High
+Tier 3,North America,Pharmaceuticals,16.3,3.4,12.8,31.3,6,13,20,91.4,53.0,Medium
+Tier 1,North America,Pharmaceuticals,16.6,2.21,40.5,30.2,100,24,43,87.7,71.2,High
+Tier 1,Europe,Electronics,25.7,2.77,29.8,19.2,26,63,6,82.4,55.3,Medium
+Tier 1,Asia,Food,24.8,4.56,16.6,22.5,91,18,2,86.9,75.4,High
+Tier 2,Africa,Food,12.4,2.43,22.4,13.3,6,80,85,96.0,80.3,High
+Tier 2,North America,Food,34.5,4.75,20.9,15.8,90,26,97,93.4,47.6,Medium
+Tier 1,Europe,Food,34.8,2.33,33.6,9.4,33,34,21,75.0,46.7,Medium
+Tier 3,Middle East,Textiles,38.5,2.82,13.5,14.2,27,81,47,96.3,77.8,High
+Tier 3,Asia,Textiles,23.7,4.02,28.2,17.2,20,53,3,85.5,75.6,High
+Tier 3,Asia,Food,27.6,2.53,27.6,4.7,13,79,82,93.6,63.1,Medium
+Tier 1,Europe,Textiles,27.7,0.4,13.8,22.6,80,63,55,82.9,62.5,Medium
+Tier 1,North America,Food,44.9,2.11,43.1,26.2,7,51,30,71.2,48.7,Medium
+Tier 3,Europe,Food,3.0,1.24,20.5,17.9,46,51,97,85.4,75.0,High
+Tier 1,Asia,Pharmaceuticals,18.4,1.36,12.1,1.0,95,81,14,87.9,73.5,High
+Tier 2,Europe,Food,28.1,1.73,34.2,16.0,40,100,27,91.0,67.7,High
+Tier 2,Europe,Electronics,17.1,2.38,24.7,6.9,83,2,75,90.4,55.0,Medium
+Tier 1,North America,Pharmaceuticals,25.4,4.08,28.9,13.1,69,51,41,85.3,64.3,Medium
+Tier 2,North America,Pharmaceuticals,26.7,0.95,9.8,29.6,80,79,71,95.9,80.3,High
+Tier 3,Africa,Textiles,21.4,3.37,33.7,1.0,95,64,24,88.5,100.0,High
+Tier 2,Africa,Electronics,28.6,2.96,50.1,11.5,9,48,66,88.6,66.1,High
+Tier 1,Europe,Food,34.3,2.8,8.8,24.6,30,80,56,100.0,52.0,Medium
+Tier 3,Africa,Electronics,25.6,0.6,28.3,12.4,32,47,5,88.5,70.1,High
+Tier 2,North America,Textiles,23.5,0.91,14.6,11.8,6,13,33,84.1,34.8,Low
+Tier 2,Asia,Textiles,26.3,2.27,56.3,34.3,10,27,30,91.0,58.8,Medium
+Tier 3,Europe,Automotive,27.9,10.53,38.9,21.0,11,4,60,88.6,39.2,Low
+Tier 2,Middle East,Textiles,10.6,3.85,27.4,25.5,95,70,44,93.4,73.0,High
+Tier 1,Africa,Pharmaceuticals,32.6,7.42,9.3,22.0,86,98,48,84.6,91.1,High
+Tier 1,Europe,Textiles,23.5,3.19,12.2,19.3,59,38,17,98.4,64.3,Medium
+Tier 1,Asia,Food,40.6,0.42,33.0,28.1,85,73,93,93.9,59.2,Medium
+Tier 2,Asia,Electronics,33.9,1.52,7.7,33.2,34,99,75,85.0,78.4,High
+Tier 2,Asia,Automotive,39.7,1.5,8.0,4.5,48,39,68,79.7,61.2,Medium
+Tier 2,Middle East,Pharmaceuticals,17.9,2.21,24.1,17.7,89,89,28,93.0,100.0,High
+Tier 1,North America,Automotive,24.3,3.91,25.6,17.7,14,1,69,82.9,49.5,Medium
+Tier 2,North America,Electronics,15.6,1.75,28.6,14.6,14,68,24,97.0,80.9,High
+Tier 3,Middle East,Textiles,20.9,1.82,18.7,25.8,53,16,49,92.3,80.4,High
+Tier 1,Africa,Textiles,40.5,6.09,35.0,20.1,25,78,27,100.0,70.7,High
+Tier 2,Middle East,Pharmaceuticals,42.9,4.72,13.7,33.4,67,0,31,92.2,72.2,High
+Tier 2,Asia,Automotive,16.5,3.46,31.5,26.8,64,84,65,82.3,87.7,High
+Tier 2,North America,Electronics,23.4,3.07,26.6,28.9,33,40,32,84.4,51.1,Medium
+Tier 1,Africa,Textiles,27.2,2.62,31.2,8.4,11,23,74,73.8,64.0,Medium
+Tier 2,Middle East,Automotive,33.9,7.45,38.2,11.6,8,56,51,68.2,66.8,High
+Tier 3,Europe,Electronics,10.4,2.16,18.5,12.2,44,99,99,92.9,67.6,High
+Tier 2,Europe,Automotive,12.0,3.39,16.1,28.6,32,16,20,82.8,50.3,Medium
+Tier 3,Africa,Pharmaceuticals,32.9,2.56,3.7,10.3,3,31,95,97.1,46.5,Medium
+Tier 3,Asia,Food,8.5,3.17,0.0,10.5,69,64,14,100.0,78.4,High
+Tier 1,North America,Automotive,23.5,2.73,21.9,9.0,96,9,55,86.3,60.0,Medium
+Tier 2,Asia,Textiles,29.6,4.56,22.7,40.0,98,96,38,83.4,85.7,High
+Tier 2,Africa,Food,32.2,2.36,11.0,16.9,11,52,76,96.3,76.7,High
+Tier 3,Asia,Textiles,26.6,1.66,13.5,22.2,19,100,14,99.8,77.2,High
+Tier 1,Asia,Automotive,24.3,5.36,42.3,8.9,43,41,26,80.3,47.7,Medium
+Tier 1,Europe,Food,36.4,3.98,34.5,25.7,92,84,24,76.6,81.4,High
+Tier 3,Europe,Automotive,30.9,4.11,8.9,3.8,58,33,93,83.4,61.6,Medium
+Tier 1,North America,Food,21.5,1.27,18.7,10.2,46,44,54,92.4,47.0,Medium
+Tier 2,Europe,Food,28.4,0.81,28.9,12.1,93,35,17,84.1,72.5,High
+Tier 1,Europe,Automotive,31.8,3.81,16.5,19.8,66,55,80,88.5,66.8,High
+Tier 3,North America,Textiles,45.2,1.69,14.3,11.7,99,22,29,96.2,72.5,High
+Tier 3,North America,Textiles,35.9,3.38,19.9,30.2,87,50,23,74.6,80.5,High
+Tier 1,Africa,Textiles,40.1,7.0,37.1,22.0,100,84,50,78.5,80.8,High
+Tier 2,North America,Automotive,21.9,2.25,38.2,12.5,56,15,80,79.1,57.0,Medium
+Tier 1,North America,Food,22.8,1.67,15.2,26.0,37,80,84,83.0,47.3,Medium
+Tier 2,Middle East,Electronics,25.6,2.34,29.5,14.9,6,86,2,85.7,78.0,High
+Tier 2,Asia,Electronics,26.6,6.56,23.9,13.3,73,3,90,80.5,59.5,Medium
+Tier 3,Middle East,Textiles,17.9,3.19,11.9,25.2,26,68,100,93.2,88.4,High
+Tier 1,Africa,Electronics,40.7,0.31,20.4,1.0,1,49,33,85.5,61.8,Medium
+Tier 1,Europe,Textiles,36.8,1.39,8.8,23.9,81,64,52,87.2,62.7,Medium
+Tier 2,Asia,Pharmaceuticals,24.9,2.18,38.0,12.3,42,29,38,85.9,58.2,Medium
+Tier 2,Europe,Automotive,34.4,5.14,42.6,12.3,55,22,48,82.6,51.6,Medium
+Tier 2,Europe,Electronics,30.2,2.37,19.1,33.7,79,28,66,84.0,58.9,Medium
+Tier 1,North America,Food,35.2,3.55,16.2,13.8,33,15,66,82.8,34.0,Low
+Tier 1,Africa,Food,14.6,3.44,36.7,25.6,82,40,48,93.3,82.3,High
+Tier 3,North America,Pharmaceuticals,26.5,1.17,38.6,20.2,58,88,48,74.6,78.9,High
+Tier 1,Asia,Textiles,27.4,0.94,10.6,21.1,57,78,49,89.9,76.6,High
+Tier 1,Europe,Automotive,34.2,2.28,22.2,16.0,27,18,41,79.3,43.5,Medium
+Tier 3,Middle East,Pharmaceuticals,21.7,0.63,23.3,15.6,79,56,13,87.3,90.6,High
+Tier 1,Europe,Automotive,3.0,2.02,14.8,30.2,24,7,38,83.3,54.4,Medium
+Tier 2,North America,Pharmaceuticals,17.2,2.16,28.6,25.4,62,6,72,87.7,47.5,Medium
+Tier 1,Middle East,Electronics,27.4,0.55,15.6,14.0,83,63,98,90.0,62.6,Medium
+Tier 3,Europe,Pharmaceuticals,28.6,4.47,17.5,9.6,11,30,82,89.2,48.1,Medium
+Tier 2,Middle East,Pharmaceuticals,44.8,0.9,22.8,13.3,40,71,87,74.7,82.8,High
+Tier 3,Europe,Pharmaceuticals,33.8,4.98,6.1,25.9,68,15,79,87.2,63.4,Medium
+Tier 1,Asia,Pharmaceuticals,28.8,8.41,0.0,27.4,27,12,51,92.1,56.4,Medium
+Tier 2,Europe,Food,27.7,1.46,35.0,22.4,2,72,69,84.1,51.3,Medium
+Tier 2,North America,Pharmaceuticals,39.0,1.52,15.1,5.1,41,20,84,84.4,50.7,Medium
+Tier 1,Asia,Automotive,22.1,1.27,49.6,24.0,50,5,23,74.8,56.7,Medium
+Tier 1,Africa,Automotive,26.6,4.35,47.7,28.4,92,79,15,80.3,100.0,High
+Tier 1,North America,Food,17.1,3.8,17.9,19.4,81,71,27,91.4,75.1,High
+Tier 3,Asia,Textiles,42.2,1.62,52.1,33.8,18,93,53,90.1,69.3,High
+Tier 2,Africa,Food,31.9,5.77,35.3,7.4,27,60,79,80.3,68.6,High
+Tier 2,Africa,Food,20.9,2.08,16.3,23.5,18,48,46,100.0,77.5,High
+Tier 2,Asia,Textiles,26.9,1.37,0.0,9.8,91,67,99,90.0,73.3,High
+Tier 2,Asia,Textiles,33.1,3.14,32.3,26.5,35,79,33,76.4,86.0,High
+Tier 2,Europe,Pharmaceuticals,25.5,1.65,24.4,22.9,90,63,47,97.1,72.0,High
+Tier 1,North America,Electronics,22.7,0.63,29.2,32.4,6,32,92,80.6,47.8,Medium
+Tier 2,Middle East,Food,21.5,0.64,21.3,22.0,56,89,18,92.0,82.5,High
+Tier 1,North America,Food,31.4,0.83,10.3,14.8,7,71,84,80.3,27.8,Low
+Tier 3,Middle East,Automotive,24.4,0.53,18.9,14.1,56,88,16,79.4,94.7,High
+Tier 3,Asia,Textiles,23.5,3.2,32.5,16.0,1,56,91,94.7,63.7,Medium
+Tier 1,Middle East,Textiles,14.6,1.34,19.7,13.9,15,45,33,89.5,48.8,Medium
+Tier 2,Africa,Automotive,28.8,1.45,19.7,28.8,14,85,64,99.4,61.3,Medium
+Tier 1,North America,Pharmaceuticals,26.2,1.01,5.8,28.2,71,61,72,81.1,41.3,Medium
+Tier 3,North America,Electronics,24.8,2.96,25.1,6.0,64,78,38,76.8,83.9,High
+Tier 3,Europe,Electronics,30.0,3.47,10.7,18.3,56,89,56,82.7,65.5,High
+Tier 3,Africa,Automotive,35.5,4.06,35.0,18.5,19,28,76,100.0,71.3,High
+Tier 1,Asia,Automotive,35.0,5.12,15.2,11.7,26,19,88,89.7,32.9,Low
+Tier 1,Europe,Automotive,33.5,5.68,20.5,21.5,38,15,11,87.9,45.3,Medium
+Tier 1,Asia,Electronics,25.6,0.99,50.0,29.7,98,60,50,92.5,60.6,Medium
+Tier 1,Africa,Pharmaceuticals,22.3,4.11,20.3,25.1,71,81,86,84.5,77.5,High
+Tier 1,North America,Food,17.6,1.33,18.7,28.8,3,98,56,100.0,44.5,Medium
+Tier 1,Africa,Automotive,22.1,2.81,31.0,12.3,3,3,3,91.8,56.3,Medium
+Tier 3,Middle East,Pharmaceuticals,28.2,2.44,2.6,18.3,35,0,13,89.6,76.6,High
+Tier 1,North America,Automotive,20.1,0.41,39.0,11.9,21,68,82,97.1,45.1,Medium
+Tier 1,North America,Food,29.0,6.5,35.9,19.9,41,27,43,76.0,57.3,Medium
+Tier 3,Europe,Food,18.3,7.29,30.3,20.6,100,48,71,81.4,77.3,High
+Tier 2,North America,Textiles,11.4,1.81,0.0,25.7,19,7,90,90.3,25.2,Low
+Tier 2,Middle East,Electronics,36.2,8.37,20.9,28.5,60,7,9,89.0,80.3,High
+Tier 2,Africa,Textiles,23.3,2.68,8.7,23.5,48,53,46,79.2,85.9,High
+Tier 3,North America,Automotive,19.6,3.97,37.5,11.1,66,69,15,88.3,77.5,High
+Tier 2,Africa,Electronics,17.1,4.67,36.6,7.2,55,89,85,87.6,74.3,High
+Tier 2,Africa,Food,32.2,5.46,28.7,22.2,52,48,46,73.5,100.0,High
+Tier 2,North America,Electronics,41.7,4.83,9.6,30.0,27,65,88,78.6,43.3,Medium
+Tier 1,North America,Electronics,24.0,5.73,41.9,17.8,97,86,30,90.5,77.3,High
+Tier 1,Asia,Textiles,25.8,1.52,20.9,5.8,27,43,15,77.7,65.4,High
+Tier 2,Europe,Automotive,38.7,2.69,45.7,34.7,14,21,87,93.8,39.1,Low
+Tier 1,Africa,Pharmaceuticals,9.9,9.61,27.2,21.9,9,83,62,92.2,65.3,High
+Tier 2,Asia,Automotive,47.7,5.7,30.1,19.4,6,0,20,82.5,48.1,Medium
+Tier 1,Europe,Electronics,52.4,10.7,18.5,8.7,35,27,70,76.6,43.5,Medium
+Tier 1,Middle East,Electronics,3.0,0.43,40.9,18.1,82,13,42,87.3,71.6,High
+Tier 1,Europe,Electronics,27.0,2.13,31.3,23.5,15,64,5,82.9,58.8,Medium
+Tier 3,Africa,Pharmaceuticals,20.8,1.61,41.3,22.0,0,27,27,92.0,100.0,High
+Tier 1,Middle East,Pharmaceuticals,25.4,5.87,26.1,12.6,53,34,76,81.7,53.4,Medium
+Tier 2,Asia,Electronics,23.8,2.91,23.4,17.5,56,65,13,89.3,87.3,High
+Tier 3,Europe,Automotive,36.1,3.04,31.1,13.1,56,29,34,78.2,73.9,High
+Tier 1,Middle East,Automotive,26.9,3.09,41.3,31.3,0,36,26,90.2,60.4,Medium
+Tier 2,Africa,Pharmaceuticals,18.9,4.11,36.2,25.2,20,50,74,92.5,79.4,High
+Tier 1,Africa,Textiles,26.3,1.3,25.7,13.8,35,11,86,76.7,36.6,Low
+Tier 1,Africa,Food,33.1,1.59,1.7,8.7,74,94,79,86.5,80.6,High
+Tier 2,Asia,Textiles,16.2,3.27,33.7,20.2,65,99,72,79.3,68.4,High
+Tier 3,Middle East,Electronics,11.5,4.12,6.7,14.1,82,72,9,77.9,96.5,High
+Tier 1,Asia,Automotive,47.9,1.9,24.4,14.7,55,10,92,77.6,37.3,Low
+Tier 2,Asia,Food,21.6,8.9,22.6,8.9,40,47,17,100.0,55.2,Medium
+Tier 1,Middle East,Automotive,26.6,2.43,7.0,9.9,56,35,41,92.9,47.2,Medium
+Tier 2,North America,Textiles,24.0,0.43,28.5,19.3,38,16,83,98.8,42.8,Medium
+Tier 2,Middle East,Pharmaceuticals,33.5,4.68,49.9,15.9,15,88,25,88.8,78.5,High
+Tier 2,Africa,Automotive,45.7,5.3,20.2,38.0,58,41,22,82.3,85.4,High
+Tier 2,Asia,Textiles,33.8,4.58,33.2,22.8,29,65,3,90.7,80.0,High
+Tier 1,North America,Pharmaceuticals,12.8,2.49,52.3,8.8,26,69,36,86.8,55.2,Medium
+Tier 2,Africa,Textiles,14.2,2.89,34.4,5.7,71,32,50,94.0,69.6,High
+Tier 2,North America,Pharmaceuticals,24.0,1.83,16.3,21.2,6,35,47,96.7,73.0,High
+Tier 2,North America,Electronics,25.3,7.14,26.8,14.8,2,98,4,90.6,77.6,High
+Tier 1,North America,Food,10.8,2.15,29.8,28.7,35,83,21,100.0,83.1,High
+Tier 1,Africa,Electronics,36.2,3.35,41.2,20.3,60,50,1,85.6,78.8,High
+Tier 1,Asia,Food,17.1,4.13,38.6,2.1,84,53,23,100.0,65.6,High
+Tier 1,Africa,Pharmaceuticals,42.9,2.85,0.0,9.8,52,0,61,81.2,45.0,Medium
+Tier 1,Africa,Food,46.2,2.7,13.7,12.6,26,20,1,96.7,62.5,Medium
+Tier 1,Africa,Textiles,25.5,5.21,23.2,21.5,34,0,17,90.5,56.6,Medium
+Tier 2,North America,Pharmaceuticals,32.4,1.1,11.8,9.6,38,81,55,83.7,87.9,High
+Tier 1,North America,Textiles,15.7,1.78,0.0,19.2,33,95,56,82.5,51.4,Medium
+Tier 3,Europe,Electronics,34.2,3.13,15.3,7.3,67,16,90,79.4,53.4,Medium
+Tier 2,Europe,Electronics,23.0,0.51,24.0,18.0,80,28,58,82.6,47.0,Medium
+Tier 2,Africa,Textiles,17.1,3.23,17.7,21.0,71,35,93,89.1,73.4,High
+Tier 2,North America,Pharmaceuticals,25.1,3.22,12.0,29.7,38,82,73,78.6,54.8,Medium
+Tier 2,Middle East,Pharmaceuticals,23.3,5.49,24.5,20.0,29,41,56,96.1,72.4,High
+Tier 2,Asia,Electronics,24.7,6.38,28.1,11.5,8,4,39,87.0,29.7,Low
+Tier 3,Middle East,Automotive,37.5,1.77,18.4,29.9,80,59,12,85.2,98.3,High
+Tier 2,Middle East,Food,20.1,1.59,40.5,16.5,97,14,71,81.5,52.9,Medium
+Tier 2,Africa,Textiles,45.4,2.51,24.7,24.2,5,65,94,76.8,61.7,Medium
+Tier 2,Asia,Textiles,14.7,5.9,13.5,13.1,13,86,37,73.7,65.7,High
+Tier 2,North America,Pharmaceuticals,44.2,1.16,10.5,18.7,21,6,36,94.4,39.3,Low
+Tier 1,North America,Pharmaceuticals,17.8,3.12,21.4,11.6,80,100,10,79.7,72.0,High
+Tier 2,North America,Electronics,28.0,0.81,37.4,20.6,21,66,60,78.4,64.9,Medium
+Tier 2,Asia,Electronics,23.1,0.49,14.1,24.4,1,5,31,99.2,65.4,High
+Tier 3,North America,Pharmaceuticals,24.6,0.86,31.2,14.0,33,22,2,91.4,67.2,High
+Tier 2,Europe,Pharmaceuticals,36.0,3.31,25.1,13.6,36,16,1,85.3,51.8,Medium
+Tier 2,Middle East,Electronics,43.0,1.65,47.9,20.9,39,89,34,85.6,84.5,High
+Tier 3,Europe,Pharmaceuticals,39.9,1.5,28.7,11.4,52,73,47,90.8,69.8,High
+Tier 2,North America,Food,24.0,1.34,15.6,5.9,24,37,46,89.4,55.6,Medium
+Tier 1,Middle East,Textiles,29.8,3.79,32.8,20.8,3,53,75,75.1,57.4,Medium
+Tier 1,Asia,Textiles,20.2,3.65,33.2,17.1,10,35,53,93.8,28.7,Low
+Tier 1,Middle East,Automotive,18.1,3.2,19.2,17.0,74,41,79,92.4,70.8,High
+Tier 1,Middle East,Automotive,16.5,1.39,10.0,22.2,66,64,30,99.0,82.7,High
+Tier 1,Asia,Textiles,23.6,0.46,30.4,23.3,26,19,24,80.4,65.0,High
+Tier 2,Asia,Food,30.5,0.12,24.8,16.7,95,76,54,82.3,73.3,High
+Tier 2,Africa,Automotive,8.9,4.25,5.8,9.0,54,95,11,94.3,94.3,High
+Tier 1,Europe,Food,27.5,1.4,27.1,12.9,80,98,77,81.1,54.2,Medium
+Tier 2,Africa,Electronics,43.2,5.56,16.4,22.7,80,17,19,64.9,86.8,High
+Tier 1,North America,Pharmaceuticals,39.2,7.5,5.8,19.1,30,41,92,83.0,42.9,Medium
+Tier 3,Europe,Automotive,22.1,4.03,19.8,13.6,59,26,99,94.3,47.0,Medium
+Tier 1,Europe,Textiles,14.0,1.35,39.4,11.7,59,64,54,90.6,57.9,Medium
+Tier 2,Middle East,Electronics,32.6,4.6,38.5,22.9,46,32,32,88.6,74.0,High
+Tier 1,Asia,Textiles,4.8,1.77,35.4,16.2,64,39,34,96.7,52.6,Medium
+Tier 2,North America,Automotive,39.1,0.82,27.2,24.0,33,13,43,84.8,62.5,Medium
+Tier 1,Europe,Electronics,25.9,4.38,31.1,25.0,9,56,48,87.7,46.6,Medium
+Tier 2,Asia,Food,46.3,4.86,25.2,15.5,4,54,8,90.3,64.9,Medium
+Tier 1,Europe,Food,10.7,1.54,10.7,25.6,45,55,20,85.6,47.4,Medium
+Tier 3,North America,Electronics,37.2,2.21,13.1,19.1,92,34,79,90.0,70.1,High
+Tier 2,Middle East,Electronics,27.0,2.14,16.7,20.1,21,76,6,79.2,78.9,High
+Tier 2,Asia,Electronics,24.7,5.26,40.8,1.0,59,61,45,81.2,75.1,High
+Tier 3,Africa,Pharmaceuticals,14.3,1.43,36.9,10.2,16,17,88,99.7,45.9,Medium
+Tier 3,Africa,Electronics,34.0,5.46,11.0,10.7,63,37,9,75.6,97.4,High
+Tier 1,Middle East,Food,34.8,5.75,24.6,15.5,18,66,93,82.0,35.7,Low
+Tier 1,Africa,Electronics,45.9,2.85,19.2,18.9,44,11,48,98.4,64.3,Medium
+Tier 1,North America,Food,38.1,3.45,22.1,19.2,81,35,43,91.0,54.2,Medium
+Tier 1,Africa,Textiles,22.1,0.61,17.6,20.3,37,88,72,84.4,75.2,High
+Tier 2,Middle East,Food,18.0,2.11,40.9,12.5,94,44,78,86.0,67.4,High
+Tier 3,North America,Textiles,14.3,3.55,23.8,23.5,4,51,48,89.2,49.7,Medium
+Tier 3,Asia,Textiles,42.7,5.17,26.6,32.5,8,68,9,90.9,75.1,High
+Tier 2,North America,Electronics,20.2,6.03,26.7,15.2,17,32,97,80.6,40.9,Medium
+Tier 2,Africa,Automotive,42.8,0.57,11.7,12.7,24,83,1,76.3,95.0,High
+Tier 3,Africa,Food,33.3,1.83,25.3,12.5,42,1,88,90.8,65.0,High
+Tier 3,North America,Automotive,31.3,0.85,36.7,18.7,92,47,44,75.1,69.1,High
+Tier 1,Europe,Food,24.9,0.68,41.7,13.8,24,60,52,82.3,66.2,High
+Tier 2,Middle East,Food,34.6,2.36,10.2,4.2,36,24,77,84.7,59.0,Medium
+Tier 3,Asia,Textiles,27.8,1.65,5.8,6.3,4,79,95,87.2,51.6,Medium
+Tier 1,Asia,Automotive,24.3,2.87,24.7,26.2,72,8,16,78.4,65.1,High
+Tier 1,North America,Automotive,35.0,2.18,37.3,28.3,55,65,82,87.7,54.2,Medium
+Tier 3,Africa,Electronics,26.6,3.86,28.3,30.8,4,63,67,90.7,75.6,High
+Tier 3,Europe,Automotive,20.0,4.7,32.2,19.8,46,79,37,83.6,75.3,High
+Tier 3,North America,Automotive,34.0,2.24,7.7,10.1,22,20,43,97.1,60.9,Medium
+Tier 2,Europe,Pharmaceuticals,27.4,1.4,17.1,14.5,42,15,78,90.1,59.2,Medium
+Tier 1,North America,Pharmaceuticals,32.9,2.55,0.0,6.1,28,58,15,78.6,36.7,Low
+Tier 1,Asia,Textiles,23.5,0.62,22.3,5.8,79,98,51,100.0,78.7,High
+Tier 2,North America,Food,15.9,1.19,0.0,20.0,5,79,73,87.3,51.4,Medium
+Tier 2,North America,Food,45.4,2.09,40.0,22.3,60,21,54,83.6,57.4,Medium
+Tier 2,Europe,Electronics,43.5,0.47,42.7,33.7,80,41,45,80.2,82.6,High
+Tier 2,Europe,Pharmaceuticals,36.8,0.69,25.7,17.3,0,26,53,89.8,19.9,Low
+Tier 1,Middle East,Food,24.1,2.57,5.8,7.1,91,78,52,84.7,84.9,High
+Tier 2,Asia,Automotive,25.0,3.99,28.5,17.0,76,51,81,84.3,74.6,High
+Tier 1,Asia,Pharmaceuticals,41.8,3.68,46.3,15.7,28,44,83,81.5,39.2,Low
+Tier 1,Asia,Food,24.5,0.82,29.7,14.1,48,0,92,85.3,22.6,Low
+Tier 1,Africa,Food,21.7,1.37,38.2,20.7,68,64,8,96.8,97.8,High
+Tier 1,Europe,Textiles,46.7,4.36,18.2,8.3,52,44,32,72.2,42.0,Medium
+Tier 3,Asia,Pharmaceuticals,27.5,2.47,13.5,19.0,76,4,88,86.9,62.5,Medium
+Tier 1,Africa,Automotive,45.7,6.16,23.1,23.2,89,19,65,81.1,80.0,High
+Tier 1,Asia,Automotive,14.0,10.02,0.9,29.4,36,73,38,86.7,68.2,High
+Tier 2,Europe,Food,33.2,2.51,51.2,20.5,11,75,63,92.4,60.7,Medium
+Tier 2,Asia,Pharmaceuticals,48.7,1.58,25.7,26.3,43,49,47,71.1,65.5,High
+Tier 1,Middle East,Pharmaceuticals,28.3,2.68,34.4,14.4,60,76,89,90.8,68.4,High
+Tier 1,Middle East,Electronics,25.4,0.65,18.5,15.6,78,74,56,79.9,69.3,High
+Tier 1,Middle East,Pharmaceuticals,16.3,4.62,5.5,28.8,28,62,45,85.8,62.1,Medium
+Tier 2,Europe,Automotive,38.8,1.14,41.1,7.0,93,21,63,75.2,60.1,Medium
+Tier 1,Europe,Pharmaceuticals,20.3,1.28,10.5,14.8,3,42,20,87.4,33.1,Low
+Tier 1,Africa,Textiles,27.1,3.01,28.2,27.0,58,82,78,83.0,80.8,High
+Tier 1,Africa,Food,15.7,1.68,29.3,16.3,44,31,21,100.0,44.0,Medium
+Tier 2,Asia,Pharmaceuticals,43.6,1.76,24.9,15.7,70,66,3,84.7,84.3,High
+Tier 1,Middle East,Textiles,39.5,1.5,14.6,15.9,28,83,6,87.3,81.4,High
+Tier 3,Africa,Textiles,27.7,0.47,22.2,18.9,94,53,7,80.3,96.5,High
+Tier 1,North America,Pharmaceuticals,16.5,2.37,12.6,26.7,0,51,11,95.5,38.3,Low
+Tier 2,Middle East,Food,43.4,0.57,33.7,25.4,82,18,6,95.1,77.2,High
+Tier 1,Asia,Automotive,24.3,5.72,30.9,18.1,49,50,31,92.7,65.2,High
+Tier 1,Asia,Textiles,16.9,7.12,23.7,26.7,52,4,97,78.9,43.7,Medium
+Tier 1,Asia,Automotive,10.4,2.07,17.2,20.7,31,11,11,88.9,40.9,Medium
+Tier 3,Asia,Automotive,21.5,4.45,49.3,24.9,39,54,68,88.7,68.8,High
+Tier 3,Africa,Electronics,13.5,1.25,8.4,9.8,43,22,88,87.6,68.6,High
+Tier 1,Middle East,Textiles,21.8,2.38,5.5,31.9,31,35,81,100.0,54.4,Medium
+Tier 1,Middle East,Automotive,35.4,2.82,23.0,19.8,1,36,37,81.4,48.0,Medium
+Tier 3,Europe,Textiles,24.2,1.07,20.9,1.0,40,47,6,88.4,71.6,High
+Tier 2,Africa,Electronics,31.6,0.23,37.2,31.3,40,70,37,82.8,93.4,High
+Tier 1,Asia,Pharmaceuticals,20.8,3.45,31.8,18.0,72,45,61,90.2,61.6,Medium
+Tier 1,Africa,Pharmaceuticals,28.7,2.51,24.4,14.8,47,85,76,96.5,73.1,High
+Tier 2,Asia,Pharmaceuticals,47.2,3.15,30.0,13.2,55,48,15,82.2,86.6,High
+Tier 2,Asia,Electronics,24.5,3.53,29.8,21.5,47,100,31,86.0,80.7,High
+Tier 2,Asia,Electronics,31.8,2.1,49.2,10.9,42,100,61,78.6,63.7,Medium
+Tier 3,Middle East,Automotive,12.3,9.7,27.0,13.4,72,43,72,96.7,69.1,High
+Tier 2,Europe,Pharmaceuticals,43.2,0.74,15.8,13.6,68,77,32,82.6,75.7,High
+Tier 1,North America,Food,23.2,4.79,26.4,15.7,100,45,83,86.0,40.6,Medium
+Tier 2,North America,Pharmaceuticals,38.5,2.85,0.0,13.9,50,88,81,67.6,61.3,Medium
+Tier 1,Middle East,Automotive,26.8,2.57,23.6,24.8,2,77,37,86.4,70.4,High
+Tier 1,Europe,Automotive,34.1,3.9,37.1,20.2,59,34,54,81.9,63.3,Medium
+Tier 1,Asia,Food,34.7,2.12,31.2,21.1,39,32,48,72.5,40.2,Medium
+Tier 1,Europe,Pharmaceuticals,23.5,5.41,27.6,22.9,9,88,67,93.9,51.6,Medium
+Tier 2,Europe,Textiles,38.9,8.64,31.8,17.3,86,54,33,77.5,74.5,High
+Tier 1,Middle East,Pharmaceuticals,20.4,2.71,37.2,9.8,63,70,33,100.0,72.0,High
+Tier 1,Middle East,Pharmaceuticals,35.8,1.77,41.1,32.4,63,68,43,95.1,76.8,High
+Tier 2,Asia,Electronics,24.1,1.02,29.4,25.4,64,16,22,83.8,65.6,High
+Tier 2,Middle East,Electronics,31.5,4.0,20.2,30.9,99,23,59,95.0,88.6,High
+Tier 2,Asia,Textiles,23.4,1.14,0.0,26.3,69,90,96,100.0,77.5,High
+Tier 3,Middle East,Automotive,28.5,1.41,35.7,14.3,72,28,35,83.5,100.0,High
+Tier 2,Europe,Pharmaceuticals,17.3,2.71,30.2,1.0,75,87,87,82.7,63.1,Medium
+Tier 1,Europe,Pharmaceuticals,30.5,3.17,25.8,8.2,73,35,47,70.9,52.5,Medium
+Tier 2,North America,Electronics,28.4,1.33,15.7,23.1,71,85,17,90.1,69.0,High
+Tier 2,Europe,Pharmaceuticals,22.6,7.01,35.6,17.2,7,58,50,79.7,50.7,Medium
+Tier 1,Middle East,Automotive,27.4,2.79,20.9,14.6,40,10,50,89.9,59.5,Medium
+Tier 1,Africa,Electronics,29.3,3.05,23.6,1.0,27,27,3,82.4,74.1,High
+Tier 1,Africa,Pharmaceuticals,21.8,2.03,23.3,17.9,89,96,48,83.5,94.6,High
+Tier 2,North America,Pharmaceuticals,26.7,1.06,29.4,9.3,58,21,17,84.1,52.3,Medium
+Tier 1,North America,Electronics,17.9,2.97,10.2,12.2,52,22,80,80.6,33.0,Low
+Tier 1,North America,Pharmaceuticals,51.5,3.83,30.8,24.8,52,15,55,75.9,65.2,High
+Tier 3,Middle East,Food,38.6,7.13,15.3,9.8,68,61,31,76.8,84.2,High
+Tier 3,North America,Automotive,30.7,0.83,15.8,10.5,77,81,1,86.9,99.8,High
+Tier 1,North America,Textiles,39.7,1.82,34.6,19.5,20,94,58,84.8,58.8,Medium
+Tier 3,North America,Food,8.2,4.0,12.1,25.0,100,89,71,84.4,76.0,High
+Tier 1,Europe,Food,3.0,4.59,34.6,14.8,76,89,43,100.0,54.6,Medium
+Tier 3,North America,Electronics,24.0,2.93,25.2,29.7,20,91,91,86.8,58.0,Medium
+Tier 3,Middle East,Food,14.2,3.83,4.2,7.8,61,57,20,100.0,89.1,High
+Tier 1,North America,Automotive,25.6,2.21,40.4,6.4,43,82,76,89.5,40.9,Medium
+Tier 2,Africa,Food,30.1,5.63,27.7,5.7,38,64,50,85.5,89.5,High
+Tier 3,Africa,Textiles,37.2,3.51,28.7,4.8,87,13,32,80.6,83.9,High
+Tier 3,North America,Automotive,16.6,2.94,36.1,20.7,28,2,29,94.3,60.4,Medium
+Tier 3,Africa,Automotive,32.0,3.51,42.0,10.2,84,9,45,85.7,87.3,High
+Tier 2,Asia,Electronics,28.1,4.31,26.4,6.7,64,34,9,92.2,82.3,High
+Tier 1,Africa,Food,31.5,0.8,31.4,21.0,82,50,66,98.1,67.3,High
+Tier 3,Europe,Food,22.8,2.97,28.5,24.6,75,64,41,83.2,81.4,High
+Tier 2,North America,Pharmaceuticals,41.8,4.84,19.9,26.4,62,52,69,86.4,47.9,Medium
+Tier 2,Europe,Electronics,27.0,0.86,5.0,25.0,19,36,52,92.1,51.9,Medium
+Tier 1,North America,Automotive,45.7,6.14,26.6,10.7,100,74,98,83.6,68.1,High
+Tier 2,Europe,Pharmaceuticals,20.1,3.11,40.5,20.2,64,86,9,85.9,82.2,High
+Tier 1,Middle East,Textiles,35.4,1.73,31.0,22.0,36,22,50,82.4,79.0,High
+Tier 2,Asia,Electronics,27.4,2.51,11.2,14.2,25,26,54,83.1,56.7,Medium
+Tier 1,Africa,Automotive,24.7,2.61,37.2,19.3,11,94,25,83.7,72.7,High
+Tier 2,Africa,Food,34.3,0.88,20.3,8.0,31,98,68,80.1,83.3,High
+Tier 3,North America,Automotive,25.0,0.72,0.0,13.0,13,31,37,87.9,42.4,Medium
+Tier 2,North America,Textiles,3.0,2.01,36.2,21.0,89,51,77,89.0,53.0,Medium
+Tier 2,Middle East,Textiles,3.0,0.72,12.7,30.1,44,58,93,97.9,52.8,Medium
+Tier 1,Asia,Automotive,40.7,2.26,45.4,27.2,63,64,86,84.0,58.3,Medium
+Tier 3,Middle East,Food,40.3,2.79,37.8,23.3,81,87,64,84.6,94.1,High
+Tier 2,Europe,Food,46.9,1.61,21.3,18.6,97,10,72,80.2,69.2,High
+Tier 1,Middle East,Food,27.8,2.72,29.5,17.4,45,52,87,87.5,56.5,Medium
+Tier 1,Europe,Electronics,15.1,4.83,53.1,6.4,5,21,99,87.9,16.1,Low
+Tier 1,Middle East,Electronics,23.8,2.74,36.0,11.3,61,76,73,93.6,80.3,High
+Tier 2,Middle East,Automotive,28.1,3.55,26.9,11.6,95,60,92,83.4,48.3,Medium
+Tier 3,Europe,Electronics,17.9,7.29,58.7,22.6,36,75,97,90.3,63.2,Medium
+Tier 2,Middle East,Automotive,44.5,6.31,25.4,25.6,10,91,18,71.6,88.1,High
+Tier 1,North America,Food,50.4,4.37,31.0,23.9,72,79,51,84.9,65.3,High
+Tier 3,Europe,Pharmaceuticals,32.8,2.26,12.8,27.5,62,86,36,81.9,89.6,High
+Tier 1,North America,Automotive,27.9,7.44,3.9,18.6,15,81,95,78.5,46.1,Medium
+Tier 3,Africa,Electronics,15.1,2.3,20.5,10.1,0,63,75,82.8,75.4,High
+Tier 1,Asia,Automotive,43.5,2.16,24.5,17.6,52,39,89,74.3,44.0,Medium
+Tier 2,Africa,Pharmaceuticals,28.8,0.23,28.0,12.2,15,33,35,84.5,54.3,Medium
+Tier 3,Africa,Food,25.1,3.54,7.0,23.3,18,36,85,97.9,66.7,High
+Tier 1,North America,Automotive,32.8,1.18,31.9,15.1,31,61,9,81.8,49.5,Medium
+Tier 2,Middle East,Automotive,22.1,6.71,14.0,17.2,47,81,94,71.3,66.8,High
+Tier 3,Europe,Pharmaceuticals,29.5,2.68,31.3,23.5,82,37,23,89.1,88.7,High
+Tier 1,Asia,Electronics,13.6,0.79,35.2,12.1,43,58,53,84.0,68.7,High
+Tier 1,North America,Automotive,38.9,1.99,19.3,25.7,84,41,72,89.9,63.7,Medium
+Tier 2,Africa,Electronics,27.0,6.53,12.4,7.2,61,61,75,82.6,83.9,High
+Tier 1,Europe,Pharmaceuticals,39.6,4.77,42.5,20.5,39,82,22,80.8,67.4,High
+Tier 1,Middle East,Pharmaceuticals,26.0,10.38,34.5,17.3,51,41,56,92.4,71.7,High
+Tier 2,Middle East,Pharmaceuticals,26.6,11.48,25.8,24.6,14,40,54,87.7,68.2,High
+Tier 2,Middle East,Food,15.9,1.52,41.6,7.0,98,20,78,82.1,84.9,High
+Tier 1,Europe,Automotive,35.6,3.82,25.0,5.8,30,50,33,76.6,44.4,Medium
+Tier 1,Europe,Textiles,19.2,0.98,16.6,24.0,90,46,77,77.7,63.6,Medium
+Tier 3,North America,Textiles,23.1,0.21,12.0,14.9,65,16,62,100.0,44.3,Medium
+Tier 2,Africa,Electronics,28.0,2.79,22.7,17.3,29,97,76,80.9,85.0,High
+Tier 3,Africa,Textiles,29.2,1.67,33.3,12.7,49,86,88,95.3,66.7,High
+Tier 1,North America,Electronics,10.9,1.06,40.7,25.3,12,29,43,88.7,29.8,Low
+Tier 3,Africa,Automotive,25.7,1.58,24.3,20.4,62,95,44,80.5,88.3,High
+Tier 2,North America,Pharmaceuticals,36.0,1.5,38.6,19.9,6,27,80,85.4,41.6,Medium
+Tier 1,Europe,Electronics,24.2,2.84,21.4,8.6,64,42,79,85.7,49.9,Medium
+Tier 3,Asia,Automotive,25.8,4.16,14.6,22.0,19,13,88,92.5,71.3,High
+Tier 2,Middle East,Electronics,29.6,3.27,8.3,10.1,12,61,56,91.9,63.0,Medium
+Tier 1,Middle East,Pharmaceuticals,26.7,4.34,17.9,12.7,22,48,64,82.4,63.5,Medium
+Tier 1,Africa,Textiles,17.7,3.52,8.8,7.1,9,27,6,79.4,64.9,Medium
+Tier 2,Middle East,Textiles,27.6,1.53,48.1,16.7,89,29,46,79.2,83.4,High
+Tier 1,Asia,Automotive,37.9,1.31,29.3,26.5,94,94,25,68.8,87.1,High
+Tier 1,North America,Pharmaceuticals,17.5,1.39,22.9,19.8,93,69,86,88.6,66.6,High
+Tier 1,Middle East,Pharmaceuticals,24.3,0.99,44.7,14.5,72,15,13,88.7,58.3,Medium
+Tier 1,North America,Pharmaceuticals,14.2,0.8,8.4,18.9,23,13,78,83.7,9.8,Low
+Tier 1,North America,Food,37.4,1.03,22.4,18.8,76,7,84,76.2,46.0,Medium
+Tier 2,Africa,Textiles,27.1,1.0,48.0,18.5,76,24,47,87.8,59.7,Medium
+Tier 1,Middle East,Pharmaceuticals,19.5,5.65,22.3,19.4,23,74,67,83.6,75.1,High
+Tier 1,Middle East,Electronics,28.9,2.77,53.4,9.7,84,6,58,85.2,54.2,Medium
+Tier 2,North America,Textiles,16.0,3.05,33.4,18.9,100,25,69,87.6,49.2,Medium
+Tier 1,Europe,Textiles,17.7,1.11,39.7,4.0,38,4,69,92.3,56.3,Medium
+Tier 2,North America,Automotive,13.4,1.08,40.0,22.6,59,65,26,87.8,68.3,High
+Tier 1,Africa,Pharmaceuticals,17.3,0.57,24.0,9.2,88,82,69,87.5,75.9,High
+Tier 1,Middle East,Textiles,41.6,2.09,18.1,27.4,26,53,91,70.2,65.5,High
+Tier 1,Middle East,Pharmaceuticals,20.7,2.26,22.6,1.0,99,91,32,88.8,91.2,High
+Tier 2,Asia,Pharmaceuticals,32.7,5.39,12.2,31.4,30,69,31,85.0,81.9,High
+Tier 1,Africa,Textiles,19.6,0.93,23.2,4.9,97,77,30,88.8,73.2,High
+Tier 3,Europe,Textiles,35.6,1.98,23.9,8.4,23,31,92,98.5,51.2,Medium
+Tier 1,Africa,Pharmaceuticals,17.7,1.47,44.3,20.4,74,87,89,91.5,71.4,High
+Tier 2,North America,Electronics,28.4,3.38,31.1,22.9,53,63,35,85.4,58.3,Medium
+Tier 2,Africa,Pharmaceuticals,28.5,5.15,52.4,15.7,37,8,94,89.2,55.4,Medium
+Tier 1,Africa,Food,51.3,6.34,0.0,25.1,44,8,77,93.6,39.0,Low
+Tier 2,Middle East,Automotive,34.3,1.84,9.4,11.6,22,90,41,87.3,84.9,High
+Tier 1,Africa,Pharmaceuticals,22.1,0.88,19.7,14.8,67,27,83,73.9,59.5,Medium
+Tier 1,Middle East,Food,34.9,2.89,41.9,15.6,100,47,92,88.0,61.8,Medium
+Tier 1,Africa,Electronics,49.4,3.94,22.7,13.7,59,76,87,74.2,71.2,High
+Tier 2,Asia,Pharmaceuticals,11.7,9.54,6.4,2.5,27,77,48,75.0,63.2,Medium
+Tier 3,Asia,Food,19.6,1.91,21.1,17.8,67,2,22,100.0,76.8,High
+Tier 1,North America,Automotive,25.6,7.27,9.6,17.1,44,62,17,95.9,48.7,Medium
+Tier 2,Africa,Pharmaceuticals,23.8,1.5,7.3,26.6,93,92,83,82.3,87.1,High
+Tier 2,Middle East,Food,24.7,2.93,48.0,7.7,26,35,74,81.5,56.1,Medium
+Tier 1,North America,Electronics,15.0,4.64,19.8,12.9,52,54,71,90.8,37.0,Low
+Tier 2,North America,Food,42.0,2.08,26.1,27.6,50,26,5,77.1,67.9,High
+Tier 2,Middle East,Automotive,13.8,0.35,22.9,20.3,89,72,97,91.0,68.2,High
+Tier 3,Africa,Automotive,26.0,0.99,21.0,22.4,11,11,12,83.3,64.0,Medium
+Tier 3,Africa,Food,38.5,0.41,13.9,21.6,62,52,59,82.2,92.1,High
+Tier 1,Asia,Electronics,27.7,0.93,20.3,21.7,81,41,95,78.0,67.7,High
+Tier 1,North America,Electronics,18.2,0.59,28.0,32.6,36,64,25,96.4,58.1,Medium
+Tier 2,Europe,Pharmaceuticals,14.5,3.69,41.0,18.7,51,49,52,98.7,56.8,Medium
+Tier 1,Middle East,Textiles,25.7,4.14,35.4,9.9,29,99,85,86.2,63.0,Medium
+Tier 1,North America,Electronics,20.4,0.72,9.4,23.1,42,99,27,89.7,61.1,Medium
+Tier 3,Africa,Food,30.1,3.45,35.9,13.5,95,28,11,90.4,100.0,High
+Tier 1,North America,Electronics,14.0,1.02,29.7,17.1,36,3,49,91.6,37.0,Low
+Tier 2,Middle East,Pharmaceuticals,36.1,1.24,16.5,21.0,20,49,80,97.4,39.6,Low
+Tier 3,Asia,Pharmaceuticals,29.2,4.72,26.2,11.4,58,59,58,76.5,85.2,High
+Tier 1,Africa,Pharmaceuticals,29.9,6.7,30.9,13.9,47,75,45,90.6,83.5,High
+Tier 2,Asia,Electronics,42.4,1.3,24.6,21.8,78,53,64,82.7,74.4,High
+Tier 3,Europe,Food,23.6,2.52,29.8,13.6,3,59,6,80.4,45.2,Medium
+Tier 2,Africa,Automotive,20.7,0.73,13.6,25.8,91,2,35,100.0,75.4,High
+Tier 1,Africa,Food,22.5,3.87,47.9,10.1,70,77,88,100.0,76.0,High
+Tier 1,North America,Food,26.1,1.28,0.8,10.1,84,33,39,86.7,58.0,Medium
+Tier 3,North America,Pharmaceuticals,27.1,2.11,30.9,33.2,41,38,97,90.6,57.0,Medium
+Tier 1,Asia,Automotive,19.7,4.29,28.4,5.8,44,42,55,85.3,58.1,Medium
+Tier 2,Africa,Food,7.8,0.95,31.7,17.8,33,7,94,91.2,53.7,Medium
+Tier 1,Asia,Textiles,22.4,2.72,15.5,32.8,84,49,63,80.6,75.5,High
+Tier 1,Asia,Textiles,31.6,4.7,38.0,17.8,7,38,42,76.1,50.6,Medium
+Tier 3,North America,Textiles,29.4,1.08,22.7,28.8,53,23,93,100.0,52.9,Medium
+Tier 2,Asia,Automotive,40.0,2.23,9.8,23.2,26,24,27,83.5,67.6,High
+Tier 3,Asia,Pharmaceuticals,47.6,0.61,10.9,17.9,64,3,40,82.8,63.2,Medium
+Tier 1,Middle East,Automotive,35.6,1.81,25.5,17.0,97,89,73,79.5,70.7,High
+Tier 2,Middle East,Textiles,41.8,2.39,4.8,1.0,68,29,88,84.6,61.0,Medium
+Tier 3,Europe,Textiles,35.7,2.12,45.6,15.4,4,88,20,74.5,81.3,High
+Tier 1,Middle East,Textiles,45.1,2.64,36.6,19.9,40,84,100,76.8,72.7,High
+Tier 1,Middle East,Electronics,46.5,3.75,45.9,19.9,3,46,44,72.9,68.7,High
+Tier 3,Europe,Automotive,37.5,1.95,44.7,37.7,49,81,34,93.7,81.5,High
+Tier 1,Middle East,Food,35.1,3.99,19.8,20.2,17,21,13,72.8,61.7,Medium
+Tier 2,North America,Food,25.9,2.76,13.6,23.0,69,18,3,79.3,61.4,Medium
+Tier 3,Africa,Automotive,27.6,3.34,0.0,27.3,53,90,56,72.4,100.0,High
+Tier 1,Asia,Electronics,24.6,1.14,19.1,22.3,31,65,61,82.4,40.6,Medium
+Tier 1,Europe,Electronics,34.2,3.8,45.2,17.3,86,69,10,81.5,74.6,High
+Tier 1,Europe,Food,20.8,4.35,14.1,17.4,75,93,91,95.1,84.2,High
+Tier 1,Europe,Pharmaceuticals,26.1,1.44,21.5,15.2,63,1,55,86.5,29.5,Low
+Tier 1,Africa,Pharmaceuticals,4.4,0.3,17.3,21.6,35,17,6,91.8,67.6,High
+Tier 2,Middle East,Textiles,45.2,1.47,28.5,16.6,27,97,85,84.8,75.8,High
+Tier 1,North America,Electronics,25.8,1.99,39.4,23.0,59,12,20,84.8,56.4,Medium
+Tier 2,North America,Food,32.6,2.78,5.5,9.9,79,45,68,100.0,47.0,Medium
+Tier 1,Africa,Automotive,42.6,1.51,7.8,19.2,84,2,68,79.3,68.4,High
+Tier 1,North America,Textiles,31.0,5.98,41.8,30.4,78,32,82,87.5,45.1,Medium
+Tier 1,Europe,Textiles,42.4,6.88,32.8,16.2,2,17,81,86.8,18.3,Low
+Tier 2,Asia,Pharmaceuticals,15.6,4.04,20.9,32.7,99,25,99,85.5,69.5,High
+Tier 2,Europe,Automotive,52.0,4.26,44.5,19.3,24,82,9,80.7,79.6,High
+Tier 1,Middle East,Automotive,38.9,2.55,7.6,17.5,1,27,37,80.5,45.9,Medium
+Tier 3,North America,Electronics,30.1,1.89,35.2,18.9,56,82,37,88.6,72.7,High
+Tier 2,North America,Textiles,42.3,1.77,23.2,15.5,45,90,38,84.1,64.4,Medium
+Tier 1,North America,Electronics,16.3,2.2,31.3,2.2,10,54,24,89.5,30.3,Low
+Tier 3,Africa,Pharmaceuticals,25.1,1.45,0.0,25.0,21,54,24,80.2,94.1,High
+Tier 1,Africa,Pharmaceuticals,42.4,4.31,20.9,35.5,20,33,97,95.2,60.7,Medium
+Tier 1,Asia,Food,9.3,3.11,32.8,21.8,44,67,90,96.1,46.7,Medium
+Tier 2,Asia,Textiles,33.6,0.9,23.2,22.3,75,81,69,75.1,74.6,High
+Tier 1,Europe,Pharmaceuticals,33.3,0.95,39.1,16.5,68,87,56,83.3,65.7,High
+Tier 1,Africa,Food,47.7,3.53,38.7,27.3,2,19,48,70.1,61.5,Medium
+Tier 2,North America,Pharmaceuticals,12.2,1.27,12.5,17.7,17,69,69,97.3,37.5,Low
+Tier 1,Africa,Pharmaceuticals,44.1,0.73,33.9,20.1,61,14,87,83.2,62.0,Medium
+Tier 3,Middle East,Electronics,22.4,2.43,12.1,5.5,81,49,43,88.7,74.0,High
+Tier 3,North America,Automotive,23.5,1.49,24.6,13.8,3,9,54,82.9,52.4,Medium
+Tier 2,Europe,Pharmaceuticals,15.8,4.74,31.9,20.9,33,55,92,87.2,40.7,Medium
+Tier 2,Europe,Electronics,17.1,0.88,14.0,25.3,11,85,92,96.3,39.8,Low
+Tier 2,Asia,Automotive,32.0,1.94,33.4,25.5,49,82,23,93.6,76.3,High
+Tier 3,North America,Pharmaceuticals,16.9,1.45,17.9,5.4,39,72,24,96.5,68.9,High
+Tier 1,Europe,Pharmaceuticals,35.4,1.07,17.0,6.2,17,58,21,74.7,55.2,Medium
+Tier 1,Europe,Textiles,21.4,1.51,32.5,22.7,97,63,3,88.0,67.6,High
+Tier 2,Asia,Textiles,15.9,1.09,14.0,12.0,77,10,70,92.8,54.4,Medium
+Tier 2,Middle East,Food,22.7,1.33,13.4,25.2,55,73,43,83.9,84.6,High
+Tier 1,Africa,Electronics,31.4,7.65,36.5,5.0,77,68,4,72.2,99.5,High
+Tier 2,North America,Pharmaceuticals,25.2,0.84,25.3,17.2,31,14,21,79.6,54.6,Medium
+Tier 1,North America,Food,28.3,2.61,6.6,17.7,94,63,54,97.4,55.2,Medium
+Tier 3,Africa,Pharmaceuticals,35.0,3.93,34.3,21.8,41,38,84,76.1,64.4,Medium
+Tier 1,North America,Pharmaceuticals,38.8,3.8,19.1,9.8,38,51,67,83.8,31.6,Low
+Tier 1,Middle East,Pharmaceuticals,24.9,0.68,7.2,2.3,57,82,54,87.6,72.3,High
+Tier 1,North America,Pharmaceuticals,17.6,2.48,0.0,19.4,58,32,19,88.9,61.8,Medium
+Tier 1,North America,Pharmaceuticals,28.8,0.74,34.8,22.2,62,92,29,85.4,60.7,Medium
+Tier 1,North America,Electronics,32.7,9.92,13.7,26.1,84,42,79,87.9,56.0,Medium
+Tier 1,Middle East,Pharmaceuticals,13.4,4.46,9.1,15.1,27,51,78,90.5,52.4,Medium
+Tier 1,Middle East,Automotive,19.1,2.05,31.7,24.2,71,2,87,85.3,58.9,Medium
+Tier 1,North America,Food,20.8,3.12,33.7,21.9,19,12,53,89.1,44.0,Medium
+Tier 1,Asia,Textiles,25.9,0.7,14.6,28.6,24,28,28,79.5,33.5,Low
+Tier 1,Africa,Pharmaceuticals,20.4,4.5,35.0,17.6,50,98,51,91.6,88.7,High
+Tier 1,Africa,Automotive,35.1,1.75,48.7,4.2,52,26,90,80.6,56.9,Medium
+Tier 1,Asia,Textiles,11.9,1.85,40.2,17.5,65,39,19,87.5,57.3,Medium
+Tier 1,Europe,Food,12.2,1.09,38.3,18.7,14,86,85,95.7,40.7,Medium
+Tier 1,Africa,Pharmaceuticals,24.7,8.9,27.8,22.1,82,32,100,82.2,64.7,Medium
+Tier 1,Europe,Electronics,26.2,3.26,18.7,5.7,56,82,82,84.7,48.9,Medium
+Tier 2,Africa,Electronics,13.5,4.78,23.3,15.5,59,12,66,98.2,55.1,Medium
+Tier 3,Middle East,Automotive,21.9,1.45,29.3,24.9,75,13,41,82.4,74.3,High
+Tier 3,Africa,Automotive,24.0,2.25,8.9,17.2,69,1,86,91.8,59.2,Medium
+Tier 2,Asia,Food,24.1,3.8,14.8,15.6,43,12,17,94.2,70.3,High
+Tier 2,North America,Pharmaceuticals,29.5,4.33,6.9,33.3,48,60,76,94.0,58.2,Medium
+Tier 1,North America,Textiles,21.4,1.83,26.8,9.4,23,9,41,100.0,54.1,Medium
+Tier 2,Africa,Pharmaceuticals,42.8,4.07,25.0,27.9,57,61,51,77.7,88.3,High
+Tier 2,Europe,Textiles,32.9,3.13,16.2,26.2,20,60,47,79.3,66.2,High
+Tier 3,Europe,Pharmaceuticals,19.9,1.39,33.8,16.2,64,23,1,95.5,62.8,Medium
+Tier 3,Asia,Automotive,28.9,7.49,11.5,17.7,42,3,99,91.1,47.4,Medium
+Tier 1,Middle East,Food,29.2,1.11,15.7,17.7,23,16,67,81.8,50.2,Medium
+Tier 2,Africa,Pharmaceuticals,40.1,1.06,33.4,19.5,48,14,61,87.7,60.4,Medium
+Tier 3,Asia,Automotive,22.0,3.89,35.1,13.2,94,53,11,100.0,81.2,High
+Tier 1,Europe,Pharmaceuticals,35.7,2.69,14.5,14.6,56,94,78,85.5,62.9,Medium
+Tier 3,Europe,Food,28.4,3.83,26.8,15.2,34,43,97,92.8,56.8,Medium
+Tier 1,Africa,Automotive,42.9,5.06,14.7,15.4,45,64,82,92.7,52.8,Medium
+Tier 3,North America,Food,40.9,2.15,21.6,15.5,61,30,25,100.0,69.3,High
+Tier 2,Europe,Textiles,30.0,3.4,25.7,1.0,15,9,19,87.8,51.6,Medium
+Tier 1,Europe,Pharmaceuticals,25.4,2.29,30.7,18.8,56,22,37,96.6,43.8,Medium
+Tier 2,North America,Automotive,33.1,1.07,27.8,13.8,3,48,3,80.7,52.0,Medium
+Tier 1,Europe,Pharmaceuticals,26.2,1.36,27.3,3.1,86,86,56,88.2,68.0,High
+Tier 2,Asia,Textiles,44.8,3.12,11.1,15.2,61,25,46,78.9,39.3,Low
+Tier 2,Africa,Electronics,28.8,1.9,28.7,15.0,11,99,51,73.9,81.4,High
+Tier 2,North America,Textiles,23.9,2.88,30.6,28.2,47,64,99,76.8,70.0,High
+Tier 3,Europe,Pharmaceuticals,23.4,4.43,32.3,13.7,89,35,66,90.5,44.8,Medium
+Tier 1,Middle East,Textiles,15.9,0.9,15.4,23.3,97,62,42,94.3,85.7,High
+Tier 1,Middle East,Food,33.6,2.28,35.0,29.1,13,70,79,78.3,66.0,High
+Tier 1,Asia,Food,19.8,6.31,8.2,13.0,27,69,37,98.5,43.0,Medium
+Tier 1,Asia,Textiles,39.0,0.85,18.8,17.6,14,87,76,76.9,59.2,Medium
+Tier 1,Asia,Electronics,15.1,0.54,20.7,31.8,37,66,94,93.3,58.8,Medium
+Tier 1,Middle East,Pharmaceuticals,29.3,2.14,8.9,19.8,87,2,91,83.9,44.0,Medium
+Tier 1,Middle East,Electronics,39.5,1.71,20.5,21.0,71,38,52,84.9,61.6,Medium
+Tier 1,Middle East,Automotive,6.5,4.45,26.7,14.7,25,91,47,98.5,67.3,High
+Tier 3,Middle East,Electronics,48.2,5.2,2.1,23.5,32,20,40,85.5,83.6,High
+Tier 1,North America,Food,23.7,4.94,19.3,17.7,61,50,54,92.1,47.3,Medium
+Tier 3,North America,Food,29.4,4.77,3.0,3.3,60,50,94,89.7,56.0,Medium
+Tier 1,Middle East,Food,33.7,1.74,48.5,15.2,46,56,88,76.9,53.8,Medium
+Tier 1,Europe,Electronics,35.3,2.17,26.5,8.5,42,87,61,93.1,55.5,Medium
+Tier 2,Africa,Automotive,30.7,4.31,25.5,18.9,94,54,29,78.0,100.0,High
+Tier 1,Africa,Food,38.0,4.59,26.8,10.7,50,0,38,82.6,61.3,Medium
+Tier 1,Africa,Textiles,33.2,1.65,31.3,21.8,78,24,25,83.5,72.4,High
+Tier 2,Africa,Textiles,45.6,3.27,35.7,18.4,96,63,19,84.2,96.1,High
+Tier 1,Europe,Electronics,33.2,4.05,5.2,8.0,33,79,1,81.5,58.6,Medium
+Tier 1,Asia,Pharmaceuticals,47.6,1.21,39.7,14.1,78,65,78,81.0,51.9,Medium
+Tier 2,North America,Electronics,37.0,2.8,38.9,23.0,82,73,74,95.7,76.2,High
+Tier 1,Middle East,Textiles,9.9,2.55,23.2,27.2,22,24,18,83.0,77.0,High
+Tier 3,Middle East,Electronics,54.1,3.95,22.6,10.8,22,9,69,79.1,46.8,Medium
+Tier 1,Europe,Textiles,22.3,4.0,0.0,9.2,16,95,17,80.2,68.2,High
+Tier 3,Europe,Electronics,43.0,1.7,9.1,33.6,62,56,28,87.9,88.2,High
+Tier 2,North America,Electronics,28.3,1.67,30.2,17.9,76,74,26,82.2,63.8,Medium
+Tier 3,Africa,Textiles,38.6,4.74,38.4,18.7,75,96,13,83.3,100.0,High
+Tier 3,Asia,Pharmaceuticals,21.1,4.07,32.7,12.1,39,18,73,79.0,52.2,Medium
+Tier 1,Europe,Pharmaceuticals,34.3,4.93,23.1,19.7,71,87,5,93.2,92.3,High
+Tier 2,Europe,Food,25.5,5.92,47.1,31.7,3,36,41,86.7,68.1,High
+Tier 1,Africa,Automotive,43.8,6.45,36.1,20.0,66,63,49,81.8,70.3,High
+Tier 3,North America,Food,32.4,4.83,19.3,26.5,47,39,58,90.6,50.4,Medium
+Tier 2,Asia,Pharmaceuticals,37.4,3.86,50.2,18.2,83,20,20,75.0,79.0,High
+Tier 1,Europe,Automotive,6.4,2.54,10.8,9.8,97,88,48,88.8,73.8,High
+Tier 3,Asia,Automotive,27.1,8.75,6.3,12.5,56,35,80,85.7,74.5,High
+Tier 1,North America,Electronics,32.1,3.49,18.9,9.1,62,2,38,73.1,36.6,Low
+Tier 2,Africa,Automotive,30.2,0.84,14.9,19.7,93,15,96,75.6,76.6,High
+Tier 2,North America,Pharmaceuticals,37.6,0.79,19.6,27.8,34,97,43,79.4,64.6,Medium
+Tier 1,Africa,Electronics,24.3,4.19,33.6,19.3,14,83,78,79.3,71.7,High
+Tier 2,Middle East,Electronics,28.5,4.18,23.6,15.5,51,67,12,83.7,84.2,High
+Tier 3,Africa,Food,39.8,0.24,23.9,11.7,35,78,86,88.4,96.3,High
+Tier 1,Europe,Pharmaceuticals,5.2,2.71,24.7,20.8,64,65,48,98.6,61.7,Medium
+Tier 2,Africa,Electronics,33.9,3.26,0.0,8.1,79,91,100,97.7,75.2,High
+Tier 1,Europe,Food,24.7,4.31,5.8,8.9,50,10,71,87.0,39.5,Low
+Tier 2,North America,Food,18.9,5.39,19.4,25.2,31,6,75,89.4,39.9,Low
+Tier 1,Middle East,Electronics,31.4,2.22,13.9,15.8,57,70,15,86.0,67.9,High
+Tier 3,Europe,Automotive,40.3,1.0,21.2,15.6,44,97,57,86.5,93.9,High
+Tier 3,Europe,Automotive,38.4,2.25,40.8,16.6,18,58,74,87.0,73.6,High
+Tier 1,Asia,Food,26.6,2.89,23.1,23.8,78,97,82,93.7,65.0,High
+Tier 1,Asia,Electronics,36.8,2.41,8.1,19.3,33,40,38,91.0,59.4,Medium
+Tier 2,North America,Textiles,36.7,2.18,14.5,12.1,54,68,57,88.4,79.3,High
+Tier 2,Africa,Automotive,27.1,0.55,44.5,12.3,91,51,18,98.7,98.7,High
+Tier 1,Europe,Electronics,21.1,1.48,42.4,16.4,18,89,44,89.6,53.2,Medium
+Tier 1,North America,Textiles,21.6,1.69,31.2,20.4,43,65,48,84.9,53.6,Medium
+Tier 1,Africa,Electronics,36.4,1.46,5.3,17.7,17,44,4,82.0,56.3,Medium
+Tier 3,Middle East,Electronics,27.6,1.14,27.7,17.0,44,24,92,87.0,71.4,High
+Tier 2,Asia,Textiles,17.5,2.17,28.6,18.4,30,31,65,82.5,63.7,Medium
+Tier 3,North America,Pharmaceuticals,11.2,1.38,24.3,17.7,92,7,19,87.9,81.3,High
+Tier 2,Asia,Pharmaceuticals,36.3,7.45,17.2,11.8,30,15,90,74.5,51.8,Medium
+Tier 3,Europe,Food,22.5,3.28,19.6,26.9,62,51,70,90.6,71.5,High
+Tier 1,Europe,Food,31.3,3.85,16.3,14.1,13,3,70,88.0,21.6,Low
+Tier 1,Middle East,Food,40.4,2.89,10.3,19.0,46,47,94,71.0,61.8,Medium
+Tier 3,Asia,Electronics,14.9,9.91,40.4,1.5,84,4,41,82.8,61.6,Medium
+Tier 3,Europe,Pharmaceuticals,27.5,1.73,34.6,16.3,67,16,36,100.0,68.7,High
+Tier 1,Europe,Automotive,26.3,4.74,20.6,9.2,28,69,62,90.9,41.8,Medium
+Tier 1,Europe,Textiles,31.8,3.14,28.2,10.2,98,2,89,88.9,47.1,Medium
+Tier 2,Middle East,Pharmaceuticals,40.4,2.61,28.7,37.4,81,33,82,78.9,86.6,High
+Tier 1,Europe,Electronics,14.7,2.65,52.1,20.0,40,19,79,92.7,40.8,Medium
+Tier 1,Europe,Textiles,33.7,5.52,34.5,27.8,98,5,77,84.0,53.8,Medium
+Tier 3,North America,Automotive,38.3,3.05,34.0,24.8,18,21,4,78.3,74.5,High
+Tier 1,Middle East,Automotive,26.1,5.11,24.5,25.9,33,11,50,82.9,71.9,High
+Tier 2,Asia,Textiles,26.6,0.31,18.8,16.4,93,8,36,85.1,63.8,Medium
+Tier 1,Africa,Food,32.2,0.78,40.6,30.9,97,67,37,76.2,94.8,High
+Tier 1,Africa,Textiles,31.4,4.22,31.8,24.8,83,12,86,76.0,77.7,High
+Tier 2,Middle East,Food,33.8,2.53,14.0,18.3,19,94,40,84.0,85.3,High
+Tier 1,North America,Textiles,33.6,0.61,29.4,20.1,22,49,84,80.4,22.4,Low
+Tier 2,Middle East,Electronics,18.2,4.47,34.0,16.9,65,41,91,86.8,58.5,Medium
+Tier 1,North America,Pharmaceuticals,37.9,1.75,0.0,18.4,5,88,46,73.4,61.6,Medium
+Tier 3,Europe,Automotive,39.7,0.11,12.9,17.7,100,78,17,90.4,87.4,High
+Tier 2,Europe,Automotive,29.9,1.91,28.4,21.1,95,42,70,100.0,74.9,High
+Tier 3,Asia,Automotive,13.1,1.03,0.9,31.9,81,98,87,99.1,98.0,High
+Tier 1,Africa,Automotive,26.9,0.97,2.8,8.4,97,53,41,95.9,72.0,High
+Tier 1,Europe,Pharmaceuticals,29.9,2.38,20.8,27.1,23,71,20,90.9,51.0,Medium
+Tier 1,Europe,Textiles,16.6,7.38,29.9,15.1,89,97,53,89.9,67.4,High
+Tier 2,Africa,Food,24.4,1.95,30.5,28.2,25,73,99,88.9,64.9,Medium
+Tier 1,North America,Automotive,13.9,2.51,43.0,15.3,12,59,52,84.6,58.6,Medium
+Tier 1,Middle East,Pharmaceuticals,34.1,1.29,25.0,21.3,26,62,45,90.7,55.3,Medium
+Tier 1,Europe,Pharmaceuticals,29.7,6.02,19.5,16.7,78,66,44,89.4,70.6,High
+Tier 1,Europe,Automotive,11.5,3.17,8.3,4.2,95,98,74,88.1,77.4,High
+Tier 1,Middle East,Pharmaceuticals,31.5,0.64,19.4,31.9,61,70,35,90.6,84.9,High
+Tier 1,North America,Food,27.4,2.8,32.5,10.5,24,30,73,82.2,40.3,Medium
+Tier 1,Asia,Automotive,33.2,0.69,33.0,18.7,60,2,99,82.0,37.2,Low
+Tier 2,Africa,Pharmaceuticals,24.1,0.74,27.2,9.6,51,79,78,94.3,90.8,High
+Tier 1,North America,Food,20.0,1.51,30.6,7.3,52,49,93,92.7,36.9,Low
+Tier 1,Middle East,Pharmaceuticals,20.3,3.1,39.3,16.4,35,41,79,87.3,62.5,Medium
+Tier 2,Europe,Automotive,22.6,4.97,24.9,13.3,14,94,85,85.0,54.5,Medium
+Tier 2,North America,Pharmaceuticals,28.2,2.26,40.4,8.6,36,15,4,88.3,37.9,Low
+Tier 1,Middle East,Food,29.5,5.27,15.3,17.7,89,3,36,72.5,65.9,High
+Tier 2,Africa,Automotive,26.1,5.05,23.1,6.1,41,74,28,81.1,82.0,High
+Tier 3,Europe,Pharmaceuticals,23.8,2.5,18.2,19.0,2,93,87,79.4,61.5,Medium
+Tier 2,Middle East,Food,24.5,2.27,33.5,17.0,34,83,23,88.2,75.7,High
+Tier 3,Africa,Automotive,53.1,0.49,11.8,1.0,46,87,97,88.5,85.2,High
+Tier 2,Middle East,Automotive,20.3,2.62,20.1,13.8,60,87,70,92.5,83.4,High
+Tier 1,Asia,Textiles,22.4,3.09,1.7,21.7,64,69,13,84.8,69.4,High
+Tier 1,Asia,Automotive,60.9,4.7,31.1,9.5,42,93,69,71.9,60.8,Medium
+Tier 2,Europe,Pharmaceuticals,32.2,0.62,39.0,22.1,14,34,35,81.4,44.9,Medium
+Tier 3,Asia,Electronics,14.2,7.68,34.9,21.5,44,75,30,100.0,81.0,High
+Tier 2,Middle East,Textiles,36.4,1.27,33.8,9.9,0,9,100,85.7,54.1,Medium
+Tier 1,Africa,Pharmaceuticals,18.9,1.86,34.1,17.9,51,53,80,91.3,75.5,High
+Tier 2,North America,Food,37.1,2.3,32.4,24.6,44,29,77,69.8,46.6,Medium
+Tier 1,North America,Food,25.9,1.24,31.4,11.0,35,94,32,79.9,79.6,High
+Tier 2,Middle East,Automotive,23.6,1.48,32.1,16.4,66,44,67,88.4,66.7,High
+Tier 2,North America,Automotive,44.1,3.3,16.1,27.2,76,21,35,78.7,55.3,Medium
+Tier 2,North America,Food,33.7,2.69,21.6,11.1,26,57,61,86.3,39.7,Low
+Tier 3,North America,Textiles,37.7,2.04,24.8,21.7,50,7,40,85.4,50.4,Medium
+Tier 2,Europe,Electronics,32.3,3.4,20.0,9.4,51,12,61,89.6,50.7,Medium
+Tier 2,Asia,Textiles,23.6,1.57,5.2,16.7,51,43,75,75.6,56.2,Medium
+Tier 2,North America,Textiles,34.1,2.68,9.2,21.6,40,63,32,77.5,60.2,Medium
+Tier 3,Africa,Electronics,40.1,2.8,26.8,1.0,21,58,2,82.8,80.1,High
+Tier 3,Asia,Electronics,29.3,3.32,34.9,13.7,17,5,10,81.8,52.9,Medium
+Tier 1,Europe,Food,46.0,0.74,24.1,21.4,3,68,91,80.6,34.4,Low
+Tier 2,Europe,Textiles,36.5,1.98,57.2,19.8,5,5,96,85.7,42.0,Medium
+Tier 1,Africa,Automotive,30.1,5.82,13.0,13.8,81,82,70,79.7,96.3,High
+Tier 3,North America,Food,30.5,2.47,29.3,9.2,7,3,11,87.7,69.7,High
+Tier 2,North America,Textiles,29.4,4.41,39.5,23.0,86,2,59,89.6,60.0,Medium
+Tier 1,Middle East,Automotive,15.5,2.88,36.8,15.4,90,52,44,90.8,69.0,High
+Tier 1,Europe,Automotive,27.1,1.4,31.9,22.4,24,81,24,92.8,54.3,Medium
+Tier 1,Middle East,Textiles,30.2,1.12,36.8,21.0,44,77,38,71.8,83.0,High
+Tier 2,Asia,Automotive,23.8,0.43,24.7,14.4,36,60,79,85.0,54.0,Medium
+Tier 1,Asia,Pharmaceuticals,31.4,3.86,44.0,26.6,39,18,100,91.7,42.1,Medium
+Tier 1,Africa,Pharmaceuticals,28.2,5.93,39.4,13.2,36,96,88,79.4,87.9,High
+Tier 3,Middle East,Pharmaceuticals,35.7,0.56,13.8,27.5,34,2,21,78.8,77.6,High
+Tier 2,Asia,Automotive,34.6,2.51,27.9,28.6,69,35,51,84.3,87.3,High
+Tier 1,North America,Food,29.7,3.83,5.4,26.4,41,76,53,85.8,47.3,Medium
+Tier 1,Asia,Food,14.3,1.31,42.3,16.6,18,62,30,87.7,59.6,Medium
+Tier 3,Middle East,Automotive,45.9,1.94,26.7,38.4,38,79,44,95.2,92.5,High
+Tier 2,Middle East,Pharmaceuticals,26.6,5.88,40.2,19.2,98,77,39,87.9,82.3,High
+Tier 2,Europe,Electronics,27.2,1.13,22.7,19.9,99,94,7,81.6,97.3,High
+Tier 1,Europe,Automotive,24.6,1.02,1.7,17.8,6,52,42,78.6,61.6,Medium
+Tier 1,Europe,Textiles,23.1,0.5,55.6,9.0,58,82,37,92.1,81.4,High
+Tier 1,Europe,Pharmaceuticals,43.4,2.31,25.6,28.4,98,15,31,76.3,67.4,High
+Tier 2,Europe,Food,41.9,1.14,12.0,13.4,19,17,62,98.8,24.5,Low
+Tier 1,Europe,Textiles,32.4,2.32,37.7,25.4,6,5,72,88.9,35.7,Low
+Tier 1,North America,Food,26.9,3.1,48.4,27.3,21,20,5,91.0,55.8,Medium
+Tier 2,Africa,Food,34.2,4.98,21.6,22.8,32,11,35,85.9,66.8,High
+Tier 3,Middle East,Food,28.7,3.25,22.8,12.5,94,83,4,94.4,100.0,High
+Tier 2,Europe,Pharmaceuticals,26.1,2.4,26.9,15.3,25,49,83,70.8,46.5,Medium
+Tier 2,Africa,Food,31.4,2.5,10.7,1.0,33,44,93,77.7,60.0,Medium
+Tier 2,Europe,Automotive,23.6,5.1,15.7,17.1,26,64,47,94.3,67.4,High
+Tier 1,Africa,Textiles,30.5,5.81,45.4,24.4,39,36,95,95.3,68.2,High
+Tier 1,Europe,Electronics,30.0,5.8,22.4,16.1,100,57,63,76.3,53.2,Medium
+Tier 2,North America,Textiles,34.0,1.66,13.9,13.3,8,0,87,73.0,28.2,Low
+Tier 1,Europe,Textiles,21.8,2.21,18.6,15.6,46,72,95,90.1,33.0,Low
+Tier 2,Middle East,Electronics,35.1,1.77,36.9,27.7,62,88,59,88.8,100.0,High
+Tier 3,Europe,Food,18.9,1.54,0.3,17.6,12,3,45,91.0,57.5,Medium
+Tier 3,Africa,Textiles,22.3,1.71,27.1,32.9,4,8,75,88.6,45.2,Medium
+Tier 1,Asia,Pharmaceuticals,22.7,4.69,53.5,13.4,99,13,18,74.6,64.9,Medium
+Tier 1,North America,Automotive,17.3,0.31,48.4,19.7,27,61,30,88.4,50.1,Medium
+Tier 1,Asia,Textiles,38.2,2.54,30.9,14.5,24,76,55,82.6,49.9,Medium
+Tier 1,Africa,Pharmaceuticals,18.3,2.48,39.8,34.6,35,83,21,85.9,92.6,High
+Tier 1,North America,Electronics,21.0,5.23,39.7,19.4,7,78,50,74.3,61.2,Medium
+Tier 1,Middle East,Automotive,40.6,1.7,22.5,35.0,14,58,86,88.0,59.3,Medium
+Tier 2,Africa,Food,22.3,3.23,35.1,14.6,2,70,79,94.4,57.7,Medium
+Tier 2,North America,Pharmaceuticals,26.1,1.96,45.5,30.2,54,28,90,82.2,43.9,Medium
+Tier 3,Asia,Automotive,17.9,1.66,8.8,18.9,46,75,87,88.9,68.7,High
+Tier 1,Europe,Food,36.3,1.87,30.9,24.7,27,18,34,81.5,43.3,Medium
+Tier 1,Europe,Electronics,36.5,1.19,28.3,8.2,92,97,72,81.8,67.2,High
+Tier 1,Africa,Automotive,35.4,0.92,25.2,20.8,30,4,38,89.1,62.6,Medium
+Tier 1,Africa,Pharmaceuticals,33.4,4.01,24.2,9.4,1,95,98,88.5,45.0,Medium
+Tier 1,North America,Electronics,28.7,1.43,26.8,20.1,10,46,18,94.8,41.0,Medium
+Tier 3,Africa,Automotive,22.8,0.83,27.8,5.9,73,65,27,96.6,91.9,High
+Tier 1,Europe,Textiles,19.9,3.29,37.4,17.2,53,16,95,87.7,50.8,Medium
+Tier 1,Middle East,Textiles,40.9,3.61,29.7,26.8,26,32,24,100.0,69.7,High
+Tier 2,Europe,Textiles,35.6,1.23,21.9,22.4,24,87,62,96.3,60.8,Medium
+Tier 2,Europe,Automotive,21.1,2.86,13.9,8.1,22,1,30,84.2,49.3,Medium
+Tier 2,Europe,Electronics,28.4,3.01,18.3,2.8,42,19,29,87.6,51.7,Medium
+Tier 1,North America,Textiles,25.0,7.39,27.1,22.0,71,63,68,71.8,69.1,High
+Tier 3,Europe,Automotive,16.7,4.76,15.5,30.6,64,81,80,89.4,78.5,High
+Tier 1,Europe,Food,29.8,7.98,35.4,10.3,75,43,24,95.8,71.3,High
+Tier 1,Europe,Electronics,23.8,1.98,29.2,34.8,4,8,99,100.0,13.7,Low
+Tier 2,Asia,Food,18.5,5.38,37.7,17.9,56,14,9,87.6,57.3,Medium
+Tier 3,Africa,Pharmaceuticals,13.2,3.08,16.3,2.3,77,89,11,93.3,100.0,High
+Tier 1,Europe,Textiles,12.4,3.64,14.0,5.5,20,21,98,95.1,30.9,Low
+Tier 2,Asia,Electronics,24.3,0.43,37.6,24.2,58,58,6,100.0,95.8,High
+Tier 1,North America,Pharmaceuticals,27.1,3.75,25.6,19.0,0,94,32,79.8,40.6,Medium
+Tier 1,Africa,Textiles,19.2,1.41,21.6,29.9,91,37,13,100.0,81.5,High
+Tier 1,Europe,Automotive,34.5,0.94,32.4,8.4,74,6,23,83.7,51.4,Medium
+Tier 2,Africa,Food,27.3,0.96,31.9,18.9,62,82,8,79.7,98.0,High
+Tier 1,Middle East,Electronics,33.8,1.01,8.9,18.1,60,79,36,83.9,93.1,High
+Tier 2,Middle East,Food,26.2,4.89,40.6,16.9,67,65,30,80.8,92.4,High
+Tier 1,Europe,Automotive,20.1,7.64,19.1,14.9,42,91,16,89.9,53.0,Medium
+Tier 3,Asia,Pharmaceuticals,29.1,3.05,44.4,15.1,97,78,72,74.9,98.4,High
+Tier 3,Europe,Textiles,15.4,1.92,8.0,19.4,21,69,4,91.8,88.6,High
+Tier 1,Africa,Food,33.4,2.49,27.8,20.4,81,33,48,90.2,74.7,High
+Tier 1,Middle East,Pharmaceuticals,18.6,1.24,21.8,20.0,76,6,31,100.0,47.3,Medium
+Tier 1,Middle East,Electronics,37.2,3.14,0.3,27.6,84,73,66,88.9,75.3,High
+Tier 3,Africa,Automotive,24.6,2.87,31.9,8.4,7,85,34,97.8,87.2,High
+Tier 1,Europe,Textiles,38.6,6.18,0.9,3.5,44,70,48,78.2,65.8,High
+Tier 2,Europe,Automotive,16.8,3.22,20.5,26.1,64,65,82,92.6,44.8,Medium
+Tier 1,Africa,Food,21.2,1.46,37.3,10.5,62,72,15,73.8,77.3,High
+Tier 2,North America,Pharmaceuticals,31.8,6.13,17.6,15.0,69,27,44,83.5,68.8,High
+Tier 2,Europe,Automotive,39.7,4.6,13.2,13.1,64,11,57,85.5,66.5,High
+Tier 2,Europe,Food,44.7,4.18,33.6,12.9,22,63,74,84.9,57.2,Medium
+Tier 3,Africa,Automotive,28.4,5.42,21.0,6.3,83,95,54,74.6,100.0,High
+Tier 1,Asia,Automotive,46.4,1.03,19.1,13.4,48,13,74,79.8,47.7,Medium
+Tier 3,Asia,Pharmaceuticals,25.1,3.6,39.3,23.2,98,7,80,85.6,75.3,High
+Tier 1,Middle East,Food,39.0,6.78,10.0,18.0,52,71,79,79.0,68.9,High
+Tier 2,Asia,Textiles,18.6,2.31,18.5,22.0,54,42,62,94.8,63.4,Medium
+Tier 3,Asia,Food,32.2,4.36,34.4,14.0,59,91,92,83.5,63.6,Medium
+Tier 2,Africa,Food,4.6,1.91,9.2,25.2,87,47,3,94.5,98.2,High
+Tier 2,North America,Food,16.8,5.09,45.3,13.9,91,52,50,85.6,55.2,Medium
+Tier 1,Middle East,Automotive,32.7,4.26,21.4,1.1,59,6,81,92.4,53.3,Medium
+Tier 1,North America,Automotive,14.9,2.52,34.5,20.5,55,96,11,98.7,64.8,Medium
+Tier 1,Asia,Pharmaceuticals,32.3,1.5,34.5,24.1,5,33,82,84.1,42.4,Medium
+Tier 2,Asia,Food,37.1,0.68,22.2,13.5,6,44,4,100.0,50.7,Medium
+Tier 2,Middle East,Food,23.0,4.74,18.3,27.6,74,63,79,82.1,73.1,High
+Tier 1,Asia,Electronics,18.3,0.75,23.5,11.2,34,86,19,97.6,66.9,High
+Tier 1,North America,Food,23.3,3.62,32.6,23.4,44,80,67,81.2,62.8,Medium
+Tier 1,Europe,Automotive,18.3,1.66,12.2,32.0,63,78,83,95.5,66.7,High
+Tier 1,Europe,Textiles,27.0,2.63,9.6,18.3,22,10,82,92.1,21.1,Low
+Tier 1,Africa,Food,29.0,3.39,41.8,16.2,33,8,58,79.3,42.5,Medium
+Tier 3,Middle East,Textiles,24.9,2.18,15.2,17.2,4,83,91,87.1,61.5,Medium
+Tier 2,Middle East,Food,44.7,0.32,28.2,31.0,77,92,15,96.4,86.5,High
+Tier 1,Europe,Pharmaceuticals,20.8,2.7,21.6,21.2,51,62,24,83.3,76.8,High
+Tier 2,Europe,Electronics,41.9,3.85,22.1,35.2,19,91,14,85.3,87.9,High
+Tier 3,Middle East,Automotive,17.6,2.43,41.2,20.2,60,32,72,92.3,64.0,Medium
+Tier 1,Asia,Textiles,28.7,2.74,23.0,12.8,14,35,90,86.4,52.3,Medium
+Tier 1,Europe,Automotive,39.8,0.91,19.7,13.3,78,17,94,72.3,56.1,Medium
+Tier 1,Middle East,Electronics,39.3,3.7,20.8,18.5,23,80,53,89.1,52.2,Medium
+Tier 1,Middle East,Automotive,23.8,3.43,18.0,1.7,27,67,14,87.9,58.9,Medium
+Tier 2,Asia,Pharmaceuticals,33.6,0.53,16.0,14.2,88,22,18,94.1,53.9,Medium
+Tier 3,Middle East,Food,32.2,2.51,18.0,14.4,75,100,63,87.5,92.9,High
+Tier 1,North America,Textiles,22.6,2.37,44.0,19.9,68,3,90,89.1,36.2,Low
+Tier 2,Europe,Textiles,34.2,2.28,32.5,33.5,60,77,99,88.0,62.5,Medium
+Tier 1,Middle East,Pharmaceuticals,46.6,2.12,19.9,18.4,52,21,73,75.1,39.4,Low
+Tier 2,Africa,Pharmaceuticals,32.7,3.21,35.8,2.6,19,79,89,96.3,51.6,Medium
+Tier 2,North America,Textiles,33.7,1.63,5.0,10.7,30,48,48,83.2,56.0,Medium
+Tier 1,Europe,Electronics,34.7,3.2,40.5,20.1,97,23,20,82.3,70.0,High
+Tier 1,Europe,Pharmaceuticals,13.4,7.32,39.5,18.7,92,5,47,98.0,32.3,Low
+Tier 2,North America,Pharmaceuticals,32.6,3.15,50.8,31.0,73,62,10,87.2,65.5,High
+Tier 3,Asia,Food,17.8,1.57,36.1,25.7,89,16,68,88.7,77.8,High
+Tier 1,North America,Textiles,22.1,2.31,29.2,25.4,81,45,33,91.7,49.4,Medium
+Tier 1,Asia,Food,49.6,2.81,39.5,16.3,40,95,34,85.2,68.9,High
+Tier 1,Asia,Food,25.5,3.65,16.5,26.8,72,89,1,86.4,69.9,High
+Tier 2,North America,Food,20.6,1.0,19.3,10.8,76,49,100,96.2,57.1,Medium
+Tier 2,Middle East,Pharmaceuticals,39.5,1.32,23.2,25.7,13,73,43,75.5,57.7,Medium
+Tier 2,Africa,Automotive,18.5,2.85,40.4,15.7,92,83,79,91.4,82.3,High
+Tier 2,Asia,Automotive,23.5,7.59,13.7,6.4,49,61,52,91.6,71.2,High
+Tier 3,Europe,Food,40.5,2.38,12.5,22.7,31,20,65,87.9,61.7,Medium
+Tier 3,North America,Food,28.4,7.76,26.8,29.2,47,81,47,68.9,76.1,High
+Tier 1,North America,Automotive,12.4,1.86,32.6,14.7,33,8,69,90.8,26.1,Low
+Tier 2,Africa,Textiles,33.4,0.61,15.6,30.5,33,52,20,77.9,81.8,High
+Tier 1,Middle East,Textiles,24.0,3.79,32.0,4.8,55,78,100,96.6,46.7,Medium
+Tier 1,North America,Food,43.4,3.6,40.4,8.4,100,57,43,79.5,63.7,Medium
+Tier 3,Asia,Automotive,21.9,3.44,38.4,16.8,41,35,2,96.5,73.0,High
+Tier 2,Asia,Textiles,38.5,2.06,28.2,15.0,21,42,96,75.8,44.6,Medium
+Tier 3,Asia,Automotive,45.8,1.93,22.9,12.7,76,46,3,85.0,94.1,High
+Tier 1,Middle East,Pharmaceuticals,19.5,3.11,44.8,19.1,29,75,48,89.2,57.4,Medium
+Tier 2,Europe,Textiles,26.1,0.48,24.2,13.8,54,100,79,100.0,48.0,Medium
+Tier 2,Europe,Pharmaceuticals,31.9,1.71,35.3,15.1,25,78,38,94.5,57.7,Medium
+Tier 1,Middle East,Automotive,19.4,5.43,47.5,20.2,21,31,21,95.9,61.2,Medium
+Tier 1,Africa,Electronics,30.7,3.06,34.0,12.7,25,11,25,100.0,56.3,Medium
+Tier 2,North America,Automotive,25.8,2.78,12.0,17.2,35,47,69,89.5,49.0,Medium
+Tier 1,Africa,Food,25.5,1.55,9.1,12.8,96,86,58,87.5,73.7,High
+Tier 3,Middle East,Food,28.5,0.35,20.4,8.4,67,64,51,86.4,75.7,High
+Tier 1,Middle East,Automotive,28.7,1.35,32.5,24.1,70,32,52,89.7,61.2,Medium
+Tier 1,Africa,Electronics,29.6,6.64,29.3,31.7,5,8,32,65.3,57.0,Medium
+Tier 2,Asia,Food,22.0,0.81,50.5,26.5,1,25,94,89.5,49.9,Medium
+Tier 1,Middle East,Electronics,22.4,6.16,29.2,20.7,34,72,24,88.5,75.6,High
+Tier 3,Africa,Electronics,26.8,6.47,20.1,12.9,89,67,84,84.5,84.6,High
+Tier 2,Africa,Pharmaceuticals,27.6,3.37,10.4,15.7,1,45,78,76.0,71.4,High
+Tier 1,North America,Pharmaceuticals,23.6,4.32,38.2,26.5,77,33,1,86.4,68.9,High
+Tier 2,Middle East,Automotive,31.2,2.16,23.9,1.0,82,17,18,75.6,63.9,Medium
+Tier 2,Africa,Automotive,9.9,5.89,5.9,15.1,28,98,56,100.0,49.5,Medium
+Tier 2,Africa,Automotive,20.7,4.85,24.3,23.9,11,43,16,86.2,63.5,Medium
+Tier 3,Africa,Automotive,25.2,0.51,12.1,8.9,15,77,86,74.3,81.7,High
+Tier 2,Africa,Electronics,19.4,1.62,18.9,21.4,7,46,45,88.4,75.9,High
+Tier 2,Europe,Electronics,44.3,2.37,24.1,21.0,85,57,84,88.8,48.4,Medium
+Tier 1,Middle East,Automotive,28.2,2.68,13.1,6.4,79,64,12,88.1,85.3,High
+Tier 2,North America,Electronics,29.8,5.44,18.1,18.7,67,35,3,78.8,75.6,High
+Tier 3,Africa,Automotive,23.2,1.51,15.1,13.1,9,94,65,84.1,95.0,High
+Tier 2,Africa,Pharmaceuticals,27.8,1.16,15.4,21.3,95,46,81,85.7,87.6,High
+Tier 2,Africa,Electronics,15.8,6.56,11.9,23.4,69,77,100,85.5,90.3,High
+Tier 1,North America,Food,26.3,0.95,18.2,21.2,83,92,79,79.4,68.1,High
+Tier 2,North America,Food,18.6,1.79,13.3,18.6,38,38,75,89.5,51.6,Medium
+Tier 3,Asia,Pharmaceuticals,25.2,1.43,31.0,20.3,19,23,6,79.0,66.5,High
+Tier 1,Middle East,Food,3.0,3.87,26.4,8.6,82,97,61,100.0,82.6,High
+Tier 1,North America,Textiles,16.7,2.99,38.3,17.8,5,79,72,97.5,30.4,Low
+Tier 2,North America,Electronics,42.6,1.92,46.6,11.6,18,79,40,76.2,60.6,Medium
+Tier 2,Middle East,Electronics,36.3,2.32,32.1,26.3,15,95,100,79.8,74.2,High
+Tier 2,Africa,Automotive,41.2,2.95,29.4,23.5,8,2,99,80.2,63.0,Medium
+Tier 1,Asia,Food,41.9,2.96,32.9,23.4,55,95,86,82.7,59.0,Medium
+Tier 1,North America,Textiles,34.7,4.77,29.6,31.7,23,11,88,85.9,42.1,Medium
+Tier 2,Middle East,Textiles,23.5,1.21,24.6,15.4,97,14,57,92.1,68.5,High
+Tier 2,Africa,Pharmaceuticals,17.6,4.1,23.6,13.6,94,22,83,92.3,79.0,High
+Tier 2,Middle East,Pharmaceuticals,39.5,0.15,11.7,15.2,17,11,8,95.7,56.0,Medium
+Tier 2,Middle East,Pharmaceuticals,28.6,4.01,34.1,5.2,83,8,24,86.6,78.7,High
+Tier 2,Africa,Electronics,52.9,2.13,23.6,5.8,3,12,67,71.1,55.3,Medium
+Tier 2,Africa,Pharmaceuticals,24.3,0.61,41.4,23.0,28,49,13,77.7,70.9,High
+Tier 2,Middle East,Pharmaceuticals,47.7,1.89,35.0,6.8,66,37,82,93.2,62.1,Medium
+Tier 2,Europe,Automotive,26.4,2.13,16.5,9.4,20,34,18,91.2,66.3,High
+Tier 2,North America,Food,41.4,3.1,39.0,17.2,7,17,35,84.5,37.1,Low
+Tier 1,Middle East,Textiles,45.0,0.22,0.0,14.7,15,98,26,86.4,60.7,Medium
+Tier 1,Asia,Automotive,17.8,6.63,47.2,25.1,66,33,55,89.2,59.8,Medium
+Tier 2,Middle East,Textiles,23.2,1.27,7.9,18.5,22,47,9,92.0,58.1,Medium
+Tier 3,North America,Electronics,17.7,0.84,29.9,11.6,24,14,82,88.1,58.3,Medium
+Tier 2,Africa,Textiles,15.7,1.88,29.1,25.8,20,21,89,98.1,68.9,High
+Tier 1,Europe,Food,34.7,2.09,37.5,23.8,89,23,75,81.7,61.9,Medium
+Tier 2,Africa,Automotive,26.0,1.35,20.1,6.7,89,98,19,81.8,99.6,High
+Tier 1,North America,Food,28.5,1.57,0.0,20.0,81,17,30,75.5,71.5,High
+Tier 2,North America,Automotive,33.6,0.34,20.1,12.3,2,51,23,84.8,65.7,High
+Tier 3,Middle East,Food,9.4,4.19,21.4,12.1,25,54,61,100.0,65.2,High
+Tier 2,North America,Electronics,40.9,0.61,0.0,33.0,88,7,89,81.1,66.0,High
+Tier 2,Africa,Automotive,24.5,1.52,24.5,19.0,55,35,88,78.8,59.6,Medium
+Tier 1,Asia,Automotive,33.3,5.16,11.1,16.3,4,8,96,86.3,27.1,Low
+Tier 1,Middle East,Electronics,34.2,0.89,31.8,18.7,25,17,69,81.5,34.1,Low
+Tier 3,Africa,Automotive,41.7,3.03,21.0,25.0,83,68,23,93.8,100.0,High
+Tier 2,Europe,Food,27.0,1.83,47.5,12.4,88,57,40,95.1,66.2,High
+Tier 2,Europe,Food,6.8,3.59,20.9,13.8,43,49,30,83.6,57.7,Medium
+Tier 1,North America,Pharmaceuticals,28.6,4.23,29.2,23.3,15,21,7,84.9,46.8,Medium
+Tier 1,Middle East,Electronics,30.0,3.62,21.4,5.9,7,63,81,80.7,47.2,Medium
+Tier 1,Africa,Automotive,17.7,5.54,4.5,25.9,22,91,58,80.4,75.1,High
+Tier 1,Middle East,Textiles,29.5,1.55,21.5,5.2,80,85,98,86.7,78.6,High
+Tier 1,Middle East,Automotive,24.4,1.67,33.0,16.0,83,17,85,94.1,45.9,Medium
+Tier 3,North America,Electronics,14.6,2.85,31.2,5.2,25,68,65,90.1,66.5,High
+Tier 2,Middle East,Pharmaceuticals,34.7,0.82,20.5,9.5,98,24,5,82.3,86.0,High
+Tier 1,Europe,Electronics,22.4,2.07,6.5,28.4,88,87,45,73.4,78.4,High
+Tier 1,North America,Automotive,23.9,0.99,31.7,26.4,99,47,48,84.2,62.6,Medium
+Tier 1,Asia,Textiles,23.4,8.37,29.0,27.2,75,75,68,89.5,59.5,Medium
+Tier 3,Asia,Automotive,40.4,6.09,34.1,6.4,57,54,57,72.6,77.6,High
+Tier 1,Africa,Food,27.6,0.79,20.7,9.6,99,68,79,96.9,78.4,High
+Tier 2,Africa,Pharmaceuticals,28.8,4.63,3.8,20.7,69,94,3,81.8,94.5,High
+Tier 3,North America,Automotive,23.6,2.04,30.4,23.7,84,13,12,89.8,60.8,Medium
+Tier 1,Asia,Food,32.6,4.49,23.9,11.6,40,91,96,82.1,55.5,Medium
+Tier 2,Asia,Pharmaceuticals,41.5,2.87,40.7,13.4,24,48,44,74.9,67.7,High
+Tier 3,Asia,Automotive,34.5,2.55,24.3,8.9,57,14,83,88.3,65.1,High
+Tier 1,Middle East,Automotive,34.9,2.4,23.5,31.3,41,43,86,81.0,70.0,High
+Tier 1,Europe,Textiles,34.1,1.05,29.0,14.2,35,5,13,80.1,51.3,Medium
+Tier 3,Europe,Electronics,14.2,3.4,16.8,18.3,70,54,71,73.9,68.8,High
+Tier 3,Africa,Textiles,19.2,5.93,16.3,18.7,61,47,18,97.1,90.9,High
+Tier 2,Africa,Pharmaceuticals,26.0,1.74,22.8,26.8,31,39,16,88.0,67.3,High
+Tier 2,Middle East,Textiles,20.7,3.3,13.0,10.4,24,44,25,96.5,61.2,Medium
+Tier 1,Europe,Automotive,17.4,6.34,21.3,27.3,55,62,76,92.6,52.8,Medium
+Tier 3,North America,Pharmaceuticals,9.3,6.53,47.3,7.8,33,83,10,98.2,71.9,High
+Tier 2,Europe,Food,14.5,2.48,36.5,27.3,24,39,67,86.9,51.6,Medium
